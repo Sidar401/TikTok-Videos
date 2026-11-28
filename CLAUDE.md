@@ -82,6 +82,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Alles Wichtige im **mittleren 4:5-Bereich (y 285–1635)**, Titel zwischen y 400–1500 (wie Novaro-Regel 16.11.:
      Profil-Raster zeigt nur 3:4 = y 240–1680). Kein Untertitel-Satz unter dem Titel (Nutzer 26.11.).
      Text nie über Hund/Bild. Pro Video 3 Vorschläge, Nutzer wählt. Ablage: `renders/thumbnails/`.
+   - **Neutral statt „er“ (Nutzer 28.11.):** Hunde nicht als Rüden ansprechen. In Texten, Titeln, Thumbnails und Stimme
+     „Hunde“ / „dein Hund“ / „sie“ (Plural) statt „er/ihn“, z. B. „Darum werfen Hunde den Napf um“, „Frisst dein Hund kaum noch?“.
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
 3. **HundeFinanzTV**: Geld & Finanzen (faceless, animierte Grafiken) → Skill `/finanz-video`, `kanal.json`, `STIL.md`.
 
