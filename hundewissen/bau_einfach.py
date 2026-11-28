@@ -218,10 +218,24 @@ VIDEOS = {
         dict(h='Frisst er kaum noch? <i>Zum Tierarzt.</i>', size=96, pose='themen/tierarzt-koffer', ph=420, caps=[]),
         dict(h='In Teil 2: <i>Was wirklich hilft.</i>', size=104, pose='themen/napf-keramik', ph=320, caps=[]),
     ],
+    "hw-napf-teil2": [
+        dict(h='Napf umgeworfen? <i>5 Tricks!</i>', size=110, pose='napf-umwerfen', ph=540, caps=[]),
+        dict(h='Teil 2: <i>Trick 3 kennt kaum einer.</i>', size=96, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='freudig', ph=520, caps=[]),
+        dict(h='Trick 1: <i>Schwerer Napf.</i>', size=110, pose='themen/napf-keramik', ph=280, px=330, caps=[], bilder=[('themen/napf-edelstahl', 270, 790, 1130)], infos=[('Keramik oder Edelstahl mit <b>Gummiring</b>', 230, 760)]),
+        dict(h='Trick 2: <i>Napfständer.</i>', size=116, pose='themen/napfstaender', ph=380, caps=[], infos=[('Steht <b>fest</b>', 90, 780), ('Frisst <b>bequemer</b>', 640, 780)]),
+        dict(h='Trick 3: <i>Flacher Napf.</i>', size=116, pose='themen/napf-flach', ph=260, px=320, caps=[], bilder=[('themen/napf-tief', 300, 790, 1100)], infos=[('✅ <b>Flach</b> & breit', 90, 860), ('❌ Tief & <b>eng</b>', 630, 860)]),
+        dict(h='Trick 4: <i>Beschäftigung.</i>', size=110, pose='schnueffelteppich-frisst', ph=540, caps=[]),
+        dict(h='Gibt\'s in <i>unserem Shop!</i>', size=110, pose='themen/shop-schnueffelteppich', ph=330, px=360, caps=[], bilder=[('themen/shop-futterball', 400, 820, 1000)], shop='Den Schnüffelteppich'),
+        dict(h='Trick 5: <i>Nicht reagieren.</i>', size=110, pose='themen/napf-umgekippt', ph=360, px=330, caps=[], bilder=[('themen/stoppuhr', 300, 790, 1100)], infos=[('Nach <b>15 Min.</b> wegnehmen', 230, 760)]),
+        dict(h='Genug <i>Bewegung & Spiel!</i>', size=110, pose='ball', ph=560, caps=[]),
+        dict(h='Welcher Trick <i>klappt bei dir?</i>', size=104, pose='nachdenken', ph=540, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-napf-teil2": ("Trick 3 hat geklappt!", "WELCHER TRICK? <b>KOMMENTIER!</b>"),
     "hw-napf-teil1": ("Meiner auch!", "PASSIERT DIR DAS AUCH? <b>KOMMENTIER!</b>"),
     "hw-schnellfresser-teil3": ("Meiner: 20 Sekunden", "WIE SCHNELL IST DEINER? <b>KOMMENTIER!</b>"),
     "hw-schnellfresser-teil2": ("Ich probier Tipp 3!", "WELCHER TIPP? <b>AB IN DIE KOMMENTARE</b>"),

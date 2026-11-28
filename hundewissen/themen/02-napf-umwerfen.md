@@ -52,3 +52,17 @@ Trick fünf: Reagier nicht, wenn er den Napf umwirft. Nimm ihn nach fünfzehn Mi
 Und ganz wichtig: genug Bewegung und Spiel am Tag. Ein ausgelasteter Hund hat keine Lust auf Napf-Fußball.
 Welcher Trick klappt bei deinem Hund? Schreib's in die Kommentare. [K]
 Folg uns für mehr Hundewissen. [F]
+
+## Fertig 28.11.: renders/hw-napf-teil{1,2}.mp4 + renders/thumbnails/hw-napf-teil{1,2}-cover.jpg
+
+## Posting
+### Teil 1
+Titel: Darum wirft dein Hund seinen Napf um! 🐶 (Teil 1/2)
+Beschreibung: 6 Gründe, warum dein Hund den Napf umwirft – Grund 4 überrascht fast jeden 😳 Passiert dir das auch? Schreib's in die Kommentare 👇 Teil 2 mit der Lösung kommt gleich – folg uns! 🐾
+#hundewissen #hundeverhalten #hundenapf #hundeerziehung #hundetipps #hundebesitzer #hundeliebe #hund #fyp
+### Teil 2
+Titel: 5 Tricks gegen Napf-Chaos 🐾 (Teil 2/2)
+Beschreibung: Dein Hund wirft den Napf um? Mit diesen 5 Tricks ist Schluss damit 💪 Trick 3 kennen die wenigsten!
+🛒 Schnüffelteppich & Futterball gibt's in unserem Shop: @HundeWissenTv 2.0
+Welcher Trick klappt bei dir? 👇
+#hundewissen #hundeverhalten #hundenapf #schnüffelteppich #hundeerziehung #hundetipps #hundebesitzer #tiktokshop #fyp
