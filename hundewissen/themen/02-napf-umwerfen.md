@@ -57,8 +57,8 @@ Folg uns für mehr Hundewissen. [F]
 
 ## Posting
 ### Teil 1
-Titel: Darum wirft dein Hund seinen Napf um! 🐶 (Teil 1/2)
-Beschreibung: 6 Gründe, warum dein Hund den Napf umwirft – Grund 4 überrascht fast jeden 😳 Passiert dir das auch? Schreib's in die Kommentare 👇 Teil 2 mit der Lösung kommt gleich – folg uns! 🐾
+Titel: Darum werfen Hunde den Napf um! 🐶 (Teil 1/2)
+Beschreibung: 6 Gründe, warum Hunde ihren Napf umwerfen – Grund 4 überrascht fast jeden 😳 Passiert dir das auch? Schreib's in die Kommentare 👇 Teil 2 mit der Lösung kommt gleich – folg uns! 🐾
 #hundewissen #hundeverhalten #hundenapf #hundeerziehung #hundetipps #hundebesitzer #hundeliebe #hund #fyp
 ### Teil 2
 Titel: 5 Tricks gegen Napf-Chaos 🐾 (Teil 2/2)
