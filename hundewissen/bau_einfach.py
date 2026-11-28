@@ -204,10 +204,25 @@ VIDEOS = {
         dict(h='Alles in <i>Teil 1 und 2.</i>', size=110, pose='zeigend', ph=580, caps=[]),
         dict(h='Wie schnell ist <i>deiner?</i>', size=110, pose='pfote-oben', ph=540, caps=[]),
     ],
+    "hw-napf-teil1": [
+        dict(h='Wirft dein Hund seinen <i>Napf um?</i>', size=104, pose='napf-umwerfen', ph=540, caps=[]),
+        dict(h='Grund 4 überrascht <i>fast jeden.</i>', size=104, pose='verwirrt', ph=560, caps=[]),
+        dict(h='Passiert dir <i>das auch?</i>', size=116, pose='wasser-umgekippt', ph=520, caps=[]),
+        dict(h='Teil 1: <i>Warum macht er das?</i>', size=100, pose='nachdenken', ph=560, caps=[]),
+        dict(h='Grund 1: <i>Langeweile.</i>', size=116, pose='gelangweilt', ph=290, px=745, caps=[], infos=[('Napf wird zum <b>Spielzeug</b>', 60, 1080), ('Zu wenig <b>Beschäftigung</b>', 60, 1230)]),
+        dict(h='Grund 2: <i>Aufmerksamkeit.</i>', size=110, pose='napf-auffordernd', ph=560, px=740, caps=[], infos=[('Napf klappert →<br>du schaust <b>hin</b>', 60, 1000)]),
+        dict(h='Grund 3: <i>Schmeckt nicht</i> oder satt.', size=100, pose='satt', ph=330, caps=[]),
+        dict(h='Grund 4: <i>Schnurrhaare!</i>', size=110, pose='napf-eng', ph=460, px=760, caps=[], infos=[('Enger, tiefer <b>Napf</b>', 60, 1000), ('Haare stoßen an den <b>Rand</b>', 60, 1150), ('Fühlt sich <b>unangenehm</b> an', 60, 1300)]),
+        dict(h='Grund 5: <i>Der Napf klappert.</i>', size=104, pose='napf-erschrickt', ph=520, caps=[]),
+        dict(h='Grund 6: <i>Alter Instinkt.</i>', size=110, pose='buddeln', ph=480, px=740, caps=[], infos=[('Wie der <b>Wolf</b>', 60, 1060), ('Futter <b>verstecken</b>', 60, 1210)]),
+        dict(h='Frisst er kaum noch? <i>Zum Tierarzt.</i>', size=96, pose='themen/tierarzt-koffer', ph=420, caps=[]),
+        dict(h='In Teil 2: <i>Was wirklich hilft.</i>', size=104, pose='themen/napf-keramik', ph=320, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-napf-teil1": ("Meiner auch!", "PASSIERT DIR DAS AUCH? <b>KOMMENTIER!</b>"),
     "hw-schnellfresser-teil3": ("Meiner: 20 Sekunden", "WIE SCHNELL IST DEINER? <b>KOMMENTIER!</b>"),
     "hw-schnellfresser-teil2": ("Ich probier Tipp 3!", "WELCHER TIPP? <b>AB IN DIE KOMMENTARE</b>"),
     "hw-schnellfresser-teil1": ("Meiner schlingt auch!", "SCHREIB'S IN DIE <b>KOMMENTARE</b>"),

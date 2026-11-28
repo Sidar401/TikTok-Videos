@@ -1,7 +1,7 @@
 # Video 2: „Deshalb wirft dein Hund seinen Napf um“ – 2 Teile (Entwurf 28.11.)
 Teil 1 = Warum, Teil 2 = Lösung. Vorhandene Posen: gelangweilt, bettelnd, spielaufforderung, gierig, satt, verwirrt, buddeln, schnueffelteppich-frisst, ball …
 Shop: schwerer Napf / Napfständer / Napfunterlage gibt es NICHT im Shop (Nutzer 28.11.) – nur Schnüffelteppich (gesprochen) + Futterball.
-Status: wartet auf Bilder A–C vom Nutzer, dann Videos bauen.
+Status 28.11.: Bild A+B da (C fehlt → improvisiert: buddeln = Instinkt, napf-eng + Infos = Schnurrhaare). Teil 1 fertig: renders/hw-napf-teil1.mp4 + Cover. Teil 2 offen.
 
 ## ChatGPT-Bilder (Vorlage renders/aussie-stil-neu.png)
 ### Bild A – Hund + Napf (2×3)
