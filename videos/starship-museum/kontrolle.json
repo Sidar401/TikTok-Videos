@@ -1,0 +1,25 @@
+{
+ "gehoert": "SpaceX schickt ein Starship ins Museum, und zwar nicht irgendeins, sondern ein ganz besonderes. Es ist das erste Starship-Oberteil, das SpaceX jemals heil zurückgeholt hat. Mitte November flog es beim 15. Testflug ins All. Danach kam es zurück und wurde von den riesigen Greifarmen des Startturms aus der Luft gefangen. Das hatte vorher noch nie geklappt. Beim Booster, dem unteren Teil der Rakete, kennt man das schon, aber beim Raumschiff obendrauf war es eine Premiere. Das Raumschiff trägt die Nummer 42. Laut Elon Musk könnte es nach ein paar Wochen Reparatur sogar wieder fliegen. Trotzdem will er es nicht riskieren. Für ihn ist es ein Stück Geschichte und deshalb soll es ausgestellt werden. Wo genau, hat er noch nicht verraten. Viele tippen auf Starbase in Texas. Zusammen mit dem Booster ist Starship über 120 Meter hoch. Die größte Rakete, die je gebaut wurde. Und es gibt ein Vorbild. Die erste Falcon 9, die je gelandet ist, steht heute als Denkmal vor der SpaceX-Zentrale. Würdest du dir dieses Starship im Museum anschauen?",
+ "abweichungen": [
+  [
+   "replace",
+   "fünfzehnten",
+   "15"
+  ],
+  [
+   "replace",
+   "zweiundvierzig",
+   "42"
+  ],
+  [
+   "replace",
+   "hundertzwanzig",
+   "120"
+  ],
+  [
+   "replace",
+   "neun",
+   "9"
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "gehoert": "Heute startet ein Riesenfrachter zur Raumstation ISS. Um 16:47 Uhr deutscher Zeit hebt eine Falcon 9 von SpaceX in Florida ab. An Bord ist der Frachter Cygnus XL. Er bringt rund fünf Tonnen Nachschub für die Astronauten. Das ist ungefähr so schwer wie ein Elefant. Dabei sind Lebensmittel, Ersatzteile und viele Experimente. Zum Beispiel neue Wege, Medikamente gegen Krebs genau dorthin zu bringen, wo sie wirken sollen, und Versuche, wie Astronauten auf langen Reisen ihr eigenes Essen anbauen können. Der Frachter trägt einen besonderen Namen: Jim Lovell. Er war der Kommandant von Apollo 13, der berühmten Mondmission, die nur ganz knapp gut ausging. Nach zwei Tagen erreicht der Frachter die ISS. Dort fangen ihn die Astronauten mit dem riesigen Roboterarm der Station ein und am Ende seiner Reise verglüht er voll beladen mit Müll in der Atmosphäre. Aber Achtung: Die Chance auf gutes Wetter liegt nur bei 60 Prozent. Der Start könnte also verschoben werden. Würdest du gern einmal mit zur ISS fliegen?",
+ "abweichungen": [
+  [
+   "replace",
+   "riesen frachter",
+   "riesenfrachter"
+  ],
+  [
+   "replace",
+   "sechzehn",
+   "16 47"
+  ],
+  [
+   "delete",
+   "siebenundvierzig",
+   ""
+  ],
+  [
+   "replace",
+   "neun",
+   "9"
+  ],
+  [
+   "replace",
+   "dreizehn",
+   "13"
+  ],
+  [
+   "replace",
+   "sechzig",
+   "60"
+  ]
+ ]
+}
