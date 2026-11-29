@@ -27,3 +27,5 @@ Für Videos noch nötig, sobald gepostet wird: Shop-Screenshot (Preis, Sterne, v
 | Akku-Handstaubsauger/Gebläse (schwarz-gold) | `staubsauger/seite`, `seite-licht`, `blasen`, `filter-wasser`, `nah-hinten`, `zubehoer` |
 | LED-Geschirr (Elite Paws) | `geschirr/gruen`, `rot`, `blau`, `seite-aus`, `knopf-usb`, `hinten-gruen` |
 Noch fehlt: Shop-Screenshots mit Preis/Sternen/Verkäufen für Pflegeset, Snack-Ball, Staubsauger.
+| Badebürste mit Shampoo-Fach | `badebuerste/tuerkis`, `rosa`, `gelb`, `offen`, `borsten`, `schaum` |
+| Futter-Puzzle | `puzzle/rosa-zu`, `rosa-offen`, `blau-offen`, `rosa-seite`, `nah-schieber`, `futter` |
