@@ -23,6 +23,6 @@ cd.speichern(cd.BG + cd.kopf([("DIE COMMERZBANK", None), ("WIRD ITALIENISCH!", R
 # B: Jetzt offiziell
 cd.speichern(cd.BG + cd.kopf([("JETZT OFFIZIELL!", G), ("UNICREDIT SIEGT", None)], y=270, gr=100)
   + chip("commerzbank.png", 70, 650, 440, 150) + chip("unicredit-group-alt.svg", 570, 650, 440, 150)
-  + cd.neon(900, "der Aktien angenommen", "#cbd5e1", 54)
-  + f'<div style="position:absolute;left:0;top:1030px;width:1080px;text-align:center;font-weight:900;font-size:250px;line-height:1;color:{G};text-shadow:0 0 70px {G}99;z-index:5">17,6 %</div>'
+  + cd.neon(1290, "der Aktien angenommen", "#cbd5e1", 54)
+  + f'<div style="position:absolute;left:0;top:950px;width:1080px;text-align:center;font-weight:900;font-size:250px;line-height:1;color:{G};text-shadow:0 0 70px {G}99;z-index:5">17,6 %</div>'
   + cd.pille(1520, "COMMERZBANK-ÜBERNAHME"), OUT + "B.jpg")
