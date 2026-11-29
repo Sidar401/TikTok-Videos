@@ -16,8 +16,8 @@ Screenshots: `original/shop-27-11/`. Alle: Versand aus Übersee außer markiert,
 | Futter-Puzzle / Intelligenzspiel (Ø 24 cm, Schieber + Drehscheibe, Hellblau/Hellrosa/Weiß) | Paws Nest | 19,59 € | 3,99 € | 4.–11. Dez. | 4,4 (41) | 1.335 | 1,46 € |
 
 Hinweise:
-- **Ab 1.12. normale Preise** → Nutzer liefert neue Preise; Claude erinnert daran (Erinnerung gesetzt für 1.12.).
+- Nutzer 29.11.: Preise sind KEINE Black-Friday-Preise und bleiben gleich.
 - Hand-Staubsauger ist eigentlich fürs Auto/Zuhause → im Video als „Hundehaare von Sofa & Auto“ zeigen.
 - Snack-Ball laut Shop „für kleine Rassen“; Rollball nur für kleine Hunde.
 - Keine Werbeaussagen aus Verkäuferbildern übernehmen („Nur noch 1 auf Lager“, „Nr. 1“, Medaillen).
-- Black-Friday-Preise enden ca. 30.11. → danach Preis neu prüfen.
+- Trotzdem gelegentlich Preis prüfen (Shops ändern Preise).
