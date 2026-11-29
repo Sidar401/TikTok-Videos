@@ -26,13 +26,13 @@ def html(i, s, d, q, ex):
             f'<div class="km" id="{k}"><div class="q">{q}</div><div class="s">Schreib es in die Kommentare 👇</div>'
             f'<div class="f"><div class="av"></div><div class="tx"><span id="{k}-t" data-full="{ex}"></span><span class="cur" id="{k}-c"></span></div><div class="ht" id="{k}-h">❤️</div></div></div></div></div>')
 def js(i, s, d, q, ex):
-    k = _ids(i); n = len(ex); t0 = s + 1.0; dt = min(1.8, 0.06 * n)
+    k = _ids(i); n = len(list(ex)); t0 = s + 1.0; dt = min(1.8, 0.06 * n)
     return f"""
       tl.fromTo("#{k}-wrap", {{ opacity: 0, y: 120, scale: 0.92 }}, {{ opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }}, {s});
       tl.fromTo("#{k}-wrap .km-ring", {{ rotation: 0 }}, {{ rotation: 200, duration: {d}, ease: "none" }}, {s});
       tl.fromTo("#{k} .q, #{k} .s, #{k} .f", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.45, stagger: 0.08, ease: "power3.out" }}, {s + 0.2});
       tl.fromTo("#{k}-wrap .kd", {{ y: 0 }}, {{ y: -7, duration: 0.25, stagger: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }}, {s + 0.3});
-      tl.fromTo({{ n: 0 }}, {{ n: 0 }}, {{ n: {n}, duration: {dt:.2f}, ease: "none", onUpdate: function () {{ const e = document.getElementById("{k}-t"); e.textContent = e.dataset.full.slice(0, Math.round(this.targets()[0].n)); }} }}, {t0});
+      tl.fromTo({{ n: 0 }}, {{ n: 0 }}, {{ n: {n}, duration: {dt:.2f}, ease: "none", onUpdate: function () {{ const e = document.getElementById("{k}-t"); e.textContent = Array.from(e.dataset.full).slice(0, Math.round(this.targets()[0].n)).join(""); }} }}, {t0});
       tl.fromTo("#{k}-c", {{ opacity: 1 }}, {{ opacity: 0, duration: 0.3, yoyo: true, repeat: {int(d * 1.5)}, ease: "steps(1)" }}, {s + 0.6});
       tl.fromTo("#{k}-h", {{ opacity: 0, scale: 0.3 }}, {{ opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }}, {t0 + dt + 0.3});
       tl.to("#{k}-wrap", {{ opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }}, {s + d - 0.5});

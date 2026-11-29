@@ -1,0 +1,10 @@
+{
+ "tag": "30. NOVEMBER 2026",
+ "dauer": 74.4,
+ "hook": "Die Erde mit<br /><span class=\"y\">RINGEN!</span>",
+ "hook_end": 3.1,
+ "karte": [10.85, 5.4],
+ "kommentar": [[23.19, 4.6, "Ringe am Tag sichtbar?", "Ja, ganz sicher! ☀️"], [70.19, 4.2, "Welches Thema als Nächstes?", "Schwarze Löcher! 🕳️"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 124px; } #word { top: 1130px; font-size: 88px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

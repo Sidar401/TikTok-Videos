@@ -1,0 +1,10 @@
+{
+ "tag": "30. NOVEMBER 2026",
+ "dauer": 74.4,
+ "hook": "Das sind<br /><span class=\"y\">MONDE?!</span>",
+ "hook_end": 2.75,
+ "karte": [11.15, 5.4],
+ "kommentar": [[70.25, 4.1, "Welcher Mond ist der seltsamste?", "Hyperion! 🧽"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 128px; } #word { top: 1130px; font-size: 88px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
