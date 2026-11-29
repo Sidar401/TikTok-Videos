@@ -7,7 +7,7 @@ description: Liefert jeden Abend (ab 19 Uhr) 3 neue, aktuelle Video-Ideen für d
 
 Der Nutzer will **jeden Abend ab 19 Uhr 3 Ideen**, wählt dann 2 aus („eins und drei“, „los“) → danach
 direkt durchproduzieren (Skript, ElevenLabs-Stimme, 3D-Szenen, Prüfen, Rendern, Thumbnail, Push, Senden).
-Regeln: `wissen/REGELN.md` IMMER einhalten.
+Regeln: `wissen/REGELN.md` IMMER einhalten (ab 29.11.: Kommentar-Frage + Kommentar-Karte am Ende, oft „Welches Thema als Nächstes?“).
 
 ## Ablauf
 1. **Aktuelle Weltraum-News suchen** (WebSearch, letzte 1–3 Tage, auch Termine für morgen:

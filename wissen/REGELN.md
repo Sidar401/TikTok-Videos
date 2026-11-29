@@ -1,8 +1,7 @@
 # Regeln für den Wissens-Kanal (vom Nutzer, 01.11.2026) – IMMER einhalten
 1. **Riesige Hook am Anfang (0–2,5 s):** Die Frage/Hook steht GROSS mitten im Bild (ca. 110–130 px, 2–3 Zeilen, Glow),
    nicht nur als kleine Titelzeile. Der normale Titel oben ist in dieser Zeit ausgeblendet.
-2. **Call to Action zum Folgen:** ⚠️ NEU ab 17.11. → siehe „Folgen-Aufruf NEU“ unten (nach dem 3. Satz, nur „Folg uns“,
-   KEINE Kommentar-Frage, cta-pro-3-Karte).
+2. **Call to Action zum Folgen:** ⚠️ NEU ab 17.11. → siehe „Folgen-Aufruf NEU“ unten (nach dem 3. Satz, cta-pro-3-Karte; Kommentar-Fragen siehe unten, 29.11.).
 3. 30 Sekunden, Hochformat 1080×1920, keine Hintergrund-Musik (nur Effekte), Deutsch.
 4. Fakten vorher prüfen; Annahmen im Video nennen.
 Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, snap.sh).
@@ -58,7 +57,7 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - Nutzer (17.11.): Variante 1 (Karte) gewählt, OHNE @novaro040, professioneller. Neue Proben: videos/cta-pro-1..3 (wissen/kit/cta_pro.py) – Tipp-Punkt statt Emoji-Finger, Haken wird gezeichnet, Lichtschimmer. 
 - ✅ ENTSCHIEDEN (17.11.): **cta-pro-3 IMMER** (Profilbild ragt oben aus der Karte, Novaro + „Weltraum, einfach erklärt“, weißer Folgen-Knopf → goldenes „✓ Gefolgt“). Ersetzt den alten roten Pill UND die alte Folg-Box am Ende.
 - ✅ ENTSCHIEDEN (17.11., Nutzer: „ab sofort immer bei jedem“): **Aufruf NACH DEM DRITTEN SATZ**, nicht am Ende.
-  Im Sprechtext NUR „Folg uns für mehr!“ (o. ä.) – **KEINE Kommentar-Frage** („Schreib's in die Kommentare“, „Was denkst du?“) – erstmal nicht.
+  Im Sprechtext NUR „Folg uns für mehr!“ (o. ä.) – Kommentar-Fragen: siehe „Kommentare (Nutzer 29.11.)“ unten (ersetzt das alte Verbot).
   Karte (szene.json "karte": [start, dauer]) genau dann einblenden, wenn „Folg uns“ gesprochen wird. Am Ende kein Aufruf mehr.
 
 ## KEIN Intro (Nutzer 19.11. abends: „schrecklich“, ab sofort rauslassen)
@@ -86,3 +85,13 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 ## Nutzer 24.11. – Lauter Einstieg (AB SOFORT, nur neue Videos)
 - Der **erste Satz** wird **lauter** gesprochen (ca. +5 dB, wie bei „Stern frisst Stern“ – kam gut an), danach normal.
 - Passiert automatisch in `wissen/kit/schnitt.py`. Erster Satz im Sprechtext immer mit „!“ und starker Aussage.
+
+## ⭐ Kommentare (Nutzer 29.11.) – AB SOFORT IN JEDEM VIDEO
+- Wie bei HundeFinanzTV/HundeWissenTv: Die Stimme fordert zum Kommentieren auf („Schreib es in die Kommentare!“).
+- **Am Ende jedes Videos** eine gesprochene Kommentar-Frage + **Kommentar-Karte** (`szene.json`: `"kommentar": [[start, dauer, "Frage", "kurzer Beispiel-Kommentar"]]`,
+  Baukasten `wissen/kit/kommentar.py`: Glas-Karte mit Sprechblase, Beispiel wird eingetippt + ❤️). Beispiel-Kommentar kurz halten (max. ~22 Zeichen).
+- **Am häufigsten (mind. jedes 2. Video): „Zu welchem Thema sollen wir das nächste Video machen? Schreib es in die Kommentare!“**
+  (Karte: „Welches Thema als Nächstes?“). Sonst eine spannende Frage zum Thema + „Schreib es in die Kommentare!“ – nicht jedes Mal eine neue Formulierung erfinden, lieber die festen Sätze wiederholen.
+- **Zwischendurch (optional, ca. Mitte):** eine interessante Rate-Frage, z. B. „Was glaubst du: …? Schreib deinen Tipp in die Kommentare, gleich lösen wir auf.“ (gleiche Karte).
+- Angepinnter Kommentar passt zur gesprochenen Frage.
+- Folgen-Karte nach dem 3. Satz bleibt unverändert.

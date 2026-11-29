@@ -30,6 +30,9 @@ if voice and "karte" in c:  # neue Folgen-Karte (ab 17.11. Standard)
     shutil.copy(kit / "avatar.png", proj / "assets/avatar.png")
     h = karte.apply(h, c["karte"][0], c["karte"][1])
     rep.update({"{{SHARE_TEXT}}": "", "{{FOLLOW_TEXT}}": "", "{{FOLLOW_PILL}}": "", "{{SHARE_START}}": "0", "{{SHARE_DUR}}": "0", "{{FOLLOW}}": str(total), "{{FOLLOW_DUR}}": "0"})
+if voice and c.get("kommentar"):  # Kommentar-Karte(n) (Nutzer 29.11.)
+    sys.path.insert(0, str(kit)); import kommentar
+    h = kommentar.apply(h, c["kommentar"])
 if voice and "intro" in c:  # Intro „Umlaufbahn“ – seit 19.11. abends NICHT mehr verwenden (Nutzer: schrecklich)
     sys.path.insert(0, str(kit)); import intro
     h = intro.apply(h, c["intro"])
