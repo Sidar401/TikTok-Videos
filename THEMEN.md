@@ -156,3 +156,4 @@ Auch in Videos: Geldbeutel-Icon sparsam, nicht in jedem Video.
 - 28.11. Mittag: grundsicherung-nullrunde (Short ~48 s, dunkler Look, TREND: Haushaltsbegleitgesetz, Regelsatz 563 € bis Juni 2028 eingefroren, Anpassung 1. Juli 2028, Paritätischer, Bundesrat offen)
 - 28.11. Mittag: amazon-black-friday (Short ~42 s, dunkler Look, TREND: Amazon-Aktie +3,96 % 254,12 $ am Black Friday, Mi. −3,1 %, Adobe-Prognose 12,9 Mrd. $ +9 %, Laufband)
 - 29.11. Mittag: uran-paradox (Short ~47 s, dunkler Look: Langfristpreis 99 $/lb Rekord seit 1996, Spot ~90 $, Uran-Fonds −23 %, Cameco 66 $ erzielt, Förderprobleme; Logos Cameco/Kazatomprom neu)
+- 29.11. Mittag: google-am-ende (Short ~50 s, dunkler Look, Hook B: Google −34 % seit Mai, Q3 Cloud +103 %, 51 Mrd. $ KI-Ausgaben, Suche/Gemini)
