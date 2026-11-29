@@ -96,7 +96,7 @@ def scene(i, s, t):
 
     if s.get("hund"):
         pos = "mitte" if typ == "titel" else "unten"
-        h.append(f'<img class="hund {pos}" src="assets/hund-{s["hund"]}.png" alt="" />')
+        h.append(f'<img class="hund {pos}" src="assets/hund-{s["hund"].replace("/", "-")}.png" alt="" />')
         A(f'tl.fromTo("{sid} .hund", {{ y: 120, opacity: 0, scale: 0.85 }}, {{ y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }}, {t + (0.1 if i == 1 else 0.35):.2f});' if i > 1 else f'tl.fromTo("{sid} .hund", {{ scale: 1 }}, {{ scale: 1.04, duration: 0.3, yoyo: true, repeat: 1, ease: "sine.inOut" }}, 0.2);')
         A(f'tl.to("{sid} .hund", {{ y: -12, duration: {max(d - 1, 0.4):.2f}, ease: "sine.inOut" }}, {t + 0.9:.2f});')
     if typ == "titel":
@@ -200,8 +200,8 @@ def endkarte_pfeil(p, t, ende):
            '<div id="n-glow"></div>'
            f'<div id="n-badge"><span>{html.escape(p.get("badge", "Bestseller"))}</span></div>'
            '<img id="n-prod" src="assets/produkt.png" alt="" />'
-           f'<div id="n-stars"><b>★★★★★</b> {html.escape(p["sterne"])} · {html.escape(p["verkauft"])}</div>'
-           f'<div id="n-price"><span>{html.escape(p["preis"])}</span></div>'
+           f'<div id="n-stars">{("<b>★★★★★</b> " + html.escape(p["sterne"]) + " · ") if p.get("preis") else ""}{html.escape(p["verkauft"])}</div>'
+           f'<div id="n-price"><span>{html.escape(p["preis"]) if p.get("preis") else html.escape(p["sterne"]) + " <b class=st2>★</b>"}</span></div>'
            f'<div id="n-tap">{html.escape(p.get("cta", "Hier tippen"))}</div>'
            '<div id="n-ring"></div>'
            '<svg id="n-arrow" viewBox="0 0 1080 1920"><path class="sh" d="M600 1250 C 420 1270, 250 1300, 175 1400"/>'
@@ -239,7 +239,8 @@ def build(cfg_path):
     shutil.copy(ROOT / "brand/fonts/fraunces-latin-900-italic.woff2", vdir / "assets/fonts")
     for sz in cfg["szenen"]:
         if sz.get("hund"):
-            shutil.copy(ROOT / "brand/aussie" / (sz["hund"] + ".png"), vdir / "assets" / ("hund-" + sz["hund"] + ".png"))
+            src = ROOT / (sz["hund"] + ".png") if "/" in sz["hund"] else ROOT / "brand/aussie" / (sz["hund"] + ".png")
+            shutil.copy(src, vdir / "assets" / ("hund-" + sz["hund"].replace("/", "-") + ".png"))
     for b in cfg.get("bilder", []):
         shutil.copy(ROOT / b, vdir / "assets" / Path(b).name)
 
@@ -391,16 +392,17 @@ STUDIO = """<!doctype html>
 
       .hund { position: absolute; left: 50%; object-fit: contain;
         filter: drop-shadow(0 30px 50px rgba(0,0,0,0.55)); }
-      .hund.mitte { top: 610px; width: 700px; height: 640px; margin-left: -350px; }
+      .hund.mitte { top: 700px; width: 660px; height: 600px; margin-left: -330px; }
       .hund.unten { top: 1070px; width: 600px; height: 430px; margin-left: -300px; }
-      .typ-titel .unter { top: 1330px; }
+      .typ-titel .unter { top: 1360px; }
+      #n-price .st2 { color: #F2B418; }
       /* Endkarte mit Pfeil zum Produkt-Knopf (unten links) */
       #end2 { position: absolute; inset: 0; z-index: 8; background: radial-gradient(circle at 50% 30%, #3a2a17 0%, #16181A 60%); color: #fff; }
       #n-badge { position: absolute; top: 210px; left: 0; width: 1080px; text-align: center; }
       #n-badge span { display: inline-block; background: var(--brand); font-weight: 900; font-size: 40px; padding: 10px 30px; border-radius: 999px; letter-spacing: 1px; }
       #n-glow { position: absolute; left: 240px; top: 260px; width: 600px; height: 600px; border-radius: 50%;
         background: radial-gradient(circle, rgba(219,134,34,0.5) 0%, rgba(219,134,34,0) 65%); }
-      #n-prod { position: absolute; left: 290px; top: 330px; width: 500px; }
+      #n-prod { position: absolute; left: 290px; top: 320px; width: 500px; height: 410px; object-fit: contain; }
       #n-stars { position: absolute; top: 760px; left: 0; width: 1080px; text-align: center; font-weight: 800; font-size: 42px; }
       #n-stars b { color: #F2B418; }
       #n-price { position: absolute; top: 830px; left: 0; width: 1080px; text-align: center; }

@@ -1,0 +1,59 @@
+{
+ "name": "shop-t3-geschirr",
+ "produkt": {
+  "bild": "shop/produkte/geschirr/gruen.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "3.112× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Im *Dunkeln* sieht man|deinen Hund kaum!",
+   "hund": "fenster"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Dieses Geschirr|*leuchtet*",
+   "hund": "shop/produkte/geschirr/gruen",
+   "unter": "In Grün, Rot oder Blau"
+  },
+  {
+   "typ": "liste",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Hell & *sicher*",
+   "punkte": [
+    [
+     "blitz",
+     "Dauerlicht oder Blinken"
+    ],
+    [
+     "akku",
+     "Aufladen per USB"
+    ],
+    [
+     "check",
+     "Reflektierende Nähte"
+    ]
+   ]
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "*4,6 Sterne*",
+   "hund": "shop/produkte/geschirr/blau",
+   "unter": "298 Bewertungen"
+  }
+ ]
+}

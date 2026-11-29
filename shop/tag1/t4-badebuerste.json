@@ -1,0 +1,48 @@
+{
+ "name": "shop-t4-badebuerste",
+ "produkt": {
+  "bild": "shop/produkte/badebuerste/tuerkis.png",
+  "preis": "",
+  "sterne": "4,3",
+  "verkauft": "29.400× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Hund baden|ohne *Chaos*!",
+   "hund": "badewanne"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "*Shampoo* direkt|in die Bürste",
+   "hund": "shop/produkte/badebuerste/offen",
+   "unter": "Etwas Wasser dazu"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Der *Schaum* kommt|direkt aufs Fell",
+   "hund": "shop/produkte/badebuerste/schaum",
+   "unter": "Weiche Silikonborsten"
+  },
+  {
+   "typ": "zahl",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Für *unter 20 €*",
+   "wert": 29400,
+   "nach": "×",
+   "unter": "verkauft · 4,3 Sterne"
+  }
+ ]
+}

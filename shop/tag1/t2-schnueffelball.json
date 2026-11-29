@@ -1,0 +1,47 @@
+{
+ "name": "shop-t2-schnueffelball",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelball/vorne.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "21.700× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Dein Hund braucht|*Kopfarbeit*!",
+   "hund": "nachdenken"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Leckerli in den|*Stoffrollen* verstecken",
+   "hund": "shop/produkte/schnueffelball/vorne"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Er sucht mit|der *Nase*",
+   "hund": "schnueffelnd",
+   "unter": "…und muss sie herausholen"
+  },
+  {
+   "typ": "zahl",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "So oft schon|*verkauft*",
+   "wert": 21700,
+   "nach": "×",
+   "unter": "4,6 Sterne · 992 Bewertungen"
+  }
+ ]
+}
