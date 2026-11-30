@@ -9,36 +9,37 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 4.14,
    "bg": "hell",
    "titel": "*10 Minuten* schnüffeln|macht müde!",
    "hund": "erschoepft"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.8,
    "bg": "hell",
    "titel": "Leckerli im Teppich|*verstecken*",
    "hund": "shop/produkte/schnueffelteppich/schraeg-rechts"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.4,
    "bg": "hell",
    "titel": "Er sucht alles|mit der *Nase*",
    "hund": "schnueffelteppich-frisst"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 1.68,
    "bg": "hell",
    "titel": "*4,7 Sterne*",
    "hund": "shop/produkte/schnueffelteppich/oben"
   }
- ]
+ ],
+ "stimme": true
 }

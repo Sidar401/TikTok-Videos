@@ -9,26 +9,26 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.46,
    "bg": "hell",
    "titel": "Langweilt sich dein|Hund, wenn du *weg* bist?",
    "hund": "gelangweilt"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 3.04,
    "bg": "hell",
    "titel": "Ein Stupser – er|rollt *von allein*",
    "hund": "ball-stupsen"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Mit *Seilen* zum Zerren",
    "hund": "ball-zerren",
@@ -36,10 +36,11 @@
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 3.68,
    "bg": "hell",
    "titel": "Für kleine Hunde –|*unter 20 €*",
    "hund": "welpe-ball"
   }
- ]
+ ],
+ "stimme": true
 }

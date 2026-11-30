@@ -9,26 +9,26 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.22,
    "bg": "hell",
    "titel": "Dein Hund ist|*schlauer*, als du denkst!",
    "hund": "nachdenken"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.84,
    "bg": "hell",
    "titel": "Schieber bewegen,|*Futter* finden",
    "hund": "shop/produkte/puzzle/rosa-offen"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.8,
    "bg": "hell",
    "titel": "Trainiert den *Kopf*",
    "hund": "stolz",
@@ -36,11 +36,12 @@
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.24,
    "bg": "hell",
    "titel": "Für *unter 20 €*",
    "hund": "shop/produkte/puzzle/blau-offen",
    "unter": "In Rosa, Blau oder Weiß"
   }
- ]
+ ],
+ "stimme": true
 }

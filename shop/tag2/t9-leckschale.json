@@ -9,26 +9,26 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 1.82,
    "bg": "hell",
    "titel": "*Lecken* beruhigt|deinen Hund!",
    "hund": "lefzen"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 3.12,
    "bg": "hell",
    "titel": "Etwas *Leckeres*|in die Schale",
    "hund": "shop/produkte/leckschale/blau-schraeg"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 3.04,
    "bg": "hell",
    "titel": "Schlecken statt|*schlingen*",
    "hund": "shop/produkte/leckschale/schwarz-vorne",
@@ -36,12 +36,13 @@
   },
   {
    "typ": "zahl",
-   "dur": 3.5,
+   "dur": 2.36,
    "bg": "hell",
    "titel": "So oft schon|*verkauft*",
    "wert": 2677,
    "nach": "×",
    "unter": "4,3 Sterne"
   }
- ]
+ ],
+ "stimme": true
 }

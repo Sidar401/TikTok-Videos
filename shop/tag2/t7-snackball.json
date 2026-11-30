@@ -9,37 +9,38 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.94,
    "bg": "hell",
    "titel": "Dein Hund *schlingt*|sein Futter runter?",
    "hund": "schlingt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 1.92,
    "bg": "hell",
    "titel": "Futter in den|*Ball* füllen",
    "hund": "shop/produkte/snackball/stehend-futter"
   },
   {
    "typ": "titel",
-   "dur": 3.5,
+   "dur": 2.56,
    "bg": "hell",
    "titel": "Beim Rollen fällt es|*nach und nach* raus",
    "hund": "shop/produkte/snackball/schraeg-futter"
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 4.96,
    "bg": "hell",
    "titel": "Für *unter 20 €*",
    "hund": "satt",
    "unter": "Langsamer fressen mit Spaß"
   }
- ]
+ ],
+ "stimme": true
 }
