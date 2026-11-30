@@ -6,7 +6,7 @@ Screenshots: `original/shop-27-11/`. Alle: Versand aus Übersee außer markiert,
 |---|---|---|---|---|---|---|---|
 | Rollball (USB, rollt, Seile) | Tetrapod In House / SDCM | 14,48 € (Black Friday) | 3,99 € | 4.–11. Dez. | 4,0 (892) | 12.800 | – |
 | LED-Geschirr (Rot/Grün/Blau/Schwarz) | Elite Paws | 32,62–34,79 € (Black Friday) | 3,99 € | 4.–11. Dez. | 4,6 (298) | 3.112 | 2,76 € |
-| Pflegeset mit Staubsauger (oneisall, offizieller Shop) | Oneisall Pet Supplies | 91,99–93,99 € (Black Friday) | 4,99 € (aus DE) | 30.11.–3.12. | 4,8 (802) | 7.488 | **7,83 € (9 %)** |
+| Pflegeset mit Staubsauger (oneisall, offizieller Shop) | Oneisall Pet Supplies | 84,99 € (Stand 30.11.) | 4,99 € (aus DE) | 30.11.–3.12. | 4,8 (802) | 7.488 | **7,65 €** |
 | Hand-Staubsauger/Gebläse 4-in-1 (Belibuy V8 max) | Belibuy stores | 25,75–26,88 € (BF bis 30.11.) | 4,99 € (aus DE) | 30.11.–3.12. | 4,2 (1.647) | 21.200 | 2,08 € |
 | Schnüffelteppich | KuaMao Pet | 28,55 € | 3,99 € | 4.–11. Dez. | 4,7 (46) | 826 | 2,36 € |
 | Schnüffelball (bunte Stoffrollen) | KuaMao Pet | 22,49–23,39 € | 3,99 € | 4.–11. Dez. | 4,6 (992) | 21.700 | 2,10 € |
