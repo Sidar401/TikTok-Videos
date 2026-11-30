@@ -60,3 +60,4 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 
 ## Vertonen (ab 30.11.)
 `python3 scripts/shop_vertonen.py shop/<ordner>/<video>.json <sprechtext.txt>` – Stimme (erster Satz lauter), Szenen automatisch an die Sätze angepasst (Satz i = Szene i, letzter Satz = Endkarte), baut das Video. Danach rendern.
+- **Beschreibungen (Nutzer 30.11.):** zu jedem fertigen Video immer eine Beschreibung mitliefern – kurz (1 Zeile), ohne Hashtags.
