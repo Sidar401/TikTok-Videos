@@ -21,3 +21,13 @@ Hinweise:
 - Snack-Ball laut Shop „für kleine Rassen“; Rollball nur für kleine Hunde.
 - Keine Werbeaussagen aus Verkäuferbildern übernehmen („Nur noch 1 auf Lager“, „Nr. 1“, Medaillen).
 - Trotzdem gelegentlich Preis prüfen (Shops ändern Preise).
+
+## Mini-Staubsauger (Belibuy V8 max) – Details (Shop-Bilder 30.11., `original/staubsauger-shop-30-11/`)
+- 4-in-1: saugen + Luft blasen (z. B. Tastatur, Staub, Schwimmring aufpusten), kabellos, USB-C
+- Farben: Schwarz-Gold, Grün, Blau (+ Schwarz-Deluxe)
+- Akku 4000 mAh · 30 Min. Betriebszeit · 2,5 Std. Ladezeit · laden über Auto, Powerbank, Laptop, Netzteil
+- HEPA-Filter, waschbar · 2 Filter zum Wechseln · durchsichtiger Behälter, leicht zu leeren
+- Klein: 18,7 × 17,8 cm, passt in den Auto-Getränkehalter, Schublade, Türfach
+- Zubehör: Saugdüse, Bürste, Fugendüse, Blasdüsen, Kabel
+- Einsatz: Auto, Sofa, Teppich, Tierhaare (Shop-Bild mit Hund), Küche, Türspalt
+- Preis 25,75–26,88 € (Stand 30.11.), 4,2 ★ (1.650), 21.400 verkauft, Lieferung 2.–5. Dez., Versand aus DE

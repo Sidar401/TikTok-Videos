@@ -29,3 +29,8 @@ Für Videos noch nötig, sobald gepostet wird: Shop-Screenshot (Preis, Sterne, v
 Noch fehlt: Shop-Screenshots mit Preis/Sternen/Verkäufen für Pflegeset, Snack-Ball, Staubsauger.
 | Badebürste mit Shampoo-Fach | `badebuerste/tuerkis`, `rosa`, `gelb`, `offen`, `borsten`, `schaum` |
 | Futter-Puzzle | `puzzle/rosa-zu`, `rosa-offen`, `blau-offen`, `rosa-seite`, `nah-schieber`, `futter` |
+
+**Staubsauger – Bilder (Nutzer 30.11.: Gerät muss KOMPLETT zu sehen sein):**
+- ✅ komplett: `staubsauger/seite-licht` (Hauptbild), `blasen`, `zubehoer`, `komplett-schwarz`, `komplett-gruen` (aus Shop-Fotos)
+- ❌ nicht nehmen (abgeschnitten): `staubsauger/seite`, `nah-hinten`, `filter-wasser`
+- Allgemein: Produktbilder immer vorher prüfen – nur ganze Produkte zeigen.
