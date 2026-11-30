@@ -1,0 +1,46 @@
+{
+ "name": "shop-t8-puzzle",
+ "produkt": {
+  "bild": "shop/produkte/puzzle/rosa-zu.png",
+  "preis": "",
+  "sterne": "4,4",
+  "verkauft": "1.335× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Dein Hund ist|*schlauer*, als du denkst!",
+   "hund": "nachdenken"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.5,
+   "bg": "hell",
+   "titel": "Schieber bewegen,|*Futter* finden",
+   "hund": "shop/produkte/puzzle/rosa-offen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.5,
+   "bg": "hell",
+   "titel": "Trainiert den *Kopf*",
+   "hund": "stolz",
+   "unter": "…und macht ihn ausgeglichen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Für *unter 20 €*",
+   "hund": "shop/produkte/puzzle/blau-offen",
+   "unter": "In Rosa, Blau oder Weiß"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "name": "shop-t7-snackball",
+ "produkt": {
+  "bild": "shop/produkte/snackball/liegend.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "4.642× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.5,
+   "bg": "hell",
+   "titel": "Dein Hund *schlingt*|sein Futter runter?",
+   "hund": "schlingt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Futter in den|*Ball* füllen",
+   "hund": "shop/produkte/snackball/stehend-futter"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.5,
+   "bg": "hell",
+   "titel": "Beim Rollen fällt es|*nach und nach* raus",
+   "hund": "shop/produkte/snackball/schraeg-futter"
+  },
+  {
+   "typ": "titel",
+   "dur": 4,
+   "bg": "hell",
+   "titel": "Für *unter 20 €*",
+   "hund": "satt",
+   "unter": "Langsamer fressen mit Spaß"
+  }
+ ]
+}
