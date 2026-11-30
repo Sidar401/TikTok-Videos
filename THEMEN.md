@@ -159,3 +159,4 @@ Auch in Videos: Geldbeutel-Icon sparsam, nicht in jedem Video.
 - 29.11. Mittag: google-am-ende (Short ~50 s, dunkler Look, Hook B: Google −34 % seit Mai, Q3 Cloud +103 %, 51 Mrd. $ KI-Ausgaben, Suche/Gemini)
 - 29.11. Abend: commerzbank-uebernahme (Short ~47 s, AUSNAHME 30-Tage auf Nutzerwunsch: letzte Genehmigung 26.11. Polen, 0,485:1, 17,6 % angedient, knapp 50 %, bleibt börsennotiert, außerordentl. HV, Commerzbank: Angebot zu niedrig; Orcel-Foto)
 - apple-thron (30.11.2026): Apple überholt Nvidia, Börsenwert 5,08 vs 4,82 Bio. $ (20.11.), Microsoft, Google, Nvidia — Short
+- 30.11. Abend: boerse-30-11 Börsenrückblick (Dax −0,27 % 25.373,68, November ca. −1,7 %, MTU −5 % Kapitalmarkttag, Infineon/Siemens Energy/Hochtief +1,9–2,1 %, USA Zwischenstand Nasdaq ca. +1 %)
