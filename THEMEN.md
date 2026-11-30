@@ -160,3 +160,4 @@ Auch in Videos: Geldbeutel-Icon sparsam, nicht in jedem Video.
 - 29.11. Abend: commerzbank-uebernahme (Short ~47 s, AUSNAHME 30-Tage auf Nutzerwunsch: letzte Genehmigung 26.11. Polen, 0,485:1, 17,6 % angedient, knapp 50 %, bleibt börsennotiert, außerordentl. HV, Commerzbank: Angebot zu niedrig; Orcel-Foto)
 - apple-thron (30.11.2026): Apple überholt Nvidia, Börsenwert 5,08 vs 4,82 Bio. $ (20.11.), Microsoft, Google, Nvidia — Short
 - 30.11. Abend: boerse-30-11 Börsenrückblick (Dax −0,27 % 25.373,68, November ca. −1,7 %, MTU −5 % Kapitalmarkttag, Infineon/Siemens Energy/Hochtief +1,9–2,1 %, USA Zwischenstand Nasdaq ca. +1 %)
+- 01.12. Mittag: crowdstrike-zscaler (Short ~59 s, Hook B; CrowdStrike kauft Zscaler 43,9 Mrd. $ in Aktien, 1,135:1, +34 %, größter Cyber-Deal, Google/Wiz 32 Mrd., CS-Aktie −8,9 % ≈ 21 Mrd.; verkündet 23.11.)
