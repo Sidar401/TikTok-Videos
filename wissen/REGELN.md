@@ -95,3 +95,13 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - **Zwischendurch (optional, ca. Mitte):** eine interessante Rate-Frage, z. B. „Was glaubst du: …? Schreib deinen Tipp in die Kommentare, gleich lösen wir auf.“ (gleiche Karte).
 - Angepinnter Kommentar passt zur gesprochenen Frage.
 - Folgen-Karte nach dem 3. Satz bleibt unverändert.
+
+## ⭐ Neuer Look (Nutzer 30.11.: „Look gefällt mir“, Probe-Start ab 1.12.)
+- Alte Videos wirkten „zu sehr nach KI“. Ab jetzt: **echte NASA-Oberflächen** auf den 3D-Kugeln (gemeinfrei, `wissen/kit/nasa_tex/`, Quelle github.com/nasa/NASA-3D-Resources).
+  Echte Fotos als ganze Bilder weiterhin NICHT zeigen.
+- **Hartes Sonnenlicht** (eine Seite hell, Nachtseite schwarz, kaum Füll-Licht), Bloom niedrig (`E.look(..., 0.12, 0.96)`).
+- **Ruhige, langsame Kamera**, längere Einstellungen, leichtes Kamera-Wackeln (`shake`), keine hektischen Wechsel.
+- **Wenig Text, keine Emojis** in Einblendungen: ein schlichtes Wort/Zahl + kleine Unterzeile (Muster `videos/demo-io`, `videos/europa-leben`).
+- Weniger selbstgebastelte Formen; wenn nötig, Kamera so, dass echte Erde/Planeten das Bild füllen.
+- Komprimieren ohne `hqdn3d` (schärfer), `-b:v 6.5M`.
+- Falls der Nutzer die neuen Videos nicht mag: zurück zum alten Stil.

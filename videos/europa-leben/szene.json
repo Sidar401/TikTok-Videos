@@ -1,0 +1,10 @@
+{
+ "tag": "1. DEZEMBER 2026",
+ "dauer": 65.5,
+ "hook": "LEBEN unter<br /><span class=\"y\">DEM EIS?</span>",
+ "hook_end": 2.6,
+ "karte": [12.39, 5.4],
+ "kommentar": [[39.82, 4.6, "Leben im Ozean?", "Ja, ganz sicher!"], [61.36, 4.1, "Welches Thema als Nächstes?", "Saturns Ringe!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 124px; } #word { top: 1440px; font: 800 88px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.72); margin-top: 12px; letter-spacing: .5px; } .pl { font-size: 54px !important; }"
+}

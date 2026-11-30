@@ -1,0 +1,10 @@
+{
+ "tag": "1. DEZEMBER 2026",
+ "dauer": 63.1,
+ "hook": "Roboterarm<br /><span class=\"y\">FÄNGT FRACHTER!</span>",
+ "hook_end": 3.5,
+ "karte": [10.9, 5.4],
+ "kommentar": [[57.97, 5.0, "Würdest du den Arm steuern?", "Ja, sofort!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 112px; } #word { top: 1440px; font: 800 86px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.72); margin-top: 12px; letter-spacing: .5px; } .pl { font-size: 52px !important; }"
+}

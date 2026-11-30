@@ -1,0 +1,20 @@
+{
+ "gehoert": "Heute fängt ein Roboterarm einen Frachter im Weltall. Der Frachter Cygnus ist am Sonntag mit einer Rakete gestartet. Jetzt erreicht er die Raumstation ISS. Dabei rasen beide mit rund 28.000 Kilometern pro Stunde um die Erde. Das sind fast acht Kilometer in jeder Sekunde. Der Frachter nähert sich ganz langsam, bis er nur noch etwa zehn Meter entfernt ist. Dann hält er still, genau neben der Station. Jetzt kommt der Roboterarm Canadarm2. Er ist fast 18 Meter lang. Zwei Astronauten steuern ihn von innen: Jessica Watkins und Luke Delaney. Der Arm greift den Frachter an einem kleinen Griff und zieht ihn an die Station. Ein Fehler und die beiden könnten zusammenstoßen. Deshalb üben die Astronauten diesen Moment vorher immer wieder am Simulator. Danach öffnen die Astronauten die Luke und holen fünf Tonnen Nachschub heraus. Der Frachter bleibt danach mehrere Monate an der Station. Was glaubst du? Würdest du dich trauen, den Arm zu steuern? Schreib es in die Kommentare.",
+ "abweichungen": [
+  [
+   "replace",
+   "achtundzwanzigtausend",
+   "28 000"
+  ],
+  [
+   "replace",
+   "canadarm zwei",
+   "canadarm2"
+  ],
+  [
+   "replace",
+   "achtzehn",
+   "18"
+  ]
+ ]
+}
