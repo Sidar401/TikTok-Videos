@@ -9,19 +9,19 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.1,
    "bg": "hell",
    "titel": "*Hundehaare* im Auto?|Muss nicht sein!",
    "hund": "waelzen"
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 2.68,
    "bg": "hell",
    "titel": "Ganz *ohne* Kabel",
    "hund": "shop/produkte/staubsauger/seite-licht",
@@ -29,7 +29,7 @@
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 4.2,
    "bg": "hell",
    "titel": "Saugt aus Sitzen|und *Ritzen*",
    "hund": "shop/produkte/staubsauger/zubehoer",
@@ -37,12 +37,13 @@
   },
   {
    "typ": "zahl",
-   "dur": 4,
+   "dur": 2.48,
    "bg": "hell",
    "titel": "So oft schon|*verkauft*",
    "wert": 21200,
    "nach": "×",
    "unter": "4,2 Sterne · 1.647 Bewertungen"
   }
- ]
+ ],
+ "stimme": true
 }

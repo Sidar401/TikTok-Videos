@@ -9,26 +9,26 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 4,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.58,
    "bg": "hell",
    "titel": "Dein Hund braucht|*Kopfarbeit*!",
    "hund": "nachdenken"
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 2.72,
    "bg": "hell",
    "titel": "Leckerli in den|*Stoffrollen* verstecken",
    "hund": "shop/produkte/schnueffelball/vorne"
   },
   {
    "typ": "titel",
-   "dur": 4,
+   "dur": 3.36,
    "bg": "hell",
    "titel": "Er sucht mit|der *Nase*",
    "hund": "schnueffelnd",
@@ -36,12 +36,13 @@
   },
   {
    "typ": "zahl",
-   "dur": 4,
+   "dur": 2.76,
    "bg": "hell",
    "titel": "So oft schon|*verkauft*",
    "wert": 21700,
    "nach": "×",
    "unter": "4,6 Sterne · 992 Bewertungen"
   }
- ]
+ ],
+ "stimme": true
 }

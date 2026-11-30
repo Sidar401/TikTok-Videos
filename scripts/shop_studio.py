@@ -267,7 +267,7 @@ def build(cfg_path):
     doc = (STUDIO.replace("{{END_CSS}}", END_CSS)
            .replace("{{TOTAL}}", f"{total:.2f}")
            .replace("{{SCENES}}", "\n        ".join(scenes))
-           .replace("{{END}}", end_div)
+           .replace("{{END}}", end_div + (f'\n      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="{total:.2f}" data-track-index="4" data-volume="1"></audio>' if cfg.get("stimme") else ""))
            .replace("{{JS}}", "\n\n      ".join(js))
            .replace("{{END_JS}}", end_js))
     (vdir / "index.html").write_text(doc)

@@ -57,3 +57,6 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 - Braucht ein Video ein anderes Bild (Stern, Uhr, Paket …): **Nutzer fragen** – er erstellt es mit ChatGPT.
 - **Hintergrund (Nutzer 25.11.): Creme** (`bg: hell`, Papierfarbe wie HundeWissenTv) – Schwarz war zu dunkel. Endkarte **orange** (`produkt.endfarbe: orange`).
 - **Preise (Nutzer 29.11.):** Stimme nennt nie genaue Preise → Schluss: „Den Preis siehst du unten links.“ Endkarte ohne Preis (Sterne, verkauft, Pfeil). Nur bei Produkten unter 20 € darf „unter zwanzig Euro“ gesagt werden.
+
+## Vertonen (ab 30.11.)
+`python3 scripts/shop_vertonen.py shop/<ordner>/<video>.json <sprechtext.txt>` – Stimme (erster Satz lauter), Szenen automatisch an die Sätze angepasst (Satz i = Szene i, letzter Satz = Endkarte), baut das Video. Danach rendern.
