@@ -162,3 +162,4 @@ Auch in Videos: Geldbeutel-Icon sparsam, nicht in jedem Video.
 - 30.11. Abend: boerse-30-11 Börsenrückblick (Dax −0,27 % 25.373,68, November ca. −1,7 %, MTU −5 % Kapitalmarkttag, Infineon/Siemens Energy/Hochtief +1,9–2,1 %, USA Zwischenstand Nasdaq ca. +1 %)
 - 01.12. Mittag: crowdstrike-zscaler (Short ~59 s, Hook B; CrowdStrike kauft Zscaler 43,9 Mrd. $ in Aktien, 1,135:1, +34 %, größter Cyber-Deal, Google/Wiz 32 Mrd., CS-Aktie −8,9 % ≈ 21 Mrd.; verkündet 23.11.)
 - 01.12. Abend: boerse-01-12 Börsenrückblick (Dax +0,73 % 25.558,80, Siemens Energy +3,9 %, Bayer +3,3 %, Commerzbank +2,9 %, Eurozone Industrie-Stimmung, USA Zwischenstand S&P ca. +0,5 %; ohne Maskottchen)
+- 02.12. Mittag: vodafone-jobs (Short ~52 s, Hook A, OHNE Maskottchen; Vodafone Deutschland 2.300 Stellen/2 Jahre, >19 % von >12.000, Verwaltung/Führung/Doppelstrukturen/Unitymedia, Markt/Festnetz, KI-Automatisierung; Meldung 9.–11.11.)
