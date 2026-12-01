@@ -1,0 +1,66 @@
+{
+ "name": "shop-t17-schnueffelteppich",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelteppich/oben.png",
+  "preis": "",
+  "sterne": "4,7",
+  "verkauft": "826× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 4.14,
+   "bg": "hell",
+   "titel": "*10 Minuten* schnüffeln|macht müde!",
+   "hund": "erschoepft"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.2,
+   "bg": "hell",
+   "titel": "Gerade an|*Regentagen*",
+   "hund": "fenster"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.52,
+   "bg": "hell",
+   "titel": "Leckerli im Teppich|*verstecken*",
+   "hund": "shop/produkte/schnueffelteppich/schraeg-links"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.32,
+   "bg": "hell",
+   "titel": "Alles mit der|*Nase* finden",
+   "hund": "schnueffelteppich-frisst"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.96,
+   "bg": "hell",
+   "titel": "Langsamer fressen,|*entspannter* Hund",
+   "hund": "satt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.6,
+   "bg": "hell",
+   "titel": "Wenn du mal *keine Zeit*|für eine Runde hast",
+   "hund": "shop/produkte/schnueffelteppich/oben"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.24,
+   "bg": "hell",
+   "titel": "*4,7 Sterne*",
+   "hund": "stolz"
+  }
+ ],
+ "stimme": true
+}

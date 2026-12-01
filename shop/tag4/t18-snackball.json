@@ -1,0 +1,67 @@
+{
+ "name": "shop-t18-snackball",
+ "produkt": {
+  "bild": "shop/produkte/snackball/liegend.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "4.642× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.86,
+   "bg": "hell",
+   "titel": "Dein Hund *schlingt*|sein Futter runter?",
+   "hund": "schlingt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.12,
+   "bg": "hell",
+   "titel": "Das gibt schnell|*Bauchweh*",
+   "hund": "aufgeblaeht"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.16,
+   "bg": "hell",
+   "titel": "Futter einfach|*einfüllen*",
+   "hund": "shop/produkte/snackball/stehend"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.04,
+   "bg": "hell",
+   "titel": "Beim Rollen fällt es|*nach und nach* raus",
+   "hund": "shop/produkte/snackball/schraeg-futter"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.24,
+   "bg": "hell",
+   "titel": "Jedes Stück wird|zum *Spiel*",
+   "hund": "fressend"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.68,
+   "bg": "hell",
+   "titel": "*Ohne* Batterien",
+   "hund": "shop/produkte/snackball/offen",
+   "unter": "Zum Reinigen aufschrauben"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.88,
+   "bg": "hell",
+   "titel": "Für kleine Hunde –|*unter 20 €*",
+   "hund": "shop/produkte/snackball/liegend"
+  }
+ ],
+ "stimme": true
+}

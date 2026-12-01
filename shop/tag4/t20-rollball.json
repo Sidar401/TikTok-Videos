@@ -1,0 +1,68 @@
+{
+ "name": "shop-t20-rollball",
+ "produkt": {
+  "bild": "shop/produkte/rollball/vorne.png",
+  "preis": "",
+  "sterne": "4,0",
+  "verkauft": "12.800× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.38,
+   "bg": "hell",
+   "titel": "Langweilt sich dein|Hund, wenn du *weg* bist?",
+   "hund": "gelangweilt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.52,
+   "bg": "hell",
+   "titel": "Dann müssen oft|deine *Schuhe* dran",
+   "hund": "schuh"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.12,
+   "bg": "hell",
+   "titel": "Ein *Stupser* –|und er startet",
+   "hund": "ball-stupsen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.56,
+   "bg": "hell",
+   "titel": "Rollt *von allein*|und zwitschert",
+   "hund": "ball-jagen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.96,
+   "bg": "hell",
+   "titel": "Mit *Seilen*|zum Zerren",
+   "hund": "ball-zerren"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.12,
+   "bg": "hell",
+   "titel": "Aufladen per *USB*",
+   "hund": "shop/produkte/rollball/vorne",
+   "unter": "Keine Batterien nötig"
+  },
+  {
+   "typ": "titel",
+   "dur": 5.56,
+   "bg": "hell",
+   "titel": "Für kleine Hunde –|*unter 20 €*",
+   "hund": "welpe-ball",
+   "unter": "Über 12.000× verkauft"
+  }
+ ],
+ "stimme": true
+}

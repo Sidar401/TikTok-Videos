@@ -1,0 +1,81 @@
+{
+ "name": "shop-t16-schnueffelball",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelball/vorne.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "21.700× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.34,
+   "bg": "hell",
+   "titel": "Nach dem Spaziergang|noch voller *Energie*?",
+   "hund": "springend"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.0,
+   "bg": "hell",
+   "titel": "Ihm fehlt etwas|für den *Kopf*",
+   "hund": "nachdenken"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.68,
+   "bg": "hell",
+   "titel": "Leckerli in die|*Stoffrollen*",
+   "hund": "shop/produkte/schnueffelball/vorne"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.2,
+   "bg": "hell",
+   "titel": "Mit der *Nase*|suchen",
+   "hund": "schnueffelnd"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.08,
+   "bg": "hell",
+   "titel": "Schnüffeln macht|richtig *müde*",
+   "hund": "erschoepft"
+  },
+  {
+   "typ": "liste",
+   "dur": 4.04,
+   "bg": "hell",
+   "titel": "Nie *langweilig*",
+   "punkte": [
+    [
+     "check",
+     "Weicher Stoff"
+    ],
+    [
+     "check",
+     "Der Ball rollt"
+    ],
+    [
+     "check",
+     "Immer neu befüllbar"
+    ]
+   ]
+  },
+  {
+   "typ": "zahl",
+   "dur": 4.12,
+   "bg": "hell",
+   "titel": "So oft schon|*verkauft*",
+   "wert": 21700,
+   "nach": "×",
+   "unter": "4,6 Sterne"
+  }
+ ],
+ "stimme": true
+}
