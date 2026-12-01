@@ -1,0 +1,10 @@
+{
+ "tag": "2. DEZEMBER 2026",
+ "dauer": 61.6,
+ "hook": "Gebaut, um zu<br /><span class=\"y\">VERBRENNEN!</span>",
+ "hook_end": 3.6,
+ "karte": [12.78, 5.4],
+ "kommentar": [[33.65, 5.4, "Was passiert, wenn er leer ist?", "Er landet wieder?"], [56.16, 5.4, "Welches Thema als Nächstes?", "Mars-Mission!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 120px; } #word { top: 1440px; font: 800 88px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.72); margin-top: 12px; letter-spacing: .5px; } .pl { font-size: 54px !important; }"
+}

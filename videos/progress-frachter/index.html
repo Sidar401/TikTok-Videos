@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit.css" />
+    <script type="importmap">{"imports":{"three":"./assets/three/build/three.module.js","three/addons/":"./assets/three/jsm/"}}</script>
+    <style>
+      @font-face { font-family: "Inter Display"; font-weight: 900; src: url("assets/fonts/InterDisplay-Black.otf"); }
+      @font-face { font-family: "Inter Display"; font-weight: 800; src: url("assets/fonts/InterDisplay-ExtraBold.otf"); }
+      @font-face { font-family: "Inter"; font-weight: 600; src: url("assets/fonts/Inter-SemiBold.otf"); }
+      html, body { background: #000; }
+      #root { font-family: "Inter Display", "Inter", sans-serif; background: #000; }
+      #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .tag { top: 140px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 32px; letter-spacing: 8px; color: rgba(255,255,255,0.6); }
+      #labels { position: absolute; inset: 0; pointer-events: none; }
+      .pl { position: absolute; transform: translate(-50%, -100%); font: 800 76px "Inter Display", sans-serif; color: #fff; white-space: nowrap; text-shadow: 0 4px 30px rgba(0,0,0,.9); letter-spacing: 0.5px; }
+      .pl small { display: block; text-align: center; font: 600 34px "Inter", sans-serif; color: rgba(255,255,255,.7); margin-top: 4px; }
+      #word { position: absolute; left: 0; right: 0; top: 1420px; text-align: center; font: 800 132px "Inter Display", sans-serif; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.9); }
+      .hookbig { top: 620px; font-size: 128px; font-weight: 900; line-height: 1.04; text-shadow: 0 8px 50px rgba(0,0,0,.95); }
+      .hookbig .y { color: #ffd23f; }
+      .hookdim { background: radial-gradient(circle at 50% 40%, rgba(0,0,0,.2), rgba(0,0,0,.75)); }
+      .capw { top: 1500px; font-size: 80px; font-weight: 800; line-height: 1.12; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.95), 0 0 3px #000; }
+      .capw .w { display: inline-block; margin: 0 10px; }
+      .capw .on { color: #ffd23f; }
+      .share { position: absolute; right: 40px; top: 1150px; }
+      .share span { display: inline-block; background: #fe2c55; color: #fff; font-weight: 900; font-size: 50px; padding: 14px 32px; border-radius: 60px; box-shadow: 0 0 34px rgba(254,44,85,.6); }
+      .follow { top: 1150px; }
+      .hookbig { font-size: 120px; } #word { top: 1440px; font: 800 88px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.72); margin-top: 12px; letter-spacing: .5px; } .pl { font-size: 54px !important; } .capw, #cap-in { display: none !important; }
+    
+#fk-box { transform-origin: 540px 995px; transform: translateY(330px) scale(.68); }
+#fk-wrap { position: absolute; left: 170px; top: 760px; width: 740px; z-index: 30; }
+#fk { position: relative; width: 740px; padding: 130px 56px 54px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+#fk-wrap > .fk-av { position: absolute; left: 50%; top: -105px; width: 210px; height: 210px; margin-left: -105px; z-index: 3; border-radius: 50%; background: url(assets/avatar.png) center/cover; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.fk-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+#fk .n { font-size: 70px; font-weight: 900; letter-spacing: -1.5px; } #fk .d { font: 600 36px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 10px 0 40px; }
+#fk .btn { position: relative; height: 116px; border-radius: 58px; font-size: 50px; font-weight: 800; }
+#fk .btn .a, #fk .btn .b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; border-radius: inherit; }
+#fk .btn .a { background: #fff; color: #0b0d14; } #fk .btn .b { opacity: 0; background: linear-gradient(180deg, #ffe39a, #f6c04a); color: #1a1406; }
+#fk-shine { position: absolute; top: -20%; bottom: -20%; width: 220px; left: -300px; background: linear-gradient(100deg, transparent, rgba(255,255,255,.22), transparent); transform: skewX(-18deg); }
+#fk-touch, #fk-rip { position: absolute; left: 540px; top: 1127px; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; z-index: 31; opacity: 0; }
+#fk-touch { background: rgba(255,255,255,.32); border: 3px solid rgba(255,255,255,.9); box-shadow: 0 8px 30px rgba(0,0,0,.45); } #fk-rip { border: 3px solid rgba(255,255,255,.8); }
+
+.km-box { transform-origin: 540px 995px; transform: translateY(330px) scale(.68); }
+.km-wrap { position: absolute; left: 140px; top: 760px; width: 800px; z-index: 30; }
+.km { position: relative; width: 800px; padding: 128px 52px 50px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+.km-ic { position: absolute; left: 50%; top: -100px; width: 200px; height: 200px; margin-left: -100px; z-index: 3; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #2a2f42, #0e1018); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.km-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+.km .q { font-size: 58px; font-weight: 900; letter-spacing: -1px; line-height: 1.08; } .km .s { font: 600 34px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 12px 0 34px; }
+.km .f { position: relative; display: flex; align-items: center; gap: 22px; height: 112px; padding: 0 30px; border-radius: 56px; background: rgba(255,255,255,.1); border: 1.5px solid rgba(255,255,255,.18); text-align: left; }
+.km .av { flex: none; width: 66px; height: 66px; border-radius: 50%; background: linear-gradient(135deg, #7ab8ff, #a78bfa); }
+.km .tx { flex: 1; font: 600 40px Inter, sans-serif; color: #fff; white-space: nowrap; overflow: hidden; }
+.km .cur { display: inline-block; width: 3px; height: 42px; margin-left: 4px; background: #ffd06a; vertical-align: middle; }
+.km .ht { flex: none; font-size: 54px; opacity: 0; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="61.6" data-width="1080" data-height="1920">
+      <canvas id="stage" data-layout-allow-overflow width="1080" height="1920"></canvas>
+      <div id="labels" class="clip" data-start="0" data-duration="61.6" data-track-index="2"></div>
+      <div id="word" class="clip" data-start="0" data-duration="61.6" data-track-index="3"></div>
+      <div id="tag" class="line tag clip" data-start="0" data-duration="61.6" data-track-index="1"><span>2. DEZEMBER 2026</span></div>
+      <div id="cap" class="line capw clip" data-start="3.6" data-duration="58.00" data-track-index="4"><span id="cap-in"></span></div>
+      <div id="hookdim" class="hookdim clip" data-start="0" data-duration="3.6" data-track-index="8"><span></span></div>
+      <div id="hookbig" class="line hookbig clip" data-start="0" data-duration="3.6" data-track-index="7"><span id="hookbig-in">Gebaut, um zu<br /><span class="y">VERBRENNEN!</span></span></div>
+      <div id="fk-box" class="clip" data-start="12.78" data-duration="5.4" data-track-index="5"><div id="fk-wrap"><div class="fk-av"><div class="fk-ring"></div></div><div id="fk"><div class="n">Novaro</div><div class="d">Weltraum, einfach erklärt</div><div class="btn" id="fk-btn"><span class="a">Folgen</span><span class="b"><svg class="ck" width="44" height="44" viewBox="0 0 44 44"><path d="M8 23l9 9 19-20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48" stroke-dashoffset="48"/></svg>Gefolgt</span></div><div id="fk-shine"></div></div></div><div id="fk-rip"></div><div id="fk-touch"></div></div>
+      <div id="km0-box" class="km-box clip" data-start="33.65" data-duration="5.4" data-track-index="11"><div id="km0-wrap" class="km-wrap"><div class="km-ic"><div class="km-ring"></div><svg viewBox="0 0 100 100" width="118" height="118"><path d="M14 16 L86 16 Q94 16 94 24 L94 62 Q94 70 86 70 L44 70 L24 88 L28 70 L14 70 Q6 70 6 62 L6 24 Q6 16 14 16 Z" fill="none" stroke="#ffe7a8" stroke-width="6" stroke-linejoin="round"/><circle class="kd" cx="32" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="50" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="68" cy="43" r="6" fill="#ffd06a"/></svg></div><div class="km" id="km0"><div class="q">Was passiert, wenn er leer ist?</div><div class="s">Schreib es in die Kommentare 👇</div><div class="f"><div class="av"></div><div class="tx"><span id="km0-t" data-full="Er landet wieder?"></span><span class="cur" id="km0-c"></span></div><div class="ht" id="km0-h">❤️</div></div></div></div></div>
+      <div id="km1-box" class="km-box clip" data-start="56.16" data-duration="5.4" data-track-index="12"><div id="km1-wrap" class="km-wrap"><div class="km-ic"><div class="km-ring"></div><svg viewBox="0 0 100 100" width="118" height="118"><path d="M14 16 L86 16 Q94 16 94 24 L94 62 Q94 70 86 70 L44 70 L24 88 L28 70 L14 70 Q6 70 6 62 L6 24 Q6 16 14 16 Z" fill="none" stroke="#ffe7a8" stroke-width="6" stroke-linejoin="round"/><circle class="kd" cx="32" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="50" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="68" cy="43" r="6" fill="#ffd06a"/></svg></div><div class="km" id="km1"><div class="q">Welches Thema als Nächstes?</div><div class="s">Schreib es in die Kommentare 👇</div><div class="f"><div class="av"></div><div class="tx"><span id="km1-t" data-full="Mars-Mission!"></span><span class="cur" id="km1-c"></span></div><div class="ht" id="km1-h">❤️</div></div></div></div></div>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="60.07" data-track-index="9" data-volume="1"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="61.6" data-track-index="10" data-volume="0.3"></audio>
+    </div>
+    <img id="tex-day" src="assets/earth-blue-marble.jpg" style="display:none" alt="" />
+    <img id="tex-night" src="assets/earth-night.jpg" style="display:none" alt="" />
+    <img id="tex-topo" src="assets/earth-topology.png" style="display:none" alt="" />
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.from("#hookbig-in", { opacity: 0, scale: 1.3, duration: 0.35, ease: "power3.out" }, 0);
+      tl.to("#hookbig-in", { scale: 0.7, opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 3.6 - 0.32);
+      tl.to("#hookdim", { opacity: 0, duration: 0.3 }, 3.6 - 0.32);
+
+      tl.fromTo("#fk-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 12.78);
+      tl.fromTo(".fk-ring", { rotation: 0 }, { rotation: 200, duration: 5.4, ease: "none" }, 12.78);
+      tl.fromTo("#fk .n, #fk .d, #fk-btn", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.07, ease: "power3.out" }, 12.979999999999999);
+      tl.fromTo("#fk-touch", { opacity: 0, x: 240, y: 260, scale: 1.3 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, 13.68);
+      tl.to("#fk-touch", { scale: 0.72, duration: 0.14 }, 14.54); tl.to("#fk-touch", { scale: 1, duration: 0.25 }, 14.68);
+      tl.to("#fk-btn", { scale: 0.95, duration: 0.14 }, 14.54); tl.to("#fk-btn", { scale: 1, duration: 0.45, ease: "back.out(3)" }, 14.68);
+      tl.fromTo("#fk-rip", { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 3.2, duration: 0.7, ease: "power2.out", immediateRender: false }, 14.68);
+      tl.to("#fk-btn .a", { opacity: 0, duration: 0.18 }, 14.68); tl.to("#fk-btn .b", { opacity: 1, duration: 0.22 }, 14.73);
+      tl.to("#fk-btn .ck path", { attr: { "stroke-dashoffset": 0 }, duration: 0.45, ease: "power2.out" }, 14.83);
+      tl.fromTo("#fk-shine", { x: 0 }, { x: 1400, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 15.03);
+      tl.to("#fk-touch", { opacity: 0, scale: 0.6, duration: 0.4, ease: "power2.in" }, 15.379999999999999);
+      tl.to("#fk-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 17.68);
+
+      tl.fromTo("#km0-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 33.65);
+      tl.fromTo("#km0-wrap .km-ring", { rotation: 0 }, { rotation: 200, duration: 5.4, ease: "none" }, 33.65);
+      tl.fromTo("#km0 .q, #km0 .s, #km0 .f", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.08, ease: "power3.out" }, 33.85);
+      tl.fromTo("#km0-wrap .kd", { y: 0 }, { y: -7, duration: 0.25, stagger: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 33.949999999999996);
+      tl.fromTo({ n: 0 }, { n: 0 }, { n: 17, duration: 1.02, ease: "none", onUpdate: function () { const e = document.getElementById("km0-t"); e.textContent = Array.from(e.dataset.full).slice(0, Math.round(this.targets()[0].n)).join(""); } }, 34.65);
+      tl.fromTo("#km0-c", { opacity: 1 }, { opacity: 0, duration: 0.3, yoyo: true, repeat: 8, ease: "steps(1)" }, 34.25);
+      tl.fromTo("#km0-h", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }, 35.97);
+      tl.to("#km0-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 38.55);
+
+      tl.fromTo("#km1-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 56.16);
+      tl.fromTo("#km1-wrap .km-ring", { rotation: 0 }, { rotation: 200, duration: 5.4, ease: "none" }, 56.16);
+      tl.fromTo("#km1 .q, #km1 .s, #km1 .f", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.08, ease: "power3.out" }, 56.36);
+      tl.fromTo("#km1-wrap .kd", { y: 0 }, { y: -7, duration: 0.25, stagger: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 56.459999999999994);
+      tl.fromTo({ n: 0 }, { n: 0 }, { n: 13, duration: 0.78, ease: "none", onUpdate: function () { const e = document.getElementById("km1-t"); e.textContent = Array.from(e.dataset.full).slice(0, Math.round(this.targets()[0].n)).join(""); } }, 57.16);
+      tl.fromTo("#km1-c", { opacity: 1 }, { opacity: 0, duration: 0.3, yoyo: true, repeat: 8, ease: "steps(1)" }, 56.76);
+      tl.fromTo("#km1-h", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }, 58.239999999999995);
+      tl.to("#km1-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 61.059999999999995);
+      tl.to({}, { duration: 0.01 }, 61.6 - 0.01);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script type="module">
+      import * as K from "./assets/kino.js";
+      const { THREE, V, lerp, eio, eout, prog, cl, rnd } = K;
+      window.FMT = { W: 1080, H: 1920 };
+      const WORDS = [{"w": "Dieses", "s": 0.0, "e": 0.4}, {"w": "Raumschiff", "s": 0.48, "e": 0.96}, {"w": "fliegt", "s": 1.0, "e": 1.2}, {"w": "zur", "s": 1.24, "e": 1.36}, {"w": "Raumstation,", "s": 1.44, "e": 2.4}, {"w": "nur", "s": 2.48, "e": 2.64}, {"w": "um", "s": 2.72, "e": 2.8}, {"w": "danach", "s": 2.92, "e": 3.2}, {"w": "zu", "s": 3.24, "e": 3.28}, {"w": "verbrennen!", "s": 3.36, "e": 4.08}, {"w": "Heute", "s": 4.456, "e": 4.696}, {"w": "früh", "s": 4.776, "e": 5.016}, {"w": "soll", "s": 5.096, "e": 5.256}, {"w": "der", "s": 5.336, "e": 5.416}, {"w": "russische", "s": 5.456, "e": 5.816}, {"w": "Frachter", "s": 5.896, "e": 6.296}, {"w": "Progress", "s": 6.376, "e": 6.936}, {"w": "zur", "s": 7.016, "e": 7.176}, {"w": "ISS", "s": 7.256, "e": 7.736}, {"w": "starten.", "s": 7.816, "e": 8.496}, {"w": "Er", "s": 8.696, "e": 8.776}, {"w": "fliegt", "s": 8.856, "e": 9.096}, {"w": "auf", "s": 9.176, "e": 9.256}, {"w": "einer", "s": 9.336, "e": 9.496}, {"w": "Sojus-Rakete", "s": 9.576, "e": 10.456}, {"w": "aus", "s": 10.536, "e": 10.696}, {"w": "Baikonur", "s": 10.776, "e": 11.336}, {"w": "in", "s": 11.416, "e": 11.496}, {"w": "Kasachstan.", "s": 11.576, "e": 12.536}, {"w": "An", "s": 12.776, "e": 12.936}, {"w": "Bord", "s": 13.016, "e": 13.256}, {"w": "sind", "s": 13.309, "e": 13.416}, {"w": "rund", "s": 13.456, "e": 13.656}, {"w": "zweieinhalb", "s": 13.816, "e": 14.376}, {"w": "Tonnen", "s": 14.456, "e": 14.696}, {"w": "Nachschub.", "s": 14.776, "e": 15.456}, {"w": "Essen,", "s": 15.576, "e": 16.136}, {"w": "Wasser,", "s": 16.216, "e": 16.776}, {"w": "Sauerstoff", "s": 16.856, "e": 17.416}, {"w": "und", "s": 17.496, "e": 17.656}, {"w": "Treibstoff", "s": 17.736, "e": 18.296}, {"w": "für", "s": 18.336, "e": 18.376}, {"w": "die", "s": 18.416, "e": 18.456}, {"w": "Astronauten.", "s": 18.536, "e": 19.496}, {"w": "Das", "s": 19.736, "e": 19.896}, {"w": "Besondere:", "s": 19.976, "e": 20.736}, {"w": "Der", "s": 20.936, "e": 21.016}, {"w": "Frachter", "s": 21.096, "e": 21.496}, {"w": "findet", "s": 21.576, "e": 21.816}, {"w": "den", "s": 21.896, "e": 21.976}, {"w": "Weg", "s": 22.056, "e": 22.296}, {"w": "ganz", "s": 22.336, "e": 22.616}, {"w": "allein", "s": 22.736, "e": 23.096}, {"w": "und", "s": 23.176, "e": 23.256}, {"w": "dockt", "s": 23.376, "e": 23.576}, {"w": "automatisch", "s": 23.656, "e": 24.296}, {"w": "an.", "s": 24.376, "e": 24.856}, {"w": "Mit", "s": 25.096, "e": 25.176}, {"w": "seinen", "s": 25.256, "e": 25.496}, {"w": "Triebwerken", "s": 25.576, "e": 26.136}, {"w": "schiebt", "s": 26.216, "e": 26.376}, {"w": "er", "s": 26.456, "e": 26.536}, {"w": "sogar", "s": 26.589, "e": 26.776}, {"w": "die", "s": 26.896, "e": 27.016}, {"w": "ganze", "s": 27.136, "e": 27.416}, {"w": "Raumstation", "s": 27.496, "e": 28.216}, {"w": "wieder", "s": 28.296, "e": 28.456}, {"w": "nach", "s": 28.509, "e": 28.616}, {"w": "oben.", "s": 28.696, "e": 29.216}, {"w": "Denn", "s": 29.416, "e": 29.576}, {"w": "die", "s": 29.616, "e": 29.656}, {"w": "ISS", "s": 29.816, "e": 30.456}, {"w": "sinkt", "s": 30.576, "e": 30.776}, {"w": "ständig", "s": 30.936, "e": 31.256}, {"w": "ein", "s": 31.336, "e": 31.496}, {"w": "kleines", "s": 31.576, "e": 31.896}, {"w": "Stück", "s": 31.976, "e": 32.296}, {"w": "in", "s": 32.336, "e": 32.376}, {"w": "Richtung", "s": 32.456, "e": 32.696}, {"w": "Erde.", "s": 32.856, "e": 33.381}, {"w": "Was", "s": 33.647, "e": 33.807}, {"w": "glaubst", "s": 33.847, "e": 34.127}, {"w": "du:", "s": 34.247, "e": 34.567}, {"w": "Was", "s": 34.767, "e": 34.927}, {"w": "passiert", "s": 35.007, "e": 35.327}, {"w": "mit", "s": 35.407, "e": 35.487}, {"w": "dem", "s": 35.527, "e": 35.567}, {"w": "Frachter,", "s": 35.647, "e": 36.074}, {"w": "wenn", "s": 36.1, "e": 36.207}, {"w": "er", "s": 36.247, "e": 36.287}, {"w": "leer", "s": 36.367, "e": 36.527}, {"w": "ist?", "s": 36.607, "e": 37.087}, {"w": "Schreib", "s": 37.247, "e": 37.487}, {"w": "deinen", "s": 37.527, "e": 37.727}, {"w": "Tipp", "s": 37.767, "e": 37.967}, {"w": "in", "s": 38.007, "e": 38.047}, {"w": "die", "s": 38.087, "e": 38.127}, {"w": "Kommentare!", "s": 38.207, "e": 39.039}, {"w": "Nach", "s": 39.279, "e": 39.519}, {"w": "einigen", "s": 39.599, "e": 39.919}, {"w": "Monaten", "s": 39.999, "e": 40.479}, {"w": "packen", "s": 40.559, "e": 40.799}, {"w": "die", "s": 40.839, "e": 40.879}, {"w": "Astronauten", "s": 40.959, "e": 41.599}, {"w": "ihn", "s": 41.679, "e": 41.919}, {"w": "voll", "s": 41.999, "e": 42.239}, {"w": "mit", "s": 42.359, "e": 42.479}, {"w": "Müll.", "s": 42.559, "e": 43.079}, {"w": "Dann", "s": 43.279, "e": 43.519}, {"w": "fliegt", "s": 43.599, "e": 43.839}, {"w": "er", "s": 43.919, "e": 43.999}, {"w": "zurück", "s": 44.052, "e": 44.399}, {"w": "und", "s": 44.479, "e": 44.559}, {"w": "verglüht", "s": 44.639, "e": 45.119}, {"w": "als", "s": 45.239, "e": 45.359}, {"w": "Feuerball", "s": 45.519, "e": 45.999}, {"w": "in", "s": 46.039, "e": 46.079}, {"w": "der", "s": 46.159, "e": 46.239}, {"w": "Luft.", "s": 46.319, "e": 46.959}, {"w": "Was", "s": 47.039, "e": 47.199}, {"w": "übrig", "s": 47.279, "e": 47.599}, {"w": "bleibt,", "s": 47.679, "e": 48.052}, {"w": "stürzt", "s": 48.106, "e": 48.399}, {"w": "in", "s": 48.439, "e": 48.479}, {"w": "den", "s": 48.559, "e": 48.639}, {"w": "Pazifik,", "s": 48.719, "e": 49.439}, {"w": "an", "s": 49.479, "e": 49.519}, {"w": "den", "s": 49.599, "e": 49.759}, {"w": "einsamsten", "s": 49.839, "e": 50.479}, {"w": "Ort", "s": 50.559, "e": 50.719}, {"w": "im", "s": 50.799, "e": 50.879}, {"w": "Meer.", "s": 50.959, "e": 51.679}, {"w": "Bis", "s": 51.732, "e": 51.839}, {"w": "zum", "s": 51.919, "e": 52.079}, {"w": "nächsten", "s": 52.132, "e": 52.399}, {"w": "Land", "s": 52.479, "e": 52.719}, {"w": "sind", "s": 52.799, "e": 52.959}, {"w": "es", "s": 53.039, "e": 53.119}, {"w": "dort", "s": 53.199, "e": 53.359}, {"w": "rund", "s": 53.399, "e": 53.679}, {"w": "zweitausendsiebenhundert", "s": 53.719, "e": 55.039}, {"w": "Kilometer.", "s": 55.119, "e": 56.079}, {"w": "Zu", "s": 56.159, "e": 56.239}, {"w": "welchem", "s": 56.319, "e": 56.639}, {"w": "Thema", "s": 56.679, "e": 56.879}, {"w": "sollen", "s": 56.959, "e": 57.119}, {"w": "wir", "s": 57.199, "e": 57.279}, {"w": "das", "s": 57.359, "e": 57.439}, {"w": "nächste", "s": 57.519, "e": 57.759}, {"w": "Video", "s": 57.839, "e": 58.079}, {"w": "machen?", "s": 58.159, "e": 58.639}, {"w": "Schreib", "s": 58.719, "e": 58.959}, {"w": "es", "s": 58.999, "e": 59.039}, {"w": "in", "s": 59.119, "e": 59.159}, {"w": "die", "s": 59.199, "e": 59.279}, {"w": "Kommentare!", "s": 59.319, "e": 60.079}]; const CHUNKS = [[0.0, 4.08], [4.456, 8.496], [8.696, 12.536], [12.776, 15.456], [15.576, 19.496], [19.736, 24.856], [25.096, 29.216], [29.416, 33.381], [33.647, 39.039], [39.279, 43.079], [43.279, 46.959], [47.039, 51.679], [51.732, 56.079], [56.159, 60.079]];
+      const cap = K.captions(WORDS, CHUNKS, document.getElementById("cap-in"), 3.6, {});
+      const img = (id) => document.getElementById(id);
+      const imgsReady = Promise.all(["tex-day", "tex-night", "tex-topo"].map((id) => { const im = img(id); return im.complete ? Promise.resolve(im) : new Promise((r) => (im.onload = () => r(im))); }));
+      const E = K.setup(document.getElementById("stage"));
+      const cam = E.cam;
+      const TL = new THREE.TextureLoader();
+      const tex = async (f) => { const t = await TL.loadAsync("assets/tex/" + f); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+      // Beschriftungen, die an 3D-Objekten hängen
+      const LB = document.getElementById("labels"), WORD = document.getElementById("word");
+      const labels = [];
+      const label = (html, obj, r, o = {}) => { const d = document.createElement("div"); d.className = "pl"; d.innerHTML = html; LB.appendChild(d); const L = { d, obj, r, t0: o.t0 ?? 0, t1: o.t1 ?? 999, gap: o.gap ?? 40, size: o.size }; if (o.size) d.style.fontSize = o.size + "px"; labels.push(L); return L; };
+      const P = (v) => { const q = v.clone().project(cam); return [(q.x + 1) / 2 * 1080, (1 - q.y) / 2 * 1920]; };
+      const updLabels = (t) => { cam.updateMatrixWorld(true); labels.forEach((L) => { const p = L.obj.getWorldPosition(new THREE.Vector3()); const top = p.clone().add(cam.up.clone().multiplyScalar(L.r)); const [x] = P(p), [, y] = P(top);
+        const a = cl((t - L.t0) / 0.4) * (1 - cl((t - L.t1) / 0.4)); L.d.style.opacity = a; L.d.style.left = x + "px"; L.d.style.top = y - L.gap + "px"; L.d.style.transform = `translate(-50%,-100%) translateY(${(1 - a) * 20}px)`; }); };
+      let lastWord = ""; const word = (h, a) => { if (h !== lastWord) { WORD.innerHTML = h; lastWord = h; } WORD.style.opacity = a; WORD.style.transform = `translateY(${(1 - a) * 30}px)`; };
+      let renderAt = () => {};
+      const ready = imgsReady.then(async ([day, night, topo]) => {
+        const W = (w, ab = 0) => { const x = WORDS.find((q) => q.s >= ab - 0.01 && q.w.toLowerCase().replace(/[^a-zäöüß0-9]/g, "").startsWith(w)); return x ? x.s : ab; };
+        K.reseed(37);
+        // ===== Modelle (Nutzer 19.11.: „schönere 3D-Modelle“, keine echten Fotos) =====
+        // In szene.js eine Zeile "// @modelle" -> sauber_bau.py setzt diesen Code ein. Braucht THREE, E (Renderer), K.
+        // MO.vulcan(), MO.ariane6(), MO.falcon9(), MO.longMarch2F(), MO.pad(), MO.tiangong(), MO.shenzhou(), MO.iss(), MO.hayabusa2(), MO.asteroid({r,seed,top,stretch}), MO.flagTex('cn'|'pk'), MO.bepi(), MO.jwst(), MO.hera(), MO.dart(), MO.cubesat(), MO.suncatcher(), MO.rack(), MO.newGlenn(), MO.exhaust(len, rad, col), MO.smoke(scene, n), MO.kuiper(), MO.panelTex(...)
+        const MO = {};
+        {
+          const { RoomEnvironment } = await import("three/addons/environments/RoomEnvironment.js");
+          const pmM = new THREE.PMREMGenerator(E.R); MO.env = pmM.fromScene(new RoomEnvironment(), 0.04).texture;
+          // Kiste mit abgerundeten Kanten (Extrude mit Fase)
+          const RoundedBoxGeometry = function (w, h, d, _s = 2, r = 0.02) { const sh = new THREE.Shape(), x = -w / 2 + r, y = -h / 2 + r, W2 = w - 2 * r, H2 = h - 2 * r; sh.moveTo(x, y); sh.lineTo(x + W2, y); sh.lineTo(x + W2, y + H2); sh.lineTo(x, y + H2); sh.lineTo(x, y);
+            const g = new THREE.ExtrudeGeometry(sh, { depth: Math.max(0.001, d - 2 * r), bevelEnabled: true, bevelThickness: r, bevelSize: r, bevelSegments: 3, curveSegments: 4 }); g.translate(0, 0, -(d - 2 * r) / 2); g.computeVertexNormals(); return g; };
+          MO.RBox = RoundedBoxGeometry;
+          let sd = 7; const rr = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
+          // Fläche mit Rauschen, Nähten, Schrift -> {map, bump}
+          MO.panelTex = (o = {}) => {
+            const w = o.w ?? 1024, h = o.h ?? 2048, cv = document.createElement("canvas"); cv.width = w; cv.height = h; const g = cv.getContext("2d");
+            const bv = document.createElement("canvas"); bv.width = w; bv.height = h; const b = bv.getContext("2d");
+            g.fillStyle = o.base ?? "#c9ccd1"; g.fillRect(0, 0, w, h); b.fillStyle = "#808080"; b.fillRect(0, 0, w, h);
+            // Fleckiges Rauschen (Schaum / Lack)
+            const n = o.mottle ?? 0.05; for (let i = 0; i < (o.spots ?? 3500); i++) { const x = rr() * w, y = rr() * h, r = 2 + rr() * (o.spotR ?? 14), v = rr() < 0.5 ? 0 : 255;
+              g.fillStyle = `rgba(${v},${v},${v},${n * rr()})`; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); b.fillStyle = `rgba(${v},${v},${v},${0.25 * rr()})`; b.beginPath(); b.arc(x, y, r * 0.6, 0, 7); b.fill(); }
+            // Nähte
+            g.strokeStyle = o.seam ?? "rgba(0,0,0,.22)"; b.strokeStyle = "#3a3a3a";
+            for (const y of o.rings ?? []) { const yy = h - y * h; g.lineWidth = 3; g.beginPath(); g.moveTo(0, yy); g.lineTo(w, yy); g.stroke(); b.lineWidth = 4; b.beginPath(); b.moveTo(0, yy); b.lineTo(w, yy); b.stroke(); }
+            for (let i = 0; i < (o.vseams ?? 0); i++) { const x = (i + 0.5) / o.vseams * w; g.lineWidth = 2; g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); b.lineWidth = 3; b.beginPath(); b.moveTo(x, 0); b.lineTo(x, h); b.stroke(); }
+            // Rippen (Zwischenstufe)
+            if (o.ribs) for (let i = 0; i < o.ribs; i++) { const x = (i / o.ribs) * w; g.fillStyle = "rgba(255,255,255,.05)"; g.fillRect(x, 0, w / o.ribs * 0.35, h); b.fillStyle = "#b0b0b0"; b.fillRect(x, 0, w / o.ribs * 0.35, h); }
+            // Bänder
+            for (const [y0, y1, col] of o.bands ?? []) { g.fillStyle = col; g.fillRect(0, h - y1 * h, w, (y1 - y0) * h); }
+            // Senkrechte Schrift (u = Position um den Umfang 0..1, v = Höhe 0..1)
+            for (const L of o.text ?? []) { g.save(); g.translate(L.u * w, h - L.v * h); g.rotate(-Math.PI / 2); g.fillStyle = L.col ?? "#fff"; g.font = `900 ${L.size}px "Inter Display", Inter, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
+              if (L.spacing) g.letterSpacing = L.spacing + "px"; g.fillText(L.s, 0, 0); g.restore(); }
+            // Flaggen
+            for (const F of o.flags ?? []) { const fw = F.w * w, fh = F.h * h, x0 = F.u * w - fw / 2, y0 = h - F.v * h - fh / 2; g.save(); g.translate(x0 + fw / 2, y0 + fh / 2); g.rotate(-Math.PI / 2); const W2 = fh, H2 = fw;
+              if (F.k === "us") { for (let i = 0; i < 13; i++) { g.fillStyle = i % 2 ? "#fff" : "#b22234"; g.fillRect(-W2 / 2, -H2 / 2 + (i * H2) / 13, W2, H2 / 13 + 1); } g.fillStyle = "#3c3b6e"; g.fillRect(-W2 / 2, -H2 / 2, W2 * 0.4, H2 * 7 / 13); }
+              if (F.k === "eu") { g.fillStyle = "#003399"; g.fillRect(-W2 / 2, -H2 / 2, W2, H2); g.fillStyle = "#ffcc00"; for (let i = 0; i < 12; i++) { const a = (i / 12) * 6.283; g.beginPath(); g.arc(Math.cos(a) * H2 * 0.33, Math.sin(a) * H2 * 0.33, H2 * 0.04, 0, 7); g.fill(); } }
+              g.restore(); }
+            // Schmutz unten (Ruß)
+            if (o.soot) { const gr = g.createLinearGradient(0, h, 0, h - o.soot * h); gr.addColorStop(0, "rgba(30,20,15,.55)"); gr.addColorStop(1, "rgba(30,20,15,0)"); g.fillStyle = gr; g.fillRect(0, h - o.soot * h, w, o.soot * h); }
+            const map = new THREE.CanvasTexture(cv); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; const bump = new THREE.CanvasTexture(bv); return { map, bump };
+          };
+          MO.mat = (tex, o = {}) => new THREE.MeshStandardMaterial({ map: tex?.map, bumpMap: tex?.bump, bumpScale: o.bumpScale ?? 0.6, color: o.color ?? 0xffffff, metalness: o.metal ?? 0.05, roughness: o.rough ?? 0.55, envMap: MO.env, envMapIntensity: o.ei ?? 0.35, side: o.side ?? THREE.FrontSide, ...(o.extra ?? {}) });
+          MO.plain = (col, metal = 0.2, rough = 0.5, ei = 0.4, extra = {}) => new THREE.MeshStandardMaterial({ color: col, metalness: metal, roughness: rough, envMap: MO.env, envMapIntensity: ei, ...extra });
+          const SEG = 96;
+          const cyl = (r, h, mat, y, open = false) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, h, SEG, 1, open), mat); m.position.y = y + h / 2; return m; };
+          // Ogive (Spitze): Profilpunkte von r bis 0 über Höhe h
+          const ogive = (r, h, n = 40, blunt = 0.06) => { const pts = []; for (let i = 0; i <= n; i++) { const f = i / n; const rad = r * Math.sqrt(Math.max(0, 1 - Math.pow(f, 1.9))) * (1 - blunt) + r * blunt * (1 - f); pts.push(new THREE.Vector2(Math.max(0.001, rad * (f < 1 ? 1 : 0)), f * h)); } return pts; };
+          const lathe = (pts, mat, phi0 = 0, phi = Math.PI * 2) => new THREE.Mesh(new THREE.LatheGeometry(pts, SEG, phi0, phi), mat);
+          // Düse (Glocke)
+          MO.nozzle = (r0, r1, h, mat) => { const pts = []; for (let i = 0; i <= 20; i++) { const f = i / 20; pts.push(new THREE.Vector2(r0 + (r1 - r0) * Math.pow(f, 0.6), -f * h)); } const m = lathe(pts, mat); m.material.side = THREE.DoubleSide; return m; };
+          const nozM = () => MO.plain(0x3a3330, 0.85, 0.38, 0.6, { side: THREE.DoubleSide });
+          // ---------- Abgasstrahl (Shader) ----------
+          MO.exhaust = (len, rad, hot = [1, 0.95, 0.85], warm = [1, 0.55, 0.18]) => {
+            const geo = new THREE.CylinderGeometry(rad * 0.55, rad * 1.6, len, 48, 24, true); geo.translate(0, -len / 2, 0);
+            const mat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, toneMapped: false,
+              uniforms: { t: { value: 0 }, power: { value: 1 }, len: { value: len }, hot: { value: new THREE.Vector3(...hot) }, warm: { value: new THREE.Vector3(...warm) } },
+              vertexShader: `varying vec2 vU; varying vec3 vN; varying vec3 vV; void main(){ vU = uv; vec4 mv = modelViewMatrix * vec4(position,1.); vN = normalize(normalMatrix*normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix*mv; }`,
+              fragmentShader: `uniform float t; uniform float power; uniform vec3 hot; uniform vec3 warm; varying vec2 vU; varying vec3 vN; varying vec3 vV;
+                float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)))*43758.5453); }
+                float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f); return mix(mix(h(i),h(i+vec2(1,0)),f.x), mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x), f.y); }
+                void main(){ float y = 1.-vU.y; float rim = abs(dot(vN, vV)); float core = pow(rim, 1.1);
+                  float fl = n(vec2(vU.x*12., y*8. - t*22.)) * .5 + n(vec2(vU.x*30., y*20. - t*40.)) * .5;
+                  float diam = .75 + .25*sin(y*60. - t*3.);
+                  float fade = pow(1.-y, 1.4) * smoothstep(0., .04, y + .02);
+                  vec3 c = mix(warm, hot, pow(core, 4.) * pow(1.-y, 3.));
+                  float a = core * fade * (0.55 + .45*fl) * diam * power;
+                  gl_FragColor = vec4(c * a * 1.9, a); }` });
+            const m = new THREE.Mesh(geo, mat); m.renderOrder = 5; m.userData.mat = mat; return m;
+          };
+          // ---------- Rauch (weiche Wolken) ----------
+          const smokeTexC = (() => { const s = 256, c = document.createElement("canvas"); c.width = c.height = s; const g = c.getContext("2d"); for (let i = 0; i < 26; i++) { const x = s / 2 + (rr() - 0.5) * s * 0.45, y = s / 2 + (rr() - 0.5) * s * 0.45, r = s * (0.12 + rr() * 0.2); const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, "rgba(255,255,255,.35)"); gr.addColorStop(1, "rgba(255,255,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, s, s); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+          MO.smoke = (scene, n, col = 0xc9ccd4) => { const list = []; for (let i = 0; i < n; i++) { const m = new THREE.SpriteMaterial({ map: smokeTexC, color: col, transparent: true, depthWrite: false, opacity: 0 }); m.rotation = rr() * 6.28; const s = new THREE.Sprite(m); scene.add(s); list.push(s); } return list; };
+          MO.glow = (col) => K.glowTex(col);
+        
+          // ================= VULCAN =================
+          MO.vulcan = () => {
+            const g = new THREE.Group(), boost = new THREE.Group(), up = new THREE.Group(); g.add(boost); g.add(up);
+            const foam = MO.panelTex({ base: "#c8773e", mottle: 0.18, spots: 9000, spotR: 10, rings: [0.12, 0.33, 0.55, 0.78, 0.96], vseams: 4, seam: "rgba(90,40,10,.35)", soot: 0.1,
+              text: [{ s: "ULA", u: 0.25, v: 0.62, size: 210, col: "rgba(255,255,255,.92)", spacing: 30 }, { s: "VULCAN", u: 0.75, v: 0.5, size: 120, col: "rgba(255,255,255,.85)", spacing: 24 }],
+              flags: [{ k: "us", u: 0.25, v: 0.86, w: 0.07, h: 0.07 }] });
+            const bm = MO.mat(foam, { rough: 0.78, ei: 0.25, bumpScale: 1.2 });
+            boost.add(cyl(2.7, 33, bm, 0));
+            const aft = cyl(2.75, 2.2, MO.plain(0x2a2b2f, 0.5, 0.5, 0.4), -0.6); boost.add(aft);
+            const isTex = MO.panelTex({ base: "#1c1d21", mottle: 0.06, ribs: 64, rings: [0.1, 0.9] }); boost.add(cyl(2.72, 3, MO.mat(isTex, { metal: 0.45, rough: 0.45, ei: 0.5 }), 33));
+            // BE-4 Triebwerke
+            for (const s of [-1, 1]) { const nz = MO.nozzle(0.55, 1.15, 2.6, nozM()); nz.position.set(s * 1.2, -0.6, 0); boost.add(nz); }
+            // 6 Booster GEM 63XL
+            const srbT = MO.panelTex({ base: "#cfd2d6", mottle: 0.05, rings: [0.25, 0.5, 0.75], soot: 0.08, bands: [[0, 0.05, "#2a2b2f"]] });
+            const srbM = MO.mat(srbT, { rough: 0.5 });
+            const srbs = []; for (let i = 0; i < 6; i++) { const a = (i / 6) * Math.PI * 2 + Math.PI / 6; const sg = new THREE.Group(); sg.position.set(Math.cos(a) * 3.55, 0, Math.sin(a) * 3.55);
+              sg.add(cyl(0.82, 20, srbM, 0)); const nose = lathe(ogive(0.82, 2.6), MO.plain(0xcfd2d6, 0.05, 0.45, 0.35)); nose.position.y = 20; sg.add(nose);
+              const nz = MO.nozzle(0.4, 0.62, 1.1, nozM()); nz.position.y = 0; nz.rotation.z = 0; sg.add(nz);
+              for (const y of [3, 17]) { const st = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1.0, 8), MO.plain(0x8a8d94, 0.8, 0.35)); st.position.set(-Math.cos(a) * 0.95, y, -Math.sin(a) * 0.95); st.rotation.z = Math.PI / 2; st.rotation.y = -a; sg.add(st); }
+              boost.add(sg); srbs.push(sg); }
+            // Oberstufe + Verkleidung
+            const cenT = MO.panelTex({ base: "#c6c9ce", mottle: 0.04, rings: [0.5] }); up.add(cyl(2.7, 12, MO.mat(cenT, { metal: 0.15, rough: 0.4 }), 36));
+            const fair = new THREE.Group(); fair.position.y = 48; up.add(fair);
+            const fT = MO.panelTex({ base: "#d3d6da", mottle: 0.035, rings: [0.35], text: [{ s: "ULA", u: 0.25, v: 0.45, size: 260, col: "#1f4aa8", spacing: 20 }], flags: [{ k: "us", u: 0.75, v: 0.45, w: 0.09, h: 0.12 }] });
+            const fM = MO.mat(fT, { rough: 0.38, ei: 0.4, side: THREE.DoubleSide });
+            const halves = [0, 1].map((k) => { const h = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(2.7, 2.7, 10, SEG / 2, 1, true, k * Math.PI, Math.PI), fM); c.position.y = 5; h.add(c);
+              const tip = lathe(ogive(2.7, 9), MO.plain(0xd3d6da, 0.05, 0.38, 0.4, { side: THREE.DoubleSide }), k * Math.PI, Math.PI); tip.position.y = 10; h.add(tip); fair.add(h); return h; });
+            const seamR = new THREE.Mesh(new THREE.TorusGeometry(2.71, 0.03, 6, SEG), MO.plain(0x9a9ca2, 0.6, 0.4)); seamR.rotation.x = Math.PI / 2; seamR.position.y = 48; up.add(seamR);
+            // 40 Satelliten (im Fairing)
+            const sats = new THREE.Group(); fair.add(sats);
+            const disp = cyl(0.7, 13, MO.plain(0x50545c, 0.7, 0.4), 0); sats.add(disp);
+            for (let lv = 0; lv < 10; lv++) for (let s = 0; s < 4; s++) { const a = (s / 4) * Math.PI * 2 + 0.785; const k = MO.kuiperFlat(); k.position.set(Math.cos(a) * 1.55, 0.7 + lv * 1.2, Math.sin(a) * 1.55); k.rotation.y = -a + Math.PI / 2; sats.add(k); }
+            sats.visible = false;
+            return { g, boost, up, halves, sats, srbs };
+          };
+          // Flacher Satellit (gestapelt)
+          const cellT = (() => { const c = document.createElement("canvas"); c.width = 512; c.height = 256; const g = c.getContext("2d"); g.fillStyle = "#0d1630"; g.fillRect(0, 0, 512, 256); for (let y = 0; y < 256; y += 32) for (let x = 0; x < 512; x += 32) { g.fillStyle = `rgb(${20 + rr() * 10},${35 + rr() * 15},${80 + rr() * 30})`; g.fillRect(x + 2, y + 2, 28, 28); } g.strokeStyle = "rgba(200,210,230,.35)"; g.lineWidth = 1; for (let x = 0; x < 512; x += 32) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, 256); g.stroke(); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+          MO.cellM = () => new THREE.MeshStandardMaterial({ map: cellT, metalness: 0.6, roughness: 0.22, envMap: MO.env, envMapIntensity: 1.0 });
+          const mliT = (() => { const c = document.createElement("canvas"); c.width = c.height = 512; const g = c.getContext("2d"); g.fillStyle = "#b58a34"; g.fillRect(0, 0, 512, 512); for (let i = 0; i < 900; i++) { const x = rr() * 512, y = rr() * 512; g.strokeStyle = `rgba(${rr() < 0.5 ? "255,240,190" : "90,60,10"},${0.15 + rr() * 0.3})`; g.lineWidth = 1 + rr() * 3; g.beginPath(); g.moveTo(x, y); g.lineTo(x + (rr() - 0.5) * 80, y + (rr() - 0.5) * 80); g.stroke(); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+          MO.mliM = () => new THREE.MeshStandardMaterial({ map: mliT, bumpMap: mliT, bumpScale: 2, metalness: 0.95, roughness: 0.28, envMap: MO.env, envMapIntensity: 1.3 });
+          MO.kuiperFlat = () => { const g = new THREE.Group(); const b = new THREE.Mesh(RoundedBoxGeometry(1.45, 1.0, 0.32, 2, 0.03), MO.plain(0x2c3038, 0.55, 0.45, 0.6)); g.add(b);
+            const p = new THREE.Mesh(new THREE.PlaneGeometry(1.35, 0.9), MO.cellM()); p.position.z = 0.165; g.add(p); const m = new THREE.Mesh(new THREE.PlaneGeometry(1.35, 0.9), MO.mliM()); m.position.z = -0.165; m.rotation.y = Math.PI; g.add(m); return g; };
+        
+          // ================= ARIANE 6 =================
+          MO.ariane6 = () => {
+            const g = new THREE.Group();
+            const coreT = MO.panelTex({ base: "#cfd2d6", mottle: 0.04, rings: [0.2, 0.45, 0.7, 0.92], soot: 0.06, text: [{ s: "ARIANE 6", u: 0.25, v: 0.55, size: 150, col: "#1b2a4a", spacing: 18 }], flags: [{ k: "eu", u: 0.25, v: 0.85, w: 0.08, h: 0.06 }] });
+            g.add(cyl(2.7, 30, MO.mat(coreT, { rough: 0.5 }), 0));
+            g.add(cyl(2.72, 1.4, MO.plain(0x1e2230, 0.4, 0.5), 30));
+            g.add(cyl(2.7, 6, MO.mat(MO.panelTex({ base: "#cbced2", mottle: 0.04 }), { rough: 0.45 }), 31.4));
+            const fT = MO.panelTex({ base: "#d4d7db", mottle: 0.03, rings: [0.4], text: [{ s: "esa", u: 0.25, v: 0.45, size: 240, col: "#003247" }] });
+            g.add(cyl(2.7, 10, MO.mat(fT, { rough: 0.38 }), 37.4)); const tip = lathe(ogive(2.7, 9), MO.plain(0xd4d7db, 0.05, 0.38, 0.4)); tip.position.y = 47.4; g.add(tip);
+            const nz = MO.nozzle(0.8, 1.35, 2.4, nozM()); nz.position.y = 0; g.add(nz);
+            const bT = MO.panelTex({ base: "#c8cbd0", mottle: 0.05, rings: [0.3, 0.6], soot: 0.08 });
+            const boosters = []; for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2 + 0.785; const sg = new THREE.Group(); sg.position.set(Math.cos(a) * 4.25, 0, Math.sin(a) * 4.25);
+              sg.add(cyl(1.5, 15, MO.mat(bT, { rough: 0.5 }), 0)); const n = lathe(ogive(1.5, 4.2), MO.plain(0xc8cbd0, 0.05, 0.45, 0.35)); n.position.y = 15; sg.add(n);
+              const z = MO.nozzle(0.6, 1.05, 1.8, nozM()); sg.add(z); g.add(sg); boosters.push(sg); }
+            return { g, boosters };
+          };
+        
+          // ================= FALCON 9 =================
+          MO.falcon9 = () => {
+            const g = new THREE.Group(); const R = 1.85;
+            const s1T = MO.panelTex({ base: "#d0d3d7", mottle: 0.04, rings: [0.15, 0.35, 0.55, 0.75, 0.93], soot: 0.22, text: [{ s: "SPACEX", u: 0.25, v: 0.55, size: 150, col: "#15171c", spacing: 26 }] });
+            g.add(cyl(R, 42, MO.mat(s1T, { rough: 0.5 }), 0));
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2 + 0.785; const leg = new THREE.Mesh(new THREE.BoxGeometry(0.5, 9, 0.18), MO.plain(0x24262b, 0.4, 0.55)); leg.position.set(Math.cos(a) * (R + 0.08), 4.5, Math.sin(a) * (R + 0.08)); leg.rotation.y = -a + Math.PI / 2; g.add(leg); }
+            g.add(cyl(R + 0.01, 4.5, MO.plain(0x141518, 0.45, 0.4, 0.5), 42));
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2; const fin = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.8, 0.12), MO.plain(0x3a3c42, 0.8, 0.35)); fin.position.set(Math.cos(a) * (R + 0.45), 45.5, Math.sin(a) * (R + 0.45)); fin.rotation.y = -a + Math.PI / 2; g.add(fin); }
+            g.add(cyl(R, 9, MO.mat(MO.panelTex({ base: "#cdd0d4", mottle: 0.04 }), { rough: 0.45 }), 46.5));
+            const fa = new THREE.Mesh(new THREE.CylinderGeometry(2.6, R, 2.5, SEG), MO.plain(0xd4d7db, 0.05, 0.4, 0.4)); fa.position.y = 56.75; g.add(fa);
+            g.add(cyl(2.6, 6.5, MO.mat(MO.panelTex({ base: "#d4d7db", mottle: 0.03 }), { rough: 0.38 }), 58)); const tip = lathe(ogive(2.6, 6.2), MO.plain(0xd4d7db, 0.05, 0.38, 0.4)); tip.position.y = 64.5; g.add(tip);
+            for (let i = 0; i < 9; i++) { const a = (i / 8) * Math.PI * 2, r = i === 8 ? 0 : 1.2; const nz = MO.nozzle(0.22, 0.42, 1.1, nozM()); nz.position.set(Math.cos(a) * r, 0, Math.sin(a) * r); g.add(nz); }
+            return { g };
+          };
+          // ================= Flaggen-Textur (cn, pk) =================
+          MO.flagTex = (k) => { const c = document.createElement("canvas"); c.width = 600; c.height = 400; const g = c.getContext("2d");
+            const star = (x, y, r, rot = 0) => { g.beginPath(); for (let i = 0; i < 10; i++) { const a = rot - Math.PI / 2 + (i * Math.PI) / 5, rr2 = i % 2 ? r * 0.38 : r; g.lineTo(x + Math.cos(a) * rr2, y + Math.sin(a) * rr2); } g.closePath(); g.fill(); };
+            if (k === "cn") { g.fillStyle = "#de2910"; g.fillRect(0, 0, 600, 400); g.fillStyle = "#ffde00"; star(100, 100, 60); [[200, 40], [240, 80], [240, 140], [200, 180]].forEach(([x, y]) => star(x, y, 20, 0.5)); }
+            if (k === "pk") { g.fillStyle = "#fff"; g.fillRect(0, 0, 150, 400); g.fillStyle = "#01411c"; g.fillRect(150, 0, 450, 400); g.fillStyle = "#fff"; g.beginPath(); g.arc(375, 200, 120, 0, 7); g.fill(); g.fillStyle = "#01411c"; g.beginPath(); g.arc(405, 170, 105, 0, 7); g.fill(); g.fillStyle = "#fff"; star(430, 160, 40, 0.6); }
+            const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+          const white = () => MO.plain(0xc9ccd1, 0.1, 0.5, 0.45);
+          const wing = (w, h, mat, frame = 0x8a8f99, back = null) => { const g = new THREE.Group(); const p = new THREE.Mesh(new THREE.BoxGeometry(w, 0.06, h), [MO.plain(frame, 0.6, 0.4), MO.plain(frame, 0.6, 0.4), mat, back ?? MO.plain(0x30343c, 0.5, 0.5), MO.plain(frame, 0.6, 0.4), MO.plain(frame, 0.6, 0.4)]); g.add(p); return g; };
+        
+          // ================= LANGER MARSCH 2F (Einheit Meter) =================
+          MO.longMarch2F = () => {
+            const g = new THREE.Group(); const R = 1.675;
+            const s1 = MO.panelTex({ base: "#d6d8da", mottle: 0.035, rings: [0.12, 0.45, 0.8], soot: 0.12, text: [{ s: "中国航天", u: 0.25, v: 0.6, size: 170, col: "#c8102e", spacing: 30 }], flags: [] });
+            g.add(cyl(R, 28.5, MO.mat(s1, { rough: 0.5 }), 0));
+            const fl = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.4), new THREE.MeshStandardMaterial({ map: MO.flagTex("cn"), roughness: 0.6 })); fl.position.set(0, 21, R + 0.01); g.add(fl);
+            g.add(cyl(R + 0.01, 1.2, MO.plain(0x3a3d44, 0.4, 0.5), 28.5));
+            g.add(cyl(R, 12, MO.mat(MO.panelTex({ base: "#d6d8da", mottle: 0.03, rings: [0.5] }), { rough: 0.5 }), 29.7));
+            const fa = new THREE.Mesh(new THREE.CylinderGeometry(1.9, R, 1.2, SEG), white()); fa.position.y = 42.3; g.add(fa);
+            g.add(cyl(1.9, 7.5, MO.mat(MO.panelTex({ base: "#dadcdf", mottle: 0.03, vseams: 2 }), { rough: 0.42 }), 42.9));
+            const tip = lathe(ogive(1.9, 4.2, 40, 0.15), white()); tip.position.y = 50.4; g.add(tip);
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2 + 0.4; const gf = new THREE.Mesh(new THREE.BoxGeometry(1.3, 1.1, 0.12), MO.plain(0x8b9099, 0.7, 0.35)); gf.position.set(Math.cos(a) * 2.35, 45.5, Math.sin(a) * 2.35); gf.rotation.y = -a + Math.PI / 2; g.add(gf); }
+            const tower = new THREE.Group(); tower.position.y = 54.3; g.add(tower); tower.add(cyl(0.38, 6.5, white(), 0)); const tt = lathe(ogive(0.38, 1.3), white()); tt.position.y = 6.5; tower.add(tt);
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2; const nz = MO.nozzle(0.1, 0.22, 0.5, nozM()); nz.position.set(Math.cos(a) * 0.38, 1.0, Math.sin(a) * 0.38); nz.rotation.z = Math.cos(a) * 0.9; nz.rotation.x = -Math.sin(a) * 0.9; tower.add(nz); }
+            const boosters = [];
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2 + Math.PI / 4; const b = new THREE.Group(); b.position.set(Math.cos(a) * (R + 1.15), 0, Math.sin(a) * (R + 1.15)); g.add(b);
+              b.add(cyl(1.125, 13.5, MO.mat(MO.panelTex({ base: "#d4d6d9", mottle: 0.035, rings: [0.5], soot: 0.15 }), { rough: 0.5 }), 0));
+              const c = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 1.125, 2.6, SEG), white()); c.position.y = 14.8; b.add(c);
+              const fin = new THREE.Mesh(new THREE.BoxGeometry(0.1, 2.2, 1.5), MO.plain(0xbfc3c8, 0.3, 0.5)); fin.position.set(Math.cos(a) * 1.4, 1.2, Math.sin(a) * 1.4); fin.rotation.y = -a; b.add(fin);
+              const nz = MO.nozzle(0.35, 0.6, 1.3, nozM()); b.add(nz); boosters.push(b); }
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2; const nz = MO.nozzle(0.35, 0.6, 1.3, nozM()); nz.position.set(Math.cos(a) * 0.8, 0, Math.sin(a) * 0.8); g.add(nz); }
+            return { g, tower, boosters };
+          };
+          // ================= Startturm =================
+          MO.pad = () => { const g = new THREE.Group(); const m = MO.plain(0x6e3b2a, 0.5, 0.6, 0.4), w = MO.plain(0x9aa0a8, 0.6, 0.5);
+            const base = new THREE.Mesh(new THREE.BoxGeometry(30, 4, 30), MO.plain(0x5a5c60, 0.1, 0.9, 0.2)); base.position.y = -2; g.add(base);
+            for (const [x, z] of [[-9, -4], [-9, 4], [-15, -4], [-15, 4]]) { const c = new THREE.Mesh(new THREE.BoxGeometry(0.6, 70, 0.6), m); c.position.set(x, 35, z); g.add(c); }
+            for (let y = 4; y < 70; y += 5) { const b = new THREE.Mesh(new THREE.BoxGeometry(7, 0.5, 9), m); b.position.set(-12, y, 0); g.add(b); }
+            for (const y of [20, 34, 46]) { const arm = new THREE.Mesh(new THREE.BoxGeometry(6, 0.8, 2), w); arm.position.set(-6, y, 0); g.add(arm); }
+            return g; };
+        
+          // ================= TIANGONG (Einheit Meter) =================
+          MO.tiangong = () => { const g = new THREE.Group(); const hullT = MO.panelTex({ base: "#cfd2d6", mottle: 0.05, spots: 5000, vseams: 8, rings: [0.2, 0.4, 0.6, 0.8], w: 1024, h: 1024 });
+            const hull = MO.mat(hullT, { rough: 0.55, bumpScale: 1 }), dark = MO.plain(0x3a3e46, 0.6, 0.4), gold = MO.mliM(); const cell = MO.cellM();
+            const mod = (r, L, mat) => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, L, SEG), mat); m.rotation.z = Math.PI / 2; return m; };
+            const core = new THREE.Group(); g.add(core); const tc = mod(2.1, 13, hull); tc.position.x = -6.5; core.add(tc); const tn = mod(1.4, 3, hull); tn.position.x = 1.5; core.add(tn);
+            const node = new THREE.Mesh(new THREE.SphereGeometry(1.5, 48, 32), hull); node.position.x = 3.6; core.add(node);
+            const aft = mod(1.6, 1.5, gold); aft.position.x = -13.7; core.add(aft);
+            for (const s of [-1, 1]) { const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 4, 12), dark); arm.position.set(-6, 0, s * 4); arm.rotation.x = Math.PI / 2; core.add(arm);
+              const w = wing(4, 12, cell); w.position.set(-6, 0, s * 12); core.add(w); }
+            const labs = [];
+            for (const s of [-1, 1]) { const lab = new THREE.Group(); lab.position.set(3.6, 0, s * 1.4); lab.rotation.y = s * Math.PI / 2; g.add(lab);
+              const lm = mod(2.1, 13, hull); lm.position.x = 8.5; lab.add(lm); const lc = mod(1.4, 2, hull); lc.position.x = 1; lab.add(lc); const back = mod(2.0, 3, gold); back.position.x = 16.5; lab.add(back);
+              const mast = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 8, 12), dark); mast.position.set(15.5, 4, 0); lab.add(mast);
+              for (const z of [-1, 1]) { const w = wing(3.6, 26, cell); w.position.set(15.5, 8, z * 14); lab.add(w); }
+              labs.push(lab); }
+            const port = new THREE.Object3D(); port.position.set(5.1, 0, 0); g.add(port);
+            return { g, port }; };
+        
+          // ================= SHENZHOU (Einheit Meter, Nase +x) =================
+          MO.shenzhou = () => { const g = new THREE.Group(); const hull = MO.mat(MO.panelTex({ base: "#c4c7cc", mottle: 0.05, w: 512, h: 512 }), { rough: 0.55 });
+            const om = new THREE.Mesh(new THREE.SphereGeometry(1.1, 40, 28), hull); om.scale.set(1.3, 1, 1); om.position.x = 2.6; g.add(om);
+            const dock = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.6, 32), MO.plain(0x8a8f99, 0.7, 0.35)); dock.rotation.z = Math.PI / 2; dock.position.x = 4.2; g.add(dock);
+            const dm = lathe([[0.5, 0], [1.25, 1.1], [1.25, 2.0]].map(([r, y]) => new THREE.Vector2(r, y)), MO.plain(0x6b5b48, 0.4, 0.6)); dm.rotation.z = -Math.PI / 2; dm.position.x = 1.1; g.add(dm);
+            const sm = new THREE.Mesh(new THREE.CylinderGeometry(1.4, 1.4, 2.9, SEG), MO.mliM()); sm.rotation.z = Math.PI / 2; sm.position.x = -2.4; g.add(sm);
+            for (const s of [-1, 1]) { const w = wing(1.8, 7.2, MO.cellM()); w.position.set(-2.4, 0, s * 5.2); g.add(w); }
+            const nz = MO.nozzle(0.3, 0.55, 0.8, nozM()); nz.rotation.z = Math.PI / 2; nz.position.x = -3.85; g.add(nz);
+            const fl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.6), new THREE.MeshStandardMaterial({ map: MO.flagTex("cn"), roughness: 0.6 })); fl.position.set(-2.4, 0.4, 1.42); g.add(fl);
+            return { g }; };
+        
+          // ================= ISS (Einheit Meter) =================
+          MO.iss = () => { const g = new THREE.Group(); const hull = MO.mat(MO.panelTex({ base: "#cfd2d6", mottle: 0.05, vseams: 6, w: 512, h: 512 }), { rough: 0.55 }); const tr = MO.plain(0x9aa0a8, 0.7, 0.4);
+            const truss = new THREE.Mesh(new THREE.BoxGeometry(100, 2.5, 2.5), tr); g.add(truss);
+            const cellO = new THREE.MeshStandardMaterial({ color: 0x8a6a3a, metalness: 0.6, roughness: 0.35, envMap: MO.env, envMapIntensity: 0.6 });
+            for (const x of [-44, -32, 32, 44]) for (const s of [-1, 1]) { const w = wing(11, 34, cellO, 0x6a6e76); w.position.set(x, 0, s * 19); w.rotation.z = 0.2; g.add(w); }
+            for (const x of [-16, 16]) { const r = wing(4, 12, MO.plain(0xe8e8e8, 0.1, 0.6)); r.position.set(x, -3, 0); r.rotation.x = Math.PI / 2; g.add(r); }
+            const mods = [[0, -4, 0, 2.2, 30, "z"], [0, -4, -18, 2.2, 10, "x"], [6, -4, -12, 2.2, 10, "x"], [-6, -4, -12, 2.2, 8, "x"]];
+            for (const [x, y, z, r, L, ax] of mods) { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, L, 48), hull); if (ax === "z") m.rotation.x = Math.PI / 2; else m.rotation.z = Math.PI / 2; m.position.set(x, y, z); g.add(m); }
+            return { g }; };
+        
+          // ================= HAYABUSA2 (Einheit Meter) =================
+          MO.hayabusa2 = () => { const g = new THREE.Group(); const gold = MO.mliM(), dark = MO.plain(0x2c3038, 0.6, 0.4), alu = MO.plain(0xb9bdc4, 0.9, 0.28, 1.1);
+            const body = new THREE.Mesh(RoundedBoxGeometry(1.6, 1.25, 1.0, 2, 0.03), gold); g.add(body);
+            const top = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.04, 1.04), MO.plain(0xe0e2e6, 0.2, 0.5)); top.position.y = 0.64; g.add(top);
+            for (const s of [-1, 1]) { const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.4, 10), alu); arm.rotation.x = Math.PI / 2; arm.position.set(0, 0.2, s * 0.7); g.add(arm);
+              for (let i = 0; i < 3; i++) { const w = wing(1.15, 0.95, MO.cellM(), 0x50545c, MO.cellM()); w.rotation.x = Math.PI / 2; w.position.set(0, 0.2, s * (1.4 + i * 0.98)); g.add(w); } }
+            const hga = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.05, 48), MO.plain(0xd8dadd, 0.3, 0.4)); hga.position.set(0.25, 0.75, 0); g.add(hga);
+            const ka = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.05, 0.16, 32, 1, true), MO.plain(0xe8e8ea, 0.3, 0.4, 0.4, { side: THREE.DoubleSide })); ka.position.set(-0.45, 0.78, 0.2); g.add(ka);
+            const horn = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.16, 1.0, 24), alu); horn.position.set(0.3, -1.1, 0); g.add(horn);
+            const ip = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.7, 0.7), dark); ip.position.set(-0.84, -0.05, 0); g.add(ip);
+            const engines = []; [[-0.18, -0.18], [-0.18, 0.18], [0.18, -0.18], [0.18, 0.18]].forEach(([y, z]) => { const e = new THREE.Group(); e.position.set(-0.9, y - 0.05, z); g.add(e);
+              const ring = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.06, 32), alu); ring.rotation.z = Math.PI / 2; e.add(ring);
+              const grid = new THREE.Mesh(new THREE.CircleGeometry(0.1, 32), new THREE.MeshBasicMaterial({ color: 0x1b2a55, toneMapped: false })); grid.rotation.y = -Math.PI / 2; grid.position.x = -0.035; e.add(grid);
+              const ex = MO.exhaust(3.5, 0.1, [0.75, 0.88, 1], [0.25, 0.4, 1]); ex.rotation.z = -Math.PI / 2; ex.position.x = -0.04; e.add(ex); e.userData = { grid, ex }; engines.push(e); });
+            return { g, engines }; };
+        
+          // ================= ASTEROIDEN =================
+          MO.asteroid = (o = {}) => { const r = o.r ?? 1; let s = o.seed ?? 3; const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+            const geo = new THREE.SphereGeometry(1, 220, 150); const p = geo.attributes.position; const v = new THREE.Vector3();
+            const craters = []; for (let i = 0; i < (o.craters ?? 40); i++) craters.push([new THREE.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(), 0.05 + rnd() * 0.25, 0.02 + rnd() * 0.05]);
+            const boulders = []; for (let i = 0; i < 260; i++) boulders.push([new THREE.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(), 0.015 + rnd() * 0.05, 0.01 + rnd() * 0.03]);
+            const waves = []; for (let i = 0; i < 14; i++) waves.push([new THREE.Vector3(rnd() - 0.5, rnd() - 0.5, rnd() - 0.5).normalize(), 2 + rnd() * 9, rnd() * 6.28, 0.035 / (1 + i * 0.35)]);
+            const col = []; for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).normalize(); let d = 1;
+              if (o.top) d *= 0.78 + 0.32 * Math.pow(1 - Math.abs(v.y), 1.6) - 0.05 * Math.abs(v.y);
+              for (const [dx, f, ph, am] of waves) d += am * Math.sin(v.dot(dx) * f + ph);
+              for (const [c, cr, dp] of craters) { const a = v.angleTo(c); if (a < cr) d -= dp * (1 - (a / cr) ** 2); else if (a < cr * 1.3) d += dp * 0.3 * (1 - (a - cr) / (cr * 0.3)); }
+              for (const [c, br, h] of boulders) { const a = v.angleTo(c); if (a < br) d += h * Math.cos((a / br) * Math.PI / 2); }
+              v.multiplyScalar(d); if (o.stretch) v.multiply(o.stretch); p.setXYZ(i, v.x, v.y, v.z); const k = 0.88 + 0.12 * Math.sin(v.x * 9 + v.z * 5) * Math.cos(v.y * 7) + 0.04 * rnd(); col.push(0.32 * k, 0.3 * k, 0.28 * k); }
+            geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3)); geo.computeVertexNormals();
+            const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, metalness: 0, flatShading: false })); m.scale.setScalar(r); return m; };
+          // ================= BEPICOLOMBO (MPO + Sonnenschild + Mio, Einheit Meter, Flugrichtung +y) =================
+          MO.bepi = () => { const g = new THREE.Group(); const mli = MO.mliM(), white = MO.plain(0xd9dbde, 0.1, 0.45, 0.5), dark = MO.plain(0x2c3038, 0.6, 0.4), alu = MO.plain(0xb9bdc4, 0.9, 0.28, 1.1);
+            const mliW = new THREE.MeshStandardMaterial({ color: 0xa8a497, metalness: 0.5, roughness: 0.4, envMap: MO.env, envMapIntensity: 0.45, bumpMap: MO.mliM().map, bumpScale: 1.2 });
+            const mpo = new THREE.Group(); g.add(mpo); const body = new THREE.Mesh(RoundedBoxGeometry(2.4, 1.7, 2.2, 2, 0.04), mliW); mpo.add(body);
+            const rad = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.05, 2.4), new THREE.MeshStandardMaterial({ color: 0xf2f2f0, metalness: 0.9, roughness: 0.15, envMap: MO.env, envMapIntensity: 1.4 })); rad.position.y = -0.9; mpo.add(rad);
+            const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.4, 12), alu); arm.rotation.z = Math.PI / 2; arm.position.set(1.9, 0.2, 0); mpo.add(arm);
+            const sw = new THREE.Group(); sw.position.set(2.6, 0.2, 0); mpo.add(sw); for (let i = 0; i < 3; i++) { const w = wing(2.4, 1.55, MO.cellM(), 0x50545c, MO.plain(0x30343c, 0.5, 0.5)); w.rotation.x = Math.PI / 2 - 0.3; w.position.x = 1.25 + i * 2.5; sw.add(w); }
+            const hga = new THREE.Mesh(new THREE.SphereGeometry(0.75, 32, 12, 0, Math.PI * 2, 0, 0.6), MO.plain(0xe8e8ea, 0.3, 0.4, 0.4, { side: THREE.DoubleSide })); hga.rotation.x = Math.PI; hga.position.set(-1.3, 0.4, 0.9); mpo.add(hga);
+            const mag = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 2.8, 8), alu); mag.rotation.z = Math.PI / 2; mag.position.set(-2.6, -0.4, -0.6); mpo.add(mag);
+            const nz = []; for (const [x, z] of [[-0.8, -0.8], [0.8, -0.8], [-0.8, 0.8], [0.8, 0.8]]) { const n = MO.nozzle(0.08, 0.16, 0.3, nozM()); n.rotation.x = Math.PI; n.position.set(x, 0.85 + 0.3, z); mpo.add(n); const ex = MO.exhaust(3, 0.12); ex.rotation.x = Math.PI; ex.position.set(x, 1.15, z); ex.visible = false; mpo.add(ex); nz.push(ex); }
+            const shield = new THREE.Group(); shield.position.y = 1.4; g.add(shield); const sh = new THREE.Mesh(new THREE.CylinderGeometry(1.7, 1.25, 1.6, 8), mliW); sh.position.y = 0.8; shield.add(sh);
+            const mio = new THREE.Group(); mio.position.y = 3.3; g.add(mio); const mb = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.95, 0.9, 8), [MO.cellM(), white, dark]); mio.add(mb);
+            const mt = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 0.95, 0.06, 8), white); mt.position.y = 0.47; mio.add(mt); const mm = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 2.2, 6), alu); mm.position.set(0, 0, 0); mm.rotation.z = Math.PI / 2; mio.add(mm);
+            return { g, mpo, mio, shield, nz }; };
+          // ================= JAMES WEBB (Einheit Meter) =================
+          MO.jwst = () => { const g = new THREE.Group(); const goldM = new THREE.MeshStandardMaterial({ color: 0xd99a2b, metalness: 1, roughness: 0.18, envMap: MO.env, envMapIntensity: 1.0 });
+            const hex = new THREE.CylinderGeometry(0.66, 0.66, 0.08, 6); const mir = new THREE.Group(); mir.position.set(0, 3.2, 0.5); mir.rotation.x = -0.25; g.add(mir);
+            const s3 = Math.sqrt(3) * 0.66; const cells = [[0, 0]]; for (let i = 0; i < 6; i++) { const a = (i / 6) * 6.283 + Math.PI / 6; cells.push([Math.cos(a) * s3, Math.sin(a) * s3]); } for (let i = 0; i < 12; i++) { const a = (i / 12) * 6.283 + Math.PI / 6; const r = i % 2 ? 2 * s3 * Math.cos(Math.PI / 6) : 2 * s3; cells.push([Math.cos(a) * r, Math.sin(a) * r]); }
+            cells.slice(1).forEach(([x, y]) => { const h = new THREE.Mesh(hex, goldM); h.rotation.x = Math.PI / 2; h.rotation.y = Math.PI / 6; h.position.set(x, y, 0); mir.add(h); });
+            const strutM = MO.plain(0x2a2d33, 0.6, 0.4); for (const a of [0, 2.1, 4.2]) { const s = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 3.4, 8), strutM); const p = V(Math.cos(a) * 2.2, Math.sin(a) * 2.2, 1.6); s.position.copy(p.clone().multiplyScalar(0.5)); s.lookAt(0, 0, 3.2); s.rotateX(Math.PI / 2); mir.add(s); }
+            const sec = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.37, 0.08, 24), goldM); sec.rotation.x = Math.PI / 2; sec.position.z = 3.2; mir.add(sec);
+            const shield = new THREE.Group(); g.add(shield); const kite = new THREE.Shape(); kite.moveTo(-10.5, 0); kite.lineTo(-4, 3.6); kite.lineTo(4, 3.6); kite.lineTo(10.5, 0); kite.lineTo(4, -3.6); kite.lineTo(-4, -3.6); kite.closePath();
+            for (let i = 0; i < 5; i++) { const m = new THREE.Mesh(new THREE.ShapeGeometry(kite), new THREE.MeshStandardMaterial({ color: i === 0 ? 0x9a8cae : 0x8a7d9e, metalness: 0.8, roughness: 0.3, envMap: MO.env, envMapIntensity: 0.5, side: THREE.DoubleSide, transparent: true, opacity: 0.96 })); m.rotation.x = -Math.PI / 2; m.position.y = -0.3 - i * 0.28; m.scale.setScalar(1 - i * 0.03); shield.add(m); }
+            const bus = new THREE.Mesh(RoundedBoxGeometry(2, 1, 2, 2, 0.04), MO.plain(0x3a3e46, 0.6, 0.4)); bus.position.y = -2; g.add(bus); const sp = wing(2.4, 5, MO.cellM()); sp.position.set(0, -2.4, -3.2); sp.rotation.x = 0.4; g.add(sp);
+            return { g, mir }; };
+          // ================= HERA (ESA, Einheit Meter) =================
+          MO.hera = () => { const g = new THREE.Group(); const body = new THREE.Mesh(RoundedBoxGeometry(1.6, 1.7, 1.6, 2, 0.03), new THREE.MeshStandardMaterial({ color: 0xb9b6ad, metalness: 0.6, roughness: 0.35, envMap: MO.env, envMapIntensity: 0.6, bumpMap: MO.mliM().map, bumpScale: 1 })); g.add(body);
+            const gold = new THREE.Mesh(new THREE.BoxGeometry(1.62, 0.5, 1.62), MO.mliM()); gold.position.y = -0.6; g.add(gold);
+            for (const s of [-1, 1]) { for (let i = 0; i < 2; i++) { const w = wing(1.2, 1.9, MO.cellM(), 0x50545c, MO.cellM()); w.rotation.z = Math.PI / 2; w.position.set(s * (1.6 + i * 1.25), 0.1, 0); g.add(w); } }
+            const dish = new THREE.Mesh(new THREE.SphereGeometry(0.75, 40, 12, 0, Math.PI * 2, 0, 0.75), MO.plain(0xe6e6e8, 0.3, 0.4, 0.4, { side: THREE.DoubleSide })); dish.rotation.x = Math.PI; dish.position.y = 1.45; g.add(dish);
+            const cam = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.12, 0.35, 16), MO.plain(0x1c1e22, 0.6, 0.3)); cam.rotation.x = Math.PI / 2; cam.position.set(0.3, 0.2, 0.95); g.add(cam);
+            return { g }; };
+          MO.cubesat = () => { const g = new THREE.Group(); g.add(new THREE.Mesh(RoundedBoxGeometry(0.22, 0.34, 0.1, 2, 0.01), MO.plain(0x8f949c, 0.8, 0.3))); for (const s of [-1, 1]) { const w = wing(0.3, 0.34, MO.cellM()); w.rotation.z = Math.PI / 2; w.position.set(s * 0.27, 0, 0); g.add(w); } return { g }; };
+          // ================= DART (NASA) =================
+          MO.dart = () => { const g = new THREE.Group(); g.add(new THREE.Mesh(RoundedBoxGeometry(1.3, 1.3, 1.9, 2, 0.03), MO.mliM()));
+            for (const s of [-1, 1]) { const arm = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 2.2, 8), MO.plain(0xb9bdc4, 0.9, 0.3)); arm.rotation.z = Math.PI / 2; arm.position.x = s * 1.6; g.add(arm); const roll = new THREE.Mesh(new THREE.BoxGeometry(8.5, 0.05, 2.3), [MO.plain(0x50545c), MO.plain(0x50545c), MO.cellM(), MO.plain(0x30343c), MO.plain(0x50545c), MO.plain(0x50545c)]); roll.position.x = s * 7; g.add(roll); }
+            const dish = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.05, 32), MO.plain(0xe0e0e2, 0.3, 0.4)); dish.position.set(0, 0.75, 0.3); g.add(dish); return { g }; };
+          // ================= Google-Satellit (Suncatcher, Konzept) =================
+          MO.suncatcher = () => { const g = new THREE.Group(); g.add(new THREE.Mesh(RoundedBoxGeometry(1.2, 0.5, 1.2, 2, 0.03), MO.plain(0xd5d7da, 0.3, 0.45, 0.5)));
+            const chip = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.04, 0.5), new THREE.MeshBasicMaterial({ color: 0x4285f4, toneMapped: false })); chip.position.y = 0.27; g.add(chip);
+            const panel = wing(3.2, 3.2, MO.cellM(), 0x60646c); panel.position.y = 0.4; g.add(panel); const lz = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.2, 12), MO.plain(0x1c1e22, 0.6, 0.3)); lz.position.set(0.6, -0.2, 0); lz.rotation.z = Math.PI / 2; g.add(lz); return { g, chip }; };
+          // ================= Server-Schrank =================
+          MO.rack = () => { const g = new THREE.Group(); g.add(new THREE.Mesh(RoundedBoxGeometry(0.7, 2.1, 1.1, 2, 0.02), MO.plain(0x1d2026, 0.6, 0.4))); const leds = [];
+            for (let i = 0; i < 18; i++) { const u = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.08, 0.02), MO.plain(0x2c3038, 0.7, 0.35)); u.position.set(0, -0.9 + i * 0.105, 0.56); g.add(u); const l = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.02, 0.01), new THREE.MeshBasicMaterial({ color: i % 3 ? 0x34d399 : 0x60a5fa, toneMapped: false })); l.position.set(0.24 - (i % 4) * 0.05, -0.9 + i * 0.105, 0.575); g.add(l); leds.push(l); } return { g, leds }; };
+          // ================= NEW GLENN (Blue Origin, Einheit Meter) =================
+          MO.newGlenn = () => { const g = new THREE.Group(); const R = 3.5;
+            const s1 = MO.panelTex({ base: "#d9dbde", mottle: 0.03, rings: [0.2, 0.5, 0.8], soot: 0.12, text: [{ s: "BLUE ORIGIN", u: 0.25, v: 0.55, size: 120, col: "#1b3a6b", spacing: 22 }] });
+            g.add(cyl(R, 57, MO.mat(s1, { rough: 0.5 }), 0)); g.add(cyl(R + 0.02, 2, MO.plain(0x2a2d33, 0.5, 0.45), 57));
+            g.add(cyl(R, 23, MO.mat(MO.panelTex({ base: "#d9dbde", mottle: 0.03, rings: [0.5] }), { rough: 0.5 }), 59)); const fa = new THREE.Mesh(new THREE.CylinderGeometry(R, R, 12, SEG), MO.mat(MO.panelTex({ base: "#e2e4e6", mottle: 0.02, vseams: 2 }), { rough: 0.4 })); fa.position.y = 88; g.add(fa);
+            const tip = lathe(ogive(R, 9, 40, 0.1), MO.plain(0xe2e4e6, 0.05, 0.4)); tip.position.y = 94; g.add(tip);
+            for (let i = 0; i < 4; i++) { const a = (i / 4) * Math.PI * 2 + 0.4; const fin = new THREE.Mesh(new THREE.BoxGeometry(0.2, 5, 3), MO.plain(0x2a2d33, 0.5, 0.45)); fin.position.set(Math.cos(a) * (R + 1.4), 52, Math.sin(a) * (R + 1.4)); fin.rotation.y = -a; g.add(fin);
+              const leg = new THREE.Mesh(new THREE.BoxGeometry(0.6, 9, 0.6), MO.plain(0x2a2d33, 0.5, 0.45)); leg.position.set(Math.cos(a + 0.4) * (R + 0.3), 4.5, Math.sin(a + 0.4) * (R + 0.3)); g.add(leg); }
+            for (let i = 0; i < 7; i++) { const a = (i / 6) * Math.PI * 2, r = i === 6 ? 0 : 2.2; const nz = MO.nozzle(0.45, 0.85, 1.8, nozM()); nz.position.set(Math.cos(a) * r, 0, Math.sin(a) * r); g.add(nz); } return { g }; };
+        }
+        
+        // Neuer Look (30.11.): echte NASA-Erde, hartes Licht, ruhige Kamera, wenig Text
+        const loc = (lat, lon, r) => { const la = (lat * Math.PI) / 180, lo = (lon * Math.PI) / 180; return V(Math.cos(la) * Math.cos(lo) * r, Math.sin(la) * r, -Math.cos(la) * Math.sin(lo) * r); };
+        // ---------- Progress MS (Meter, Nase = +y) ----------
+        function progress() { const g = new THREE.Group(); const hull = MO.plain(0xd9dcdf, 0.25, 0.5), insul = MO.plain(0x6f7a6c, 0.1, 0.85, 0.2), dark = MO.plain(0x2b2e33, 0.6, 0.45), alu = MO.plain(0xb9bdc4, 0.85, 0.3, 1.0);
+          const sm = new THREE.Mesh(new THREE.CylinderGeometry(1.36, 1.36, 2.3, 48), insul); sm.position.y = 1.15; g.add(sm);
+          const smr = new THREE.Mesh(new THREE.CylinderGeometry(1.38, 1.38, 0.12, 48), alu); smr.position.y = 2.25; g.add(smr);
+          const nz = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.42, 0.6, 24, 1, true), MO.plain(0x3a3c40, 0.7, 0.4, 0.4, { side: THREE.DoubleSide })); nz.position.y = -0.3; g.add(nz);
+          const rm = new THREE.Mesh(new THREE.CylinderGeometry(0.95, 1.25, 1.6, 48), insul); rm.position.y = 3.1; g.add(rm);
+          for (let i = 0; i < 4; i++) { const a = (i / 4) * 6.283 + 0.4; const tk = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 1.4, 12), dark); tk.position.set(Math.cos(a) * 1.02, 3.1, Math.sin(a) * 1.02); g.add(tk); }
+          const cm = new THREE.Mesh(new THREE.SphereGeometry(1.12, 48, 32), insul); cm.scale.y = 1.35; cm.position.y = 5.3; g.add(cm);
+          const probe = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.45, 0.8, 24), alu); probe.position.y = 7.0; g.add(probe);
+          const ring = new THREE.Mesh(new THREE.TorusGeometry(0.48, 0.07, 12, 40), alu); ring.rotation.x = Math.PI / 2; ring.position.y = 6.75; g.add(ring);
+          for (const s of [-1, 1]) { const ant = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 1.6, 6), alu); ant.position.set(s * 0.7, 6.3, 0.4); ant.rotation.z = s * 0.7; g.add(ant); }
+          const wings = []; for (const s of [-1, 1]) { const w = new THREE.Group(); w.position.set(s * 1.36, 1.3, 0); g.add(w); wings.push(w);
+            const boom = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.6, 8), alu); boom.rotation.z = Math.PI / 2; boom.position.x = s * 0.3; w.add(boom);
+            for (let k = 0; k < 4; k++) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.98, 1.1, 0.04), MO.cellM()); p.position.x = s * (1.1 + k * 1.02); w.add(p); } }
+          return g; }
+        // ---------- Sojus-2 (Meter, Spitze = +y) ----------
+        function soyuz() { const g = new THREE.Group(); const body = MO.plain(0xd5d8db, 0.2, 0.55), white = MO.plain(0xeef0f2, 0.15, 0.5), dark = MO.plain(0x34373c, 0.6, 0.45);
+          const lathe = (pts, mat) => new THREE.Mesh(new THREE.LatheGeometry(pts.map(([r, y]) => new THREE.Vector2(r, y)), 48), mat);
+          g.add(lathe([[0.01, 0], [1.0, 0], [1.2, 4], [1.47, 19], [1.4, 26], [0.01, 26]], body));
+          const lat = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.38, 1.5, 24, 1, true), MO.plain(0x24262a, 0.6, 0.5, 0.3, { wireframe: true })); lat.position.y = 26.75; g.add(lat);
+          g.add(lathe([[0.01, 27.5], [1.33, 27.5], [1.33, 34], [0.01, 34]], body));
+          g.add(lathe([[0.01, 34], [1.6, 34], [1.6, 38.6], [1.1, 41.2], [0.3, 42.4], [0.01, 42.6]], white));
+          const boosters = []; for (let i = 0; i < 4; i++) { const a = (i / 4) * 6.283 + 0.785; const b = new THREE.Group(); g.add(b); b.position.set(Math.cos(a) * 2.35, 0, Math.sin(a) * 2.35);
+            const m = lathe([[0.01, 0], [1.34, 0], [1.2, 6], [0.6, 16], [0.08, 19.6], [0.01, 19.7]], body); b.add(m); b.rotation.z = Math.cos(a) * 0.055; b.rotation.x = -Math.sin(a) * 0.055;
+            const n = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.9, 0.6, 24), dark); n.position.y = -0.3; b.add(n); boosters.push(b); }
+          const core = new THREE.Mesh(new THREE.CylinderGeometry(0.7, 0.85, 0.6, 24), dark); core.position.y = -0.3; g.add(core);
+          return g; }
+        // ---------- Szene: Umlaufbahn (Erde unten) ----------
+        const sc = new THREE.Scene(); K.stars(sc, 1500, -1, 60000, 1.4).material.opacity = 0.2; sc.add(new THREE.AmbientLight(0x1a1d24, 0.12));
+        const SUN = V(-1, 0.45, 0.6).normalize(); const L = new THREE.DirectionalLight(0xfff4e6, 3.2); L.position.copy(SUN).multiplyScalar(1000); sc.add(L);
+        const ear = new THREE.DirectionalLight(0x8fb0ff, 0.35); ear.position.set(0, -1, 0.2); sc.add(ear);
+        const RE = 600; const EA = K.earth(sc, { day, night, topo }, RE); EA.group.children[EA.group.children.length - 1].scale.setScalar(0.93); EA.U.sun.value = SUN.clone(); EA.group.position.set(0, -RE - 420, 0);
+        const STN = new THREE.Group(); sc.add(STN); const ISS = MO.iss().g; STN.add(ISS); const issO = new THREE.Object3D(); ISS.add(issO); issO.position.set(0, 10, 0);
+        const PR = progress(); sc.add(PR); const prO = new THREE.Object3D(); PR.add(prO); prO.position.set(0, 3.5, 0);
+        const prX = MO.exhaust(9, 0.35, [1, 0.92, 0.8], [1, 0.5, 0.2]); prX.position.y = -0.55; PR.add(prX);
+        const DOCK = V(0, -4, 15.4); // Heck des Hauptmoduls (Swesda)
+        const hatchGlow = K.sprite(sc, K.glowTex("rgba(255,240,210,1)"), 4, V(0, 0, 0), 0);
+        const bags = []; for (let i = 0; i < 9; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.5, 0.5), MO.plain(0xeeeeea, 0.05, 0.9, 0.2)); b.visible = false; sc.add(b); bags.push(b); }
+        // Wiedereintritt: Plasma-Hülle + Trümmer
+        const plas = MO.exhaust(46, 4.2, [1, 0.95, 0.8], [1, 0.42, 0.1]); sc.add(plas); const plG = K.sprite(sc, K.glowTex("rgba(255,170,80,1)"), 30, V(0, 0, 0), 0);
+        const parts = []; for (let i = 0; i < 4; i++) { const m = new THREE.Mesh(new THREE.DodecahedronGeometry(0.9 + 0.3 * i, 0), MO.plain(0x3a2a22, 0.3, 0.8, 0.2, { emissive: 0xff7a30, emissiveIntensity: 1.2 })); const x = MO.exhaust(24, 1.1, [1, 0.95, 0.8], [1, 0.45, 0.12]); sc.add(m); sc.add(x); parts.push({ m, x, g: K.sprite(sc, K.glowTex("rgba(255,180,90,1)"), 9, V(0, 0, 0), 0), d: V(-1, (i - 1.5) * 0.09, (i % 2 ? 1 : -1) * 0.07) }); }
+        // ---------- Szene: Start (Sojus über der Erde) ----------
+        const scL = new THREE.Scene(); K.stars(scL, 900, -1, 60000, 1.2).material.opacity = 0.12; scL.add(new THREE.AmbientLight(0x1a1d24, 0.15));
+        const SUNL = V(-0.5, 0.8, 0.4).normalize(); const LL = new THREE.DirectionalLight(0xfff4e6, 3.0); LL.position.copy(SUNL).multiplyScalar(1000); scL.add(LL);
+        const RL = 9000; const EL = K.earth(scL, { day, night, topo }, RL); EL.group.children[EL.group.children.length - 1].scale.setScalar(0.93); EL.U.sun.value = SUNL.clone(); EL.group.children[EL.group.children.length - 1].visible = false; EL.group.position.set(0, -RL - 1400, 0);
+        EL.group.quaternion.setFromUnitVectors(loc(45.96, 63.31, 1).normalize(), V(0, 1, 0));
+        const SJ = soyuz(); scL.add(SJ); const sjX = MO.exhaust(70, 3.6); sjX.position.y = -0.6; SJ.add(sjX); const sjG = K.sprite(scL, K.glowTex("rgba(255,200,140,1)"), 40, V(0, 0, 0), 0);
+        const trail = []; for (let i = 0; i < 46; i++) trail.push(K.sprite(scL, K.glowTex("rgba(235,235,240,.55)"), 10, V(0, 0, 0), 0));
+        // ---------- Szene: Globus (Baikonur, Point Nemo) ----------
+        const scG = new THREE.Scene(); K.stars(scG, 1800, -1, 50000, 1.4).material.opacity = 0.22; scG.add(new THREE.AmbientLight(0x1a1d24, 0.1));
+        const SUNG = V(-0.4, 0.3, 1).normalize(); const LG = new THREE.DirectionalLight(0xfff4e6, 3.0); LG.position.copy(SUNG).multiplyScalar(500); scG.add(LG);
+        const RG = 10; const EG = K.earth(scG, { day, night, topo }, RG); EG.group.children[EG.group.children.length - 1].scale.setScalar(0.93); EG.U.sun.value = SUNG.clone();
+        const qB = new THREE.Quaternion().setFromUnitVectors(loc(45.96, 63.31, 1).normalize(), V(0, 0.25, 1).normalize());
+        const qN = new THREE.Quaternion().setFromUnitVectors(loc(-48.88, -123.39, 1).normalize(), V(0, 0.15, 1).normalize());
+        const baiO = new THREE.Object3D(); baiO.position.copy(loc(45.96, 63.31, RG * 1.01)); EG.mesh.add(baiO);
+        const nemO = new THREE.Object3D(); nemO.position.copy(loc(-48.88, -123.39, RG * 1.01)); EG.mesh.add(nemO);
+        const pin = (o, col) => { const s = K.sprite(EG.mesh, K.glowTex(col), 0.9, o.position.clone(), 0); return s; };
+        const baiP = pin(baiO, "rgba(255,210,120,1)"), nemP = pin(nemO, "rgba(255,150,70,1)");
+        const ringM = new THREE.MeshBasicMaterial({ color: 0xffd36a, transparent: true, opacity: 0, toneMapped: false }); {
+          const c = loc(-48.88, -123.39, 1).normalize(); const u = V(0, 1, 0).cross(c).normalize(), w = c.clone().cross(u).normalize(); const th = 2700 / 6371; const pts = [];
+          for (let i = 0; i < 128; i++) { const p = (i / 128) * 6.2832; pts.push(c.clone().multiplyScalar(Math.cos(th)).add(u.clone().multiplyScalar(Math.cos(p) * Math.sin(th))).add(w.clone().multiplyScalar(Math.sin(p) * Math.sin(th))).multiplyScalar(RG * 1.006)); }
+          const ring = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts, true), 256, 0.035, 8, true), ringM); EG.mesh.add(ring); }
+        const fall = []; for (let i = 0; i < 7; i++) { const tr = []; for (let k = 0; k < 7; k++) tr.push(K.sprite(scG, K.glowTex("rgba(255,170,80,1)"), 0.32 - k * 0.03, V(0, 0, 0), 0)); fall.push(tr); }
+        // ===== Zeiten =====
+        const tHeute = W("heute"), tEr = W("er", 8.5), tAn = W("an", 12.7), tEssen = W("essen"), tDas = W("das", 19.5), tMit = W("mit", 25), tDenn = W("denn", 29), tWas = W("was", 33.5), tNach = W("nach", 39), tDann = W("dann", 43), tFeuer = W("feuerball"), tWas2 = W("was", 46.9), tBis = W("bis", 51.5), tZu = W("zu", 56), END = 61.6, KARTE = tAn;
+        label("Baikonur", baiO, 0.3, { t0: tEr + 1.6, t1: tAn - 0.1, size: 56, gap: 14 }); label("Progress", prO, 2, { t0: tAn + 0.4, t1: tEssen - 0.1, size: 58, gap: 14 });
+        label("ISS", issO, 1, { t0: tDas + 0.4, t1: W("dockt") - 0.1, size: 58, gap: 16 }); label("Point Nemo", nemO, 0.3, { t0: W("einsamsten") - 0.1, t1: tZu - 0.1, size: 54, gap: 14 });
+        const WORDEL = document.getElementById("word");
+        const shake = (t, a) => V(Math.sin(t * 0.71) * 0.6 + Math.sin(t * 1.93 + 1) * 0.3, Math.sin(t * 0.53 + 2) * 0.5 + Math.sin(t * 1.37) * 0.3, 0).multiplyScalar(a);
+        const qPR = new THREE.Quaternion().setFromEuler(new THREE.Euler(-Math.PI / 2, 0, 0)); // Nase -> -z (zur ISS)
+        renderAt = (t) => {
+          E.look([1, 1, 1], [0, 0, 0], 0.14, 0.95); E.grade.uniforms.flash.value = 0;
+          EA.group.rotation.y = 2.2 + t * 0.012; EA.clouds.rotation.y = t * 0.006; STN.position.set(0, 0, 0); STN.visible = true; PR.visible = true; PR.scale.setScalar(1);
+          prX.visible = false; plas.visible = false; plG.material.opacity = 0; hatchGlow.material.opacity = 0; bags.forEach((b) => (b.visible = false)); parts.forEach((p) => { p.m.visible = false; p.x.visible = false; p.g.material.opacity = 0; });
+          baiP.material.opacity = 0; nemP.material.opacity = 0; ringM.opacity = 0; fall.forEach((tr) => tr.forEach((s) => (s.material.opacity = 0)));
+          let scene = sc, pos, look, fov = 40;
+          const docked = () => { PR.quaternion.copy(qPR); PR.position.copy(DOCK).add(V(0, 0, 7.3)); };
+          const reentry = (f, tt, split) => { // Progress als Feuerball, fliegt nach -x
+            STN.visible = false; const P = V(lerp(40, -40, f), -260 - 30 * f, 0); PR.position.copy(P); PR.rotation.set(0.3 + tt * 0.4, tt * 0.3, Math.PI / 2 + 0.2);
+            plas.visible = true; plas.position.copy(P).add(V(-3, 0, 0)); plas.rotation.set(0, 0, Math.PI / 2); plas.userData.mat.uniforms.t.value = tt; plas.userData.mat.uniforms.power.value = 1 - 0.6 * split;
+            plG.position.copy(P).add(V(-2, 0, 0)); plG.scale.setScalar(26 + 3 * Math.sin(tt * 9)); plG.material.opacity = 0.9;
+            if (split > 0) { PR.scale.setScalar(1 - 0.7 * split); parts.forEach((p, i) => { const q = P.clone().add(p.d.clone().multiplyScalar(split * 26)).add(V(i * 2.5 * split, 0, 0)); p.m.visible = true; p.m.position.copy(q); p.m.rotation.set(tt * (1 + i), tt * 0.7, i);
+              p.x.visible = true; p.x.position.copy(q); p.x.rotation.set(0, 0, Math.PI / 2); p.x.userData.mat.uniforms.t.value = tt + i; p.x.userData.mat.uniforms.power.value = split; p.g.position.copy(q); p.g.material.opacity = split; }); }
+            return P; };
+          if (t < tHeute - 0.05) { // Hook: Feuerball
+            const f = prog(t, 0, tHeute); const P = reentry(0.35 + 0.15 * f, t, 0); pos = P.clone().add(V(lerp(-20, -16, f), 6, 30)); look = P.clone().add(V(-1, -5, 0)); fov = 46;
+          } else if (t < tEr - 0.05) { // Start der Sojus
+            scene = scL; const f = prog(t, tHeute, tEr - tHeute); const y = lerp(0, 70, K.eio(f) * 0.6 + f * 0.4); SJ.position.set(0, y, 0); SJ.rotation.set(0, 0.3, 0);
+            sjX.userData.mat.uniforms.t.value = t; sjX.userData.mat.uniforms.power.value = 1; sjG.position.set(0, y - 3, 0); sjG.scale.setScalar(46); sjG.material.opacity = 0.85;
+            trail.forEach((s, i) => { const k = i / trail.length; s.position.set(Math.sin(i * 2.1) * (1 + k * 6), y - 8 - k * 260, Math.cos(i * 1.7) * (1 + k * 6)); s.scale.setScalar(8 + k * 40); s.material.opacity = 0.42 * (1 - k); });
+            pos = V(lerp(70, 62, f), y + 30, lerp(78, 70, f)); look = V(0, y + 8, 0); fov = 40;
+          } else if (t < tAn - 0.05) { // Globus: Baikonur
+            scene = scG; const f = K.eio(prog(t, tEr, tAn - tEr)); EG.group.quaternion.copy(qB); EG.clouds.rotation.y = t * 0.004; baiP.material.opacity = cl((t - tEr - 1.2) / 0.6) * (0.75 + 0.25 * Math.sin(t * 5));
+            pos = V(0, lerp(6, 3.5, f), lerp(42, 24, f)); look = V(0, lerp(1.5, 2.3, f), 0); fov = 36;
+          } else if (t < tDas - 0.05) { // Progress im Orbit
+            const f = prog(t, tAn, tDas - tAn); STN.visible = false; PR.position.set(lerp(-6, 6, f), -40, 0); PR.rotation.set(0.25, 0.6 + f * 0.5, -1.35);
+            const a = 0.3 + f * 0.5; pos = PR.position.clone().add(V(Math.sin(a) * 26, 7, Math.cos(a) * 26)); look = PR.position.clone().add(V(0, -2, 0)); fov = 38;
+          } else if (t < tMit - 0.05) { // Anflug + automatisches Andocken
+            const f = prog(t, tDas, tMit - tDas); const kd = K.eio(cl((t - tDas) / (W("an", 24) - tDas))); PR.quaternion.copy(qPR); PR.position.copy(DOCK).add(V(0, 0, lerp(70, 7.3, kd)));
+            pos = V(lerp(62, 48, f), 16, lerp(100, 72, f)); look = V(0, -4, lerp(48, 24, f)); fov = 40;
+          } else if (t < tDenn - 0.05) { // Triebwerk schiebt die Station hoch
+            const f = prog(t, tMit, tDenn - tMit); docked(); const lift = 6 * K.eio(cl((t - tMit - 0.8) / 3.6)); STN.position.y = lift; PR.position.y += lift;
+            prX.visible = true; prX.userData.mat.uniforms.t.value = t; prX.userData.mat.uniforms.power.value = cl((t - tMit - 0.4) / 0.4);
+            const a = 0.9 + f * 0.25; pos = V(Math.sin(a) * 60, 6, Math.cos(a) * 60 + 10); look = V(0, -2 + lift * 0.5, 10); fov = 42;
+          } else if (t < tWas - 0.05) { // ISS sinkt langsam
+            const f = prog(t, tDenn, tWas - tDenn); docked(); STN.position.y = -8 * f; PR.position.y -= 8 * f; const a = 0.6 + f * 0.2; pos = V(Math.sin(a) * 240, 60, Math.cos(a) * 240); look = V(0, -70, 0); fov = 44;
+          } else if (t < tNach - 0.05) { // Rate-Frage: Frachter löst sich
+            const f = prog(t, tWas, tNach - tWas); docked(); PR.position.z += 14 * K.eio(f); const a = 1.0 + f * 0.25; pos = V(Math.sin(a) * 52, 18, Math.cos(a) * 52 + 10); look = V(0, -6, 16); fov = 40;
+          } else if (t < tDann - 0.05) { // voll mit Müll
+            const f = prog(t, tNach, tDann - tNach); docked(); hatchGlow.position.copy(DOCK).add(V(0, 0, 0.4)); hatchGlow.material.opacity = 0.55;
+            bags.forEach((b, i) => { const k = cl((t - tNach - 0.4 - i * 0.32) / 1.1); b.visible = k > 0 && k < 1; b.position.copy(DOCK).add(V(lerp(-2.4 + (i % 3) * 2.4, 0, k), lerp(4 + (i % 2) * 1.5, 0, k), lerp(-9, 1.5, k))); b.rotation.set(i + t * 0.5, i * 0.7 + t * 0.3, 0); b.scale.setScalar(1 - 0.6 * k); });
+            pos = DOCK.clone().add(V(13, 9, 15)); look = DOCK.clone().add(V(0, 0, 2)); fov = 40;
+          } else if (t < tWas2 - 0.05) { // Wiedereintritt
+            const f = prog(t, tDann, tWas2 - tDann); const split = K.eout(cl((t - tFeuer - 0.2) / 1.4)); const P = reentry(0.1 + f * 0.8, t, split); pos = P.clone().add(V(lerp(-30, -38, f), lerp(10, 14, f), lerp(40, 48, f))); look = P.clone().add(V(10, -6, 0)); fov = 46;
+          } else { // Globus: Point Nemo
+            scene = scG; EG.group.quaternion.copy(qN); EG.clouds.rotation.y = t * 0.004; const f = K.eio(prog(t, tWas2, END - tWas2));
+            nemP.material.opacity = cl((t - tWas2 - 1.6) / 0.6) * (0.75 + 0.25 * Math.sin(t * 5));
+            const nw = new THREE.Vector3(); nemO.getWorldPosition(nw);
+            fall.forEach((tr, i) => { const k0 = (t - tWas2 - i * 0.35) / 2.2; tr.forEach((s, k) => { const kk = cl(k0 - k * 0.04); if (kk <= 0 || kk >= 1) return; const dir = nw.clone().normalize(); const side = V(1, 0.3, 0).cross(dir).normalize().multiplyScalar((i - 3) * 0.35 * (1 - kk));
+              s.position.copy(dir.multiplyScalar(RG * lerp(1.5, 1.01, kk))).add(side).add(V(lerp(-3, 0, kk), 0, 0)); s.material.opacity = (1 - k / 7) * (1 - cl((kk - 0.85) / 0.15)); }); });
+            ringM.opacity = 0.9 * cl((t - tBis - 0.2) / 0.8);
+            if (t < tBis) { pos = V(0, 1.6, lerp(40, 34, cl((t - tWas2) / (tBis - tWas2)))); look = V(0, 1.5, 0); } else { const g = K.eio(prog(t, tBis, END - tBis)); pos = V(0, lerp(1.6, 1.2, g), lerp(34, 46, g)); look = V(0, lerp(1.5, 1.0, g), 0); }
+            fov = 36;
+          }
+          pos.add(shake(t, 0.004 * pos.length())); cam.fov = fov; cam.near = 0.1; cam.far = 200000; cam.updateProjectionMatrix(); cam.position.copy(pos); cam.lookAt(look);
+          E.render(scene, t); updLabels(t);
+          let wh = "", wa = 0; const seg = (a, b, h) => { if (t >= a && t < b) { wh = h; wa = cl((t - a) / 0.5) * (1 - cl((t - b + 0.5) / 0.4)); } };
+          const sub = (s) => `<div class='sub'>${s}</div>`;
+          seg(tEssen - 0.1, tDas - 0.1, "2,5 Tonnen" + sub("Essen · Wasser · Sauerstoff · Treibstoff")); seg(W("automatisch") - 0.2, tMit - 0.1, "Automatisch" + sub("ganz ohne Pilot"));
+          seg(W("feuerball") - 0.2, tWas2 - 0.1, "Feuerball"); seg(W("zweitausendsiebenhundert") - 0.3, tZu - 0.1, "2.700 km" + sub("bis zum nächsten Land"));
+          WORDEL.style.top = (t >= KARTE && t < KARTE + 5.4) ? "300px" : "";
+          word(wh, wa); cap(t);
+        };
+        renderAt(lastT);
+      });
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {}; window.__hf.buildReady.scene = ready;
+      let lastT = 0;
+      window.addEventListener("hf-seek", (e) => { lastT = e.detail.time; renderAt(lastT); });
+    </script>
+  </body>
+</html>
