@@ -1,0 +1,93 @@
+{
+ "name": "shop-t12-staubsauger",
+ "produkt": {
+  "bild": "shop/produkte/staubsauger/seite-licht.png",
+  "preis": "",
+  "sterne": "4,2",
+  "verkauft": "21.400× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 5.47,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.26,
+   "bg": "hell",
+   "titel": "*Hundehaare* im Auto?",
+   "hund": "waelzen",
+   "unter": "Mit keinem Tuch wegzukriegen"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.48,
+   "bg": "hell",
+   "titel": "*Kabellos* und klein",
+   "hund": "shop/produkte/staubsauger/seite-licht",
+   "unter": "Passt in den Getränkehalter"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.36,
+   "bg": "hell",
+   "titel": "Saugt aus Sitzen|und *Ritzen*",
+   "hund": "shop/produkte/staubsauger/zubehoer",
+   "unter": "Mit passenden Aufsätzen"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.16,
+   "bg": "hell",
+   "titel": "Kann auch|Luft *blasen*",
+   "hund": "shop/produkte/staubsauger/blasen",
+   "unter": "Z. B. für die Tastatur"
+  },
+  {
+   "typ": "liste",
+   "dur": 3.24,
+   "bg": "hell",
+   "titel": "*Filter* waschbar",
+   "punkte": [
+    [
+     "check",
+     "HEPA-Filter waschbar"
+    ],
+    [
+     "check",
+     "2. Filter dabei"
+    ]
+   ]
+  },
+  {
+   "typ": "liste",
+   "dur": 3.4,
+   "bg": "hell",
+   "titel": "Laden *überall*",
+   "punkte": [
+    [
+     "akku",
+     "Im Auto"
+    ],
+    [
+     "akku",
+     "An der Powerbank"
+    ],
+    [
+     "akku",
+     "Am Laptop"
+    ]
+   ]
+  },
+  {
+   "typ": "titel",
+   "dur": 2.51,
+   "bg": "hell",
+   "titel": "In *drei* Farben",
+   "hund": "shop/produkte/staubsauger/seite-licht",
+   "unter": "Schwarz, Grün oder Blau"
+  }
+ ],
+ "stimme": true
+}

@@ -1,0 +1,83 @@
+{
+ "name": "shop-t11-pflegeset",
+ "produkt": {
+  "bild": "shop/produkte/pflegeset/geraet.png",
+  "preis": "",
+  "sterne": "4,8",
+  "verkauft": "7.488× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.78,
+   "bg": "hell",
+   "titel": "Schluss mit Haaren|*vom Boden* sammeln!",
+   "hund": "sofa"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.88,
+   "bg": "hell",
+   "titel": "Haare *überall*",
+   "hund": "schuldig",
+   "unter": "Sofa, Teppich, Kleidung"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.16,
+   "bg": "hell",
+   "titel": "Bürsten und *absaugen*|im selben Moment",
+   "hund": "shop/produkte/pflegeset/handstueck"
+  },
+  {
+   "typ": "liste",
+   "dur": 4.24,
+   "bg": "hell",
+   "titel": "Alles in *einem* Gerät",
+   "punkte": [
+    [
+     "check",
+     "Schermaschine"
+    ],
+    [
+     "check",
+     "Krallenschleifer"
+    ],
+    [
+     "check",
+     "Bürste mit Absaugung"
+    ]
+   ]
+  },
+  {
+   "typ": "titel",
+   "dur": 3.68,
+   "bg": "hell",
+   "titel": "Haare direkt|im *Behälter*",
+   "hund": "shop/produkte/pflegeset/behaelter-haare",
+   "unter": "Einfach ausleeren"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.36,
+   "bg": "hell",
+   "titel": "*4,8 Sterne*",
+   "hund": "gebuerstet",
+   "unter": "Über 800 Bewertungen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.8,
+   "bg": "hell",
+   "titel": "Schnell aus|*Deutschland*",
+   "hund": "shop/produkte/pflegeset/geraet",
+   "unter": "Perfekt als Weihnachtsgeschenk"
+  }
+ ],
+ "stimme": true
+}

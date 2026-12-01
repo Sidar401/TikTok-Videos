@@ -234,6 +234,11 @@ def build(cfg_path):
         pj = vdir / "package.json"
         pj.write_text(re.sub(r'"name":\s*"[^"]*"', f'"name": "{name}"', pj.read_text()))
     p = cfg["produkt"]
+    # Vorlage-Dateien ergänzen, falls der Ordner schon vorher angelegt wurde (z. B. durch shop_vertonen.py)
+    for f in (ROOT / "vorlage").rglob("*"):
+        z = vdir / f.relative_to(ROOT / "vorlage")
+        if f.is_file() and not z.exists():
+            z.parent.mkdir(parents=True, exist_ok=True); shutil.copy(f, z)
     shutil.copy(ROOT / p["bild"], vdir / "assets" / "produkt.png")
     (vdir / "assets" / "fonts").mkdir(exist_ok=True)
     shutil.copy(ROOT / "brand/fonts/fraunces-latin-900-italic.woff2", vdir / "assets/fonts")

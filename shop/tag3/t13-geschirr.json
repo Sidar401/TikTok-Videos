@@ -1,0 +1,70 @@
+{
+ "name": "shop-t13-geschirr",
+ "produkt": {
+  "bild": "shop/produkte/geschirr/gruen.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "3.112× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.7,
+   "bg": "hell",
+   "titel": "Schon vor 17 Uhr|*dunkel*!",
+   "hund": "fenster"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.0,
+   "bg": "hell",
+   "titel": "Autos sehen ihn|viel zu *spät*",
+   "hund": "aengstlich"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.6,
+   "bg": "hell",
+   "titel": "Dieses Geschirr|*leuchtet*",
+   "hund": "shop/produkte/geschirr/gruen",
+   "unter": "In Grün, Rot oder Blau"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.72,
+   "bg": "hell",
+   "titel": "*Dauerlicht*|oder Blinken",
+   "hund": "shop/produkte/geschirr/rot"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.72,
+   "bg": "hell",
+   "titel": "Aufladen per *USB*",
+   "hund": "shop/produkte/geschirr/knopf-usb",
+   "unter": "Plus reflektierende Nähte"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.92,
+   "bg": "hell",
+   "titel": "*Sicher* bei jedem|Abendspaziergang",
+   "hund": "shop/produkte/geschirr/blau"
+  },
+  {
+   "typ": "zahl",
+   "dur": 3.48,
+   "bg": "hell",
+   "titel": "So oft schon|*verkauft*",
+   "wert": 3112,
+   "nach": "×",
+   "unter": "4,6 Sterne"
+  }
+ ],
+ "stimme": true
+}

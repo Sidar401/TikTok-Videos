@@ -1,0 +1,70 @@
+{
+ "name": "shop-t14-badebuerste",
+ "produkt": {
+  "bild": "shop/produkte/badebuerste/tuerkis.png",
+  "preis": "",
+  "sterne": "4,3",
+  "verkauft": "29.400× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.14,
+   "bg": "hell",
+   "titel": "Baden endet|im *Chaos*?",
+   "hund": "badewanne"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.72,
+   "bg": "hell",
+   "titel": "Shampoo *überall* –|nur nicht im Fell",
+   "hund": "verwirrt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.16,
+   "bg": "hell",
+   "titel": "Shampoo *oben*|einfüllen",
+   "hund": "shop/produkte/badebuerste/offen"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.88,
+   "bg": "hell",
+   "titel": "Direkt als *Schaum*|aufs Fell",
+   "hund": "shop/produkte/badebuerste/schaum"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.12,
+   "bg": "hell",
+   "titel": "Weiche *Silikonborsten*",
+   "hund": "shop/produkte/badebuerste/borsten",
+   "unter": "Spart Shampoo, massiert sanft"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.6,
+   "bg": "hell",
+   "titel": "In *drei* Farben",
+   "hund": "shop/produkte/badebuerste/rosa",
+   "unter": "Türkis, Rosa oder Gelb"
+  },
+  {
+   "typ": "zahl",
+   "dur": 4.64,
+   "bg": "hell",
+   "titel": "Für *unter 20 €*",
+   "wert": 29400,
+   "nach": "×",
+   "unter": "verkauft · 4,3 Sterne"
+  }
+ ],
+ "stimme": true
+}

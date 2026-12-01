@@ -1,0 +1,68 @@
+{
+ "name": "shop-t15-puzzle",
+ "produkt": {
+  "bild": "shop/produkte/puzzle/rosa-zu.png",
+  "preis": "",
+  "sterne": "4,4",
+  "verkauft": "1.335× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.1,
+   "bg": "hell",
+   "titel": "Napf in *2 Minuten*|leer?",
+   "hund": "schlingt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.28,
+   "bg": "hell",
+   "titel": "Zu schnell und|*langweilig*",
+   "hund": "gelangweilt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.76,
+   "bg": "hell",
+   "titel": "Schieber bewegen,|Scheibe *drehen*",
+   "hund": "shop/produkte/puzzle/rosa-zu"
+  },
+  {
+   "typ": "titel",
+   "dur": 1.84,
+   "bg": "hell",
+   "titel": "Erst dann gibt's|*Futter*",
+   "hund": "shop/produkte/puzzle/rosa-offen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.6,
+   "bg": "hell",
+   "titel": "Langsamer fressen,|mehr *nachdenken*",
+   "hund": "nachdenken"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.84,
+   "bg": "hell",
+   "titel": "Macht müde und|*ausgeglichen*",
+   "hund": "schlafend",
+   "unter": "Gerade an Regentagen"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.28,
+   "bg": "hell",
+   "titel": "Für *unter 20 €*",
+   "hund": "shop/produkte/puzzle/blau-offen",
+   "unter": "In Rosa, Blau oder Weiß"
+  }
+ ],
+ "stimme": true
+}
