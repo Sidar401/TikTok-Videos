@@ -1,0 +1,12 @@
+{
+ "tag": "",
+ "dauer": 470.0,
+ "format": "16:9",
+ "hook": "Hier stirbst du<br /><span class=\"y\">IN SEKUNDEN</span>",
+ "hook_end": 4.6,
+ "karte": [16.5, 6.2],
+ "kommentar": [[191.4, 6.0, "Was ist Platz 1?", "Ein Schwarzes Loch!"], [465.4, 4.4, "Welches Thema als Nächstes?", "Neutronensterne!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 118px; } #word { top: 1440px; font: 800 88px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.72); margin-top: 12px; letter-spacing: .5px; } #word .rank { font: 600 40px Inter, sans-serif; letter-spacing: 10px; color: rgba(255,255,255,.7); margin-bottom: 8px; } .pl { font-size: 52px !important; }",
+ "css_land": ".hookbig { font-size: 130px !important; } #word { top: 820px !important; font-size: 76px !important; } #word .sub { font-size: 34px !important; } #fk-wrap { left: 590px !important; top: 300px !important; } #fk-touch, #fk-rip { left: 960px !important; top: 668px !important; } #fk-box { transform: none !important; } .km-box { transform: none !important; } .km-wrap { left: 560px !important; top: 280px !important; }"
+}
