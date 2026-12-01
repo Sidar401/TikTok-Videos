@@ -23,7 +23,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 
 ## Kanal 2: HundeWissenTv 2.0 (TikTok Shop)
 - Videos **immer mit dem Skill `/shop-video`** bauen. Anleitung: `shop/ANLEITUNG.md`, Vorlage: `scripts/shop_video.py`.
-- Immer **9:16**, **max. 20 s**.
+- Immer **9:16**. Länge: ab 1.12. ca. **25–30 s** (Nutzer: Texte länger, verkaufsstärker). Ca. 3 Videos/Tag.
 - **Stimme (ab 16.11.): immer die Novaro-Stimme** – ElevenLabs „Dan – Engaging Science Instructor“
   (`BHr135B5EUBtaWheVj8S`, Modell `eleven_v4`). Selbst erzeugen mit `python3 scripts/shop_stimme.py videos/<name> sprechtext.txt`
   (Schlüssel liegt in der Umgebung, Nutzer muss nichts tun).
