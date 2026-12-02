@@ -1,0 +1,10 @@
+{
+ "tag": "3. DEZEMBER 2026",
+ "dauer": 57.6,
+ "hook": "Schwarzes Loch<br /><span class=\"y\">ZERREISST STERN!</span>",
+ "hook_end": 3.3,
+ "karte": [12.81, 5.4],
+ "kommentar": [[32.06, 5.0, "Kann da etwas überleben?", "Niemals!"], [52.16, 5.3, "Welches Thema als Nächstes?", "Weiße Löcher!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 112px; } #word { top: 1130px; font-size: 92px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

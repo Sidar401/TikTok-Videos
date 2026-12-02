@@ -1,0 +1,10 @@
+{
+ "tag": "3. DEZEMBER 2026",
+ "dauer": 60.2,
+ "hook": "Stern explodiert<br /><span class=\"y\">LIVE!</span>",
+ "hook_end": 3.4,
+ "karte": [15.15, 5.4],
+ "kommentar": [[37.32, 4.4, "Bleibt etwas übrig?", "Ein schwarzes Loch?"], [54.84, 5.3, "Welches Thema als Nächstes?", "Neutronensterne!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 124px; } #word { top: 1130px; font-size: 92px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
