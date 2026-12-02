@@ -88,6 +88,9 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Hund komplett von Kopf bis Fuß sichtbar, nichts vom Bildrand oder von der Szene abgeschnitten, jede Szene frei stehend
      mit viel weißem Rand.“ Beim Ausschneiden prüfen: kein gerader Schnitt-Rand an Person/Hund – sonst Bild nicht nutzen
      und den Nutzer um Neu-Generierung bitten.
+   - **Feste Personen (Nutzer 02.12.):** Kommen Menschen vor, immer dieselbe **Frau** (lange braune Haare, grüner Pullover,
+     Jeans) und/oder denselben **Mann** (kurze braune Strubbelhaare, roter Hoodie, Jeans). Referenz `brand/figuren-referenz.png`
+     bei ChatGPT mit anhängen. Prompts: je Person 1 Prompt mit 6 Szenen (Muster `hundewissen/themen/03-emotionen-prompts.md`).
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
 3. **HundeFinanzTV**: Geld & Finanzen (faceless, animierte Grafiken) → Skill `/finanz-video`, `kanal.json`, `STIL.md`.
 
