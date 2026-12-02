@@ -46,3 +46,14 @@ Folg uns für mehr Hundewissen. [F]
 
 Quellen: Müller et al. 2015 (Vet-Uni Wien, Gesichtsausdrücke); Guo et al. 2009 (linke Gesichtshälfte);
 Wilson et al. 2022 (Queen's University Belfast, Stress-Geruch); Sundman et al. 2019 (Linköping, Stress-Synchronität).
+
+## Fertig 02.12.: renders/hw-emotionen-teil{1,2}.mp4 (73 s / 63 s) + renders/thumbnails/hw-emotionen-teil{1,2}-cover.jpg
+## Posting
+### Teil 1
+Titel: So spürt dein Hund deine Gefühle 🐶❤️ (Teil 1/2)
+Beschreibung: Gesicht, Stimme, Geruch, Körpersprache – Hunde lesen uns wie ein offenes Buch 😳 Merkt dein Hund auch, wenn du traurig bist? Schreib's in die Kommentare 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #hundeverhalten #hundeliebe #hundeundmensch #hundefakten #hundebesitzer #hund #wissen #fyp
+### Teil 2
+Titel: Dein Stress färbt auf deinen Hund ab 😮 (Teil 2/2)
+Beschreibung: Hunde spiegeln unsere Gefühle – sogar unseren Stress. Mit diesen 3 Tipps tut ihr euch beiden etwas Gutes 🧡 Spürt dein Hund deine Laune? 👇
+#hundewissen #hundeverhalten #stress #hundeliebe #hundeundmensch #hundetipps #hundebesitzer #hund #fyp

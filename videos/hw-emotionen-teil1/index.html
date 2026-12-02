@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/magazin.css" />
+    <style>
+      .h { text-align: center; }
+      .pose { position: absolute; filter: drop-shadow(0 26px 30px #00000030); }
+      .shadow { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(#0000002a, transparent 70%); }
+      .chip { position: absolute; left: 80px; padding: 16px 34px 20px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 44px; }
+      .call { position: absolute; padding: 14px 30px 18px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 40px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="73.48" data-width="1080" data-height="1920">
+      <div id="s1" class="scene">
+        <div id="h1" class="h" style="top: 470px; font-size: 104px">Dein Hund weiß, <i>wie es dir geht.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:382px;top:1378px;width:316px"></div>
+        <img id="p1" class="pose" src="assets/aussie/emo-entspannt.png" style="left:352px;top:840px;width:376px" alt="" />
+        <div id="x1"></div></div>
+      </div>
+      <div id="s2" class="scene">
+        <div id="h2" class="h" style="top: 470px; font-size: 100px">Merkt deiner, wenn du <i>traurig</i> bist?</div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:353px;top:1378px;width:374px"></div>
+        <img id="p2" class="pose" src="assets/aussie/emo-troesten.png" style="left:318px;top:880px;width:445px" alt="" />
+        <div id="x2"></div></div>
+      </div>
+      <div id="s3" class="scene">
+        <div id="h3" class="h" style="top: 470px; font-size: 104px">Teil 1: <i>So lesen Hunde dich.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:366px;top:1378px;width:349px"></div>
+        <img id="p3" class="pose" src="assets/aussie/aufmerksam.png" style="left:332px;top:820px;width:415px" alt="" />
+        <div id="x3"></div></div>
+      </div>
+      <div id="s4" class="scene">
+        <div id="h4" class="h" style="top: 470px; font-size: 120px">1. Dein <i>Gesicht.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:354px;top:1378px;width:373px"></div>
+        <img id="p4" class="pose" src="assets/aussie/emo-gesicht.png" style="left:318px;top:840px;width:444px" alt="" />
+        <div id="x4"></div></div><div class="src" style="top:1700px">Studie: Vet-Uni Wien (2015)</div>
+      </div>
+      <div id="s5" class="scene">
+        <div id="h5" class="h" style="top: 470px; font-size: 100px">Zuerst die <i>linke Gesichtshälfte.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:594px;top:1378px;width:333px"></div>
+        <img id="p5" class="pose" src="assets/aussie/emo-gesicht.png" style="left:562px;top:900px;width:396px" alt="" />
+        <div id="x5"></div><div class="info info0" style="left:60px;top:1050px">Hier zeigen Menschen Gefühle oft <b>stärker</b></div></div>
+      </div>
+      <div id="s6" class="scene">
+        <div id="h6" class="h" style="top: 470px; font-size: 120px">2. Deine <i>Stimme.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:400px;top:1378px;width:280px"></div>
+        <img id="p6" class="pose" src="assets/aussie/emo-hoeren.png" style="left:374px;top:820px;width:333px" alt="" />
+        <div id="x6"></div><div class="info info0" style="left:80px;top:900px"><b>Fröhlich</b></div><div class="info info1" style="left:760px;top:1000px"><b>Traurig</b></div><div class="info info2" style="left:80px;top:1150px"><b>Gestresst</b></div></div>
+      </div>
+      <div id="s7" class="scene">
+        <div id="h7" class="h" style="top: 470px; font-size: 120px">3. Dein <i>Geruch.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:336px;top:1378px;width:407px"></div>
+        <img id="p7" class="pose" src="assets/aussie/emo-schnueffeln.png" style="left:298px;top:860px;width:485px" alt="" />
+        <div id="x7"></div></div><div class="src" style="top:1700px">Studie: Queen's University Belfast (2022)</div>
+      </div>
+      <div id="s8" class="scene">
+        <div id="h8" class="h" style="top: 470px; font-size: 104px">4. Deine <i>Körpersprache.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:592px;top:1378px;width:337px"></div>
+        <img id="p8" class="pose" src="assets/aussie/aufmerksam.png" style="left:560px;top:840px;width:401px" alt="" />
+        <div id="x8"></div><div class="info info0" style="left:60px;top:1030px">Hängende <b>Schultern</b></div><div class="info info1" style="left:60px;top:1180px">Hektische <b>Bewegungen</b></div></div>
+      </div>
+      <div id="s9" class="scene">
+        <div id="h9" class="h" style="top: 470px; font-size: 100px">Alles zusammen: <i>ein ganzes Bild.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:349px;top:1378px;width:382px"></div>
+        <img id="p9" class="pose" src="assets/aussie/lupe.png" style="left:312px;top:840px;width:455px" alt="" />
+        <div id="x9"></div></div>
+      </div>
+      <div id="s10" class="scene">
+        <div id="h10" class="h" style="top: 470px; font-size: 100px">In Teil 2: <i>Was Gefühle bewirken.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:364px;top:1378px;width:351px"></div>
+        <img id="p10" class="pose" src="assets/aussie/emo-wut.png" style="left:331px;top:860px;width:418px" alt="" />
+        <div id="x10"></div></div>
+      </div>
+
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="name">HundeWissenTv</div>
+      <div id="cta"><div class="ring"><img src="assets/beagle.png" alt="" /></div><div class="n">HundeWissenTv</div><div class="pill"><span>+ Folgen</span></div></div>
+      <div id="co"><div class="t1">Kommentare</div><div class="row"><div class="av"><img src="assets/beagle.png" alt="" /></div><div class="in"><span class="tz">M</span><span class="tz">e</span><span class="tz">i</span><span class="tz">n</span><span class="tz">e</span><span class="tz">r</span><span class="tz">&nbsp;</span><span class="tz">m</span><span class="tz">e</span><span class="tz">r</span><span class="tz">k</span><span class="tz">t</span><span class="tz">&nbsp;</span><span class="tz">a</span><span class="tz">l</span><span class="tz">l</span><span class="tz">e</span><span class="tz">s</span><span class="tz">!</span><span id="co-cur"></span></div></div><div class="bt"><span class="ab">Abbrechen</span><span id="co-btn">Kommentieren</span></div></div><div id="co-z"><svg viewBox="0 0 24 24" style="width:100%;height:100%;filter:drop-shadow(0 4px 6px #0006)"><path d="M4 2 L4 20 L9 15.5 L12.5 23 L15.5 21.6 L12 14.3 L19 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id="co-bn"><span>SCHREIB'S IN DIE <b>KOMMENTARE</b></span></div>
+      <audio id="ctasnd" src="assets/cta.wav" data-start="0" data-duration="73.48" data-track-index="5" data-volume="0.7"></audio>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="73.48" data-track-index="4"></audio>
+      <div id="teil">TEIL 1 VON 2</div>
+      <div id="ls-bg"></div><div id="ls-ring"></div><div id="ls-logo"><img src="assets/beagle.png" alt="" /></div><div id="ls-txt"><div id="ls-name">HundeWissen<b>Tv</b></div><div id="ls-tag">GESUNDHEIT <i>|</i> VERHALTEN <i>|</i> ERZIEHUNG</div></div>
+      <audio id="jingle" src="assets/logo-jingle.mp3" data-start="13.850000000000001" data-duration="2.5" data-track-index="6"></audio>
+      <div id="grain"></div>
+      <div id="frame"></div>
+    </div>
+    <script>
+      const DUR = 73.48;
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script src="assets/magazin.js"></script>
+    <script>
+      kopf2();
+      scenes([["#s1", 0.0, 5.21], ["#s2", 5.21, 9.45], ["#s3", 9.45, 13.8], ["#s4", 16.85, 24.45], ["#s5", 24.45, 31.89], ["#s6", 31.89, 40.77], ["#s7", 40.77, 50.33], ["#s8", 50.33, 58.13], ["#s9", 58.13, 65.53], ["#s10", 65.53, 69.74000000000001]]);
+      up("#h1", 0.25, 0.6);
+      tl.fromTo("#p1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 0.5);
+      tl.fromTo("#x1 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 1.4);
+      up("#h2", 5.46, 0.6);
+      tl.fromTo("#p2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 5.71);
+      tl.fromTo("#x2 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 6.609999999999999);
+      up("#h3", 9.7, 0.6);
+      tl.fromTo("#p3", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 9.95);
+      tl.fromTo("#x3 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 10.85);
+      up("#h4", 17.1, 0.6);
+      tl.fromTo("#p4", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 17.35);
+      tl.fromTo("#x4 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 18.25);
+      up("#h5", 24.7, 0.6);
+      tl.fromTo("#p5", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 24.95);
+      tl.fromTo("#s5 .info0", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 26.05);
+      tl.fromTo("#x5 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 25.849999999999998);
+      up("#h6", 32.14, 0.6);
+      tl.fromTo("#p6", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 32.39);
+      tl.fromTo("#s6 .info0", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 33.49);
+      tl.fromTo("#s6 .info1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 34.39);
+      tl.fromTo("#s6 .info2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 35.29);
+      tl.fromTo("#x6 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 33.29);
+      up("#h7", 41.02, 0.6);
+      tl.fromTo("#p7", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 41.27);
+      tl.fromTo("#x7 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 42.17);
+      up("#h8", 50.58, 0.6);
+      tl.fromTo("#p8", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 50.83);
+      tl.fromTo("#s8 .info0", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 51.93);
+      tl.fromTo("#s8 .info1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 52.83);
+      tl.fromTo("#x8 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 51.73);
+      up("#h9", 58.38, 0.6);
+      tl.fromTo("#p9", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 58.63);
+      tl.fromTo("#x9 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 59.53);
+      up("#h10", 65.78, 0.6);
+      tl.fromTo("#p10", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 66.03);
+      tl.fromTo("#x10 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 66.93);
+      logoIntro(13.8, 3.0);
+      kommentar(5.26, 19);
+      schluss(69.54);
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+    </script>
+  </body>
+</html>

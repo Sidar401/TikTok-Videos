@@ -231,10 +231,37 @@ VIDEOS = {
         dict(h='Genug <i>Bewegung & Spiel!</i>', size=110, pose='ball', ph=560, caps=[]),
         dict(h='Welcher Trick <i>klappt bei dir?</i>', size=104, pose='nachdenken', ph=540, caps=[]),
     ],
+    "hw-emotionen-teil1": [
+        dict(h='Dein Hund weiß, <i>wie es dir geht.</i>', size=104, pose='emo-entspannt', ph=560, caps=[]),
+        dict(h='Merkt deiner, wenn du <i>traurig</i> bist?', size=100, pose='emo-troesten', ph=520, caps=[]),
+        dict(h='Teil 1: <i>So lesen Hunde dich.</i>', size=104, pose='aufmerksam', ph=580, caps=[]),
+        dict(h='1. Dein <i>Gesicht.</i>', size=120, pose='emo-gesicht', ph=560, caps=[], src='Studie: Vet-Uni Wien (2015)'),
+        dict(h='Zuerst die <i>linke Gesichtshälfte.</i>', size=100, pose='emo-gesicht', ph=500, px=760, caps=[], infos=[('Hier zeigen Menschen Gefühle oft <b>stärker</b>', 60, 1050)]),
+        dict(h='2. Deine <i>Stimme.</i>', size=120, pose='emo-hoeren', ph=580, caps=[], infos=[('<b>Fröhlich</b>', 80, 900), ('<b>Traurig</b>', 760, 1000), ('<b>Gestresst</b>', 80, 1150)]),
+        dict(h='3. Dein <i>Geruch.</i>', size=120, pose='emo-schnueffeln', ph=540, caps=[], src='Studie: Queen\'s University Belfast (2022)'),
+        dict(h='4. Deine <i>Körpersprache.</i>', size=104, pose='aufmerksam', ph=560, px=760, caps=[], infos=[('Hängende <b>Schultern</b>', 60, 1030), ('Hektische <b>Bewegungen</b>', 60, 1180)]),
+        dict(h='Alles zusammen: <i>ein ganzes Bild.</i>', size=100, pose='lupe', ph=560, caps=[]),
+        dict(h='In Teil 2: <i>Was Gefühle bewirken.</i>', size=100, pose='emo-wut', ph=540, caps=[]),
+    ],
+    "hw-emotionen-teil2": [
+        dict(h='Dein Stress <i>färbt ab.</i>', size=120, pose='emo-schnueffeln', ph=540, caps=[]),
+        dict(h='Teil 2: <i>Mit 3 Tipps am Ende.</i>', size=100, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='freudig', ph=520, caps=[]),
+        dict(h='Hunde <i>spiegeln</i> deine Gefühle.', size=104, pose='zittert', ph=420, px=760, caps=[], src='Studie: Universität Linköping, Schweden (2019)', infos=[('Mensch <b>gestresst</b>', 60, 1080), ('Hund oft <b>auch</b>', 60, 1230)]),
+        dict(h='Bist du traurig? <i>Trost!</i>', size=110, pose='emo-troesten', ph=540, caps=[]),
+        dict(h='Bist du laut? <i>Rückzug.</i>', size=110, pose='emo-wut', ph=560, caps=[]),
+        dict(h='Bist du entspannt? <i>Ruhe.</i>', size=104, pose='emo-entspannt', ph=580, caps=[]),
+        dict(h='Tipp 1: <i>Tief durchatmen.</i>', size=110, pose='sitz-leckerli', ph=560, caps=[]),
+        dict(h='Tipp 2: <i>Ruhig sprechen.</i>', size=110, pose='emo-hoeren', ph=580, caps=[]),
+        dict(h='Tipp 3: <i>Kuschelzeit.</i>', size=116, pose='gekrault', ph=540, caps=[]),
+        dict(h='Spürt dein Hund <i>deine Laune?</i>', size=104, pose='verliebt', ph=560, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-emotionen-teil1": ("Meiner merkt alles!", "SCHREIB'S IN DIE <b>KOMMENTARE</b>"),
+    "hw-emotionen-teil2": ("Meine tröstet mich!", "SPÜRT DEINER ES? <b>KOMMENTIER!</b>"),
     "hw-napf-teil2": ("Trick 3 hat geklappt!", "WELCHER TRICK? <b>KOMMENTIER!</b>"),
     "hw-napf-teil1": ("Meiner auch!", "PASSIERT DIR DAS AUCH? <b>KOMMENTIER!</b>"),
     "hw-schnellfresser-teil3": ("Meiner: 20 Sekunden", "WIE SCHNELL IST DEINER? <b>KOMMENTIER!</b>"),
