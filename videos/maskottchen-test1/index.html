@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: Montserrat; font-weight: 900; src: url(assets/fonts/montserrat-900.woff2) format("woff2"); }
+@font-face { font-family: Montserrat; font-weight: 800; src: url(assets/fonts/montserrat-800.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0e1012; }
+#root { position:relative; width:100%; height:100%; font-family: Montserrat, sans-serif; overflow:hidden;
+  background: radial-gradient(ellipse at 50% 60%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+#raster { position:absolute; inset:0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size:90px 90px; }
+#logo { position:absolute; left:445px; top:100px; width:190px; height:190px; border-radius:50%; overflow:hidden; border:5px solid #DB8622; box-shadow:0 0 30px #ff8a1f88; z-index:5; }
+#logo img { width:100%; height:100%; object-fit:cover; }
+#brand { position:absolute; left:0; top:300px; width:1080px; text-align:center; font-size:38px; font-weight:800; color:#ffffffdd; z-index:5; }
+#frame { position:absolute; inset:0; border:26px solid #DB8622; z-index:10; }
+#base { position:absolute; left:232px; top:732px; width:560px; height:900px; transform:scale(1.1); transform-origin:0 0; z-index:4; }
+#zoom { position:absolute; inset:0; transform-origin: 50% 27%; }
+#bob { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+#sq { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+.st { position:absolute; inset:0; width:100%; height:100%; transform-origin: 50% 97.8%; }
+.pop { position:absolute; z-index:6; font-weight:900; white-space:nowrap; }
+.pill { display:inline-block; padding:14px 44px; border-radius:60px; font-size:70px; color:#fff; }
+.cap { position:absolute; left:110px; width:860px; top:1655px; padding:20px 20px; border-radius:26px; background:#000000b8; text-align:center; z-index:7; font-weight:800; font-size:50px; line-height:1.15; color:#fff; }
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.0" data-width="1080" data-height="1920">
+<div id="raster"></div>
+<div id="logo"><img src="assets/beagle.png" alt=""/></div><div id="brand">HundeFinanzTv</div>
+<div id="pl0" class="pop" style="left:70px;top:740px;opacity:0"><span class="pill" style="background:#22c55e;box-shadow:0 0 40px #22c55e88">▲ DAX +0,9 %</span></div><div id="pl1" class="pop" style="left:640px;top:700px;opacity:0"><span class="pill" style="background:#22c55e;box-shadow:0 0 40px #22c55e88">+ 3 % </span></div><div id="pl2" class="pop" style="left:280px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">NEUES HOCH!</span></div>
+<div id="base"><div id="zoom"><div id="bob"><div id="sq"><img id="st_zu" class="st" src="assets/m/zu.png" style="opacity:0;transform:scale(1.066)"/><img id="st_halb" class="st" src="assets/m/halb.png" style="opacity:0;transform:scale(1.066)"/><img id="st_o" class="st" src="assets/m/o.png" style="opacity:0;transform:scale(1.066)"/><img id="st_sprech" class="st" src="assets/m/sprech.png" style="opacity:0;transform:scale(1.066)"/><img id="st_blink" class="st" src="assets/m/blink.png" style="opacity:0;transform:scale(1.066)"/><img id="st_gross" class="st" src="assets/m/gross.png" style="opacity:0;transform:scale(1.066)"/><img id="st_zeigen" class="st" src="assets/m/zeigen.png" style="opacity:0;transform:scale(1.03)"/><img id="st_geld" class="st" src="assets/m/geld.png" style="opacity:0;transform:scale(1.03)"/><img id="st_schirm" class="st" src="assets/m/schirm.png" style="opacity:0;transform:scale(1.03)"/><img id="st_jubel" class="st" src="assets/m/jubel.png" style="opacity:0;transform:scale(1.03)"/><img id="st_lupe" class="st" src="assets/m/lupe.png" style="opacity:0;transform:scale(1.03)"/><img id="st_daumen" class="st" src="assets/m/daumen.png" style="opacity:0;transform:scale(1.03)"/></div></div></div></div>
+<div id="cap0" class="cap" style="opacity:0">Hallo, ich bin dein Beagle!</div><div id="cap1" class="cap" style="opacity:0">Gewinne? Kein Problem!</div><div id="cap2" class="cap" style="opacity:0">Ich erkläre dir Geld.</div><div id="cap3" class="cap" style="opacity:0">Folge uns für mehr!</div>
+<div id="frame"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.set(".st", {opacity: 0}, 0.150); tl.set("#st_zu", {opacity: 1}, 0.150);
+tl.set(".st", {opacity: 0}, 0.800); tl.set("#st_o", {opacity: 1}, 0.800);
+tl.set(".st", {opacity: 0}, 1.000); tl.set("#st_o", {opacity: 1}, 1.000);
+tl.set(".st", {opacity: 0}, 1.160); tl.set("#st_sprech", {opacity: 1}, 1.160);
+tl.set(".st", {opacity: 0}, 1.360); tl.set("#st_halb", {opacity: 1}, 1.360);
+tl.set(".st", {opacity: 0}, 1.480); tl.set("#st_sprech", {opacity: 1}, 1.480);
+tl.set(".st", {opacity: 0}, 1.640); tl.set("#st_halb", {opacity: 1}, 1.640);
+tl.set(".st", {opacity: 0}, 1.760); tl.set("#st_sprech", {opacity: 1}, 1.760);
+tl.set(".st", {opacity: 0}, 1.920); tl.set("#st_sprech", {opacity: 1}, 1.920);
+tl.set(".st", {opacity: 0}, 2.040); tl.set("#st_sprech", {opacity: 1}, 2.040);
+tl.set(".st", {opacity: 0}, 2.240); tl.set("#st_halb", {opacity: 1}, 2.240);
+tl.set(".st", {opacity: 0}, 2.400); tl.set("#st_blink", {opacity: 1}, 2.400);
+tl.set(".st", {opacity: 0}, 2.440); tl.set("#st_halb", {opacity: 1}, 2.440);
+tl.set(".st", {opacity: 0}, 2.550); tl.set("#st_zu", {opacity: 1}, 2.550);
+tl.set(".st", {opacity: 0}, 2.600); tl.set("#st_halb", {opacity: 1}, 2.600);
+tl.set(".st", {opacity: 0}, 2.720); tl.set("#st_halb", {opacity: 1}, 2.720);
+tl.set(".st", {opacity: 0}, 2.820); tl.set("#st_sprech", {opacity: 1}, 2.820);
+tl.set(".st", {opacity: 0}, 2.920); tl.set("#st_halb", {opacity: 1}, 2.920);
+tl.set(".st", {opacity: 0}, 3.020); tl.set("#st_halb", {opacity: 1}, 3.020);
+tl.set(".st", {opacity: 0}, 3.140); tl.set("#st_halb", {opacity: 1}, 3.140);
+tl.set(".st", {opacity: 0}, 3.240); tl.set("#st_o", {opacity: 1}, 3.240);
+tl.set(".st", {opacity: 0}, 3.380); tl.set("#st_o", {opacity: 1}, 3.380);
+tl.set(".st", {opacity: 0}, 3.580); tl.set("#st_halb", {opacity: 1}, 3.580);
+tl.set(".st", {opacity: 0}, 3.780); tl.set("#st_halb", {opacity: 1}, 3.780);
+tl.set(".st", {opacity: 0}, 3.920); tl.set("#st_o", {opacity: 1}, 3.920);
+tl.set(".st", {opacity: 0}, 4.020); tl.set("#st_sprech", {opacity: 1}, 4.020);
+tl.set(".st", {opacity: 0}, 4.200); tl.set("#st_zu", {opacity: 1}, 4.200);
+tl.set(".st", {opacity: 0}, 4.400); tl.set("#st_geld", {opacity: 1}, 4.400);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 4.400);
+tl.set(".st", {opacity: 0}, 8.000); tl.set("#st_sprech", {opacity: 1}, 8.000);
+tl.set(".st", {opacity: 0}, 8.160); tl.set("#st_sprech", {opacity: 1}, 8.160);
+tl.set(".st", {opacity: 0}, 8.260); tl.set("#st_sprech", {opacity: 1}, 8.260);
+tl.set(".st", {opacity: 0}, 8.400); tl.set("#st_halb", {opacity: 1}, 8.400);
+tl.set(".st", {opacity: 0}, 8.600); tl.set("#st_sprech", {opacity: 1}, 8.600);
+tl.set(".st", {opacity: 0}, 8.700); tl.set("#st_sprech", {opacity: 1}, 8.700);
+tl.set(".st", {opacity: 0}, 8.900); tl.set("#st_sprech", {opacity: 1}, 8.900);
+tl.set(".st", {opacity: 0}, 9.060); tl.set("#st_sprech", {opacity: 1}, 9.060);
+tl.set(".st", {opacity: 0}, 9.200); tl.set("#st_halb", {opacity: 1}, 9.200);
+tl.set(".st", {opacity: 0}, 9.300); tl.set("#st_halb", {opacity: 1}, 9.300);
+tl.set(".st", {opacity: 0}, 9.400); tl.set("#st_halb", {opacity: 1}, 9.400);
+tl.set(".st", {opacity: 0}, 9.520); tl.set("#st_halb", {opacity: 1}, 9.520);
+tl.set(".st", {opacity: 0}, 9.680); tl.set("#st_halb", {opacity: 1}, 9.680);
+tl.set(".st", {opacity: 0}, 9.840); tl.set("#st_halb", {opacity: 1}, 9.840);
+tl.set(".st", {opacity: 0}, 9.940); tl.set("#st_halb", {opacity: 1}, 9.940);
+tl.set(".st", {opacity: 0}, 10.060); tl.set("#st_sprech", {opacity: 1}, 10.060);
+tl.set(".st", {opacity: 0}, 10.200); tl.set("#st_sprech", {opacity: 1}, 10.200);
+tl.set(".st", {opacity: 0}, 10.340); tl.set("#st_zu", {opacity: 1}, 10.340);
+tl.set(".st", {opacity: 0}, 10.440); tl.set("#st_halb", {opacity: 1}, 10.440);
+tl.set(".st", {opacity: 0}, 10.600); tl.set("#st_zu", {opacity: 1}, 10.600);
+tl.set(".st", {opacity: 0}, 10.800); tl.set("#st_jubel", {opacity: 1}, 10.800);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 10.800);
+tl.set(".st", {opacity: 0}, 12.800); tl.set("#st_daumen", {opacity: 1}, 12.800);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 12.800);
+for (let i = 0; i < 13; i++) { tl.to("#bob", {y: -10, rotation: 0.9, duration: 0.55, ease: "sine.inOut"}, 0.7 + i * 1.1); tl.to("#bob", {y: 0, rotation: -0.9, duration: 0.55, ease: "sine.inOut"}, 1.25 + i * 1.1); }
+tl.set("#zoom", {scale: 1}, 0);
+tl.fromTo("#base", {y: 200, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)"}, 0.05);
+tl.to("#zoom", {scale: 1.9, duration: 0.4, ease: "power3.out"}, 1.0); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 3.9);
+tl.to("#zoom", {scale: 1.7, duration: 0.4, ease: "power3.out"}, 8.0); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 10.5);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 11.0); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 12.7);
+tl.fromTo("#pl0", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 1.2); tl.to("#pl0", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 3.8);
+tl.fromTo("#pl1", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 4.9); tl.to("#pl1", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 7.6);
+tl.fromTo("#pl2", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 11.0); tl.to("#pl2", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 12.6);
+tl.fromTo("#cap0", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 0.9); tl.to("#cap0", {opacity: 0, duration: 0.15}, 4.2);
+tl.fromTo("#cap1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 4.5); tl.to("#cap1", {opacity: 0, duration: 0.15}, 7.8);
+tl.fromTo("#cap2", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 8.1); tl.to("#cap2", {opacity: 0, duration: 0.15}, 10.7);
+tl.fromTo("#cap3", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 10.9); tl.to("#cap3", {opacity: 0, duration: 0.15}, 15.0);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

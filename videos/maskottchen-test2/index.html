@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: Montserrat; font-weight: 900; src: url(assets/fonts/montserrat-900.woff2) format("woff2"); }
+@font-face { font-family: Montserrat; font-weight: 800; src: url(assets/fonts/montserrat-800.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0e1012; }
+#root { position:relative; width:100%; height:100%; font-family: Montserrat, sans-serif; overflow:hidden;
+  background: radial-gradient(ellipse at 50% 60%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+#raster { position:absolute; inset:0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size:90px 90px; }
+#logo { position:absolute; left:445px; top:100px; width:190px; height:190px; border-radius:50%; overflow:hidden; border:5px solid #DB8622; box-shadow:0 0 30px #ff8a1f88; z-index:5; }
+#logo img { width:100%; height:100%; object-fit:cover; }
+#brand { position:absolute; left:0; top:300px; width:1080px; text-align:center; font-size:38px; font-weight:800; color:#ffffffdd; z-index:5; }
+#frame { position:absolute; inset:0; border:26px solid #DB8622; z-index:10; }
+#base { position:absolute; left:232px; top:732px; width:560px; height:900px; transform:scale(1.1); transform-origin:0 0; z-index:4; }
+#zoom { position:absolute; inset:0; transform-origin: 50% 27%; }
+#bob { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+#sq { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+.st { position:absolute; inset:0; width:100%; height:100%; transform-origin: 50% 97.8%; }
+.pop { position:absolute; z-index:6; font-weight:900; white-space:nowrap; }
+.pill { display:inline-block; padding:14px 44px; border-radius:60px; font-size:70px; color:#fff; }
+.cap { position:absolute; left:110px; width:860px; top:1655px; padding:20px 20px; border-radius:26px; background:#000000b8; text-align:center; z-index:7; font-weight:800; font-size:50px; line-height:1.15; color:#fff; }
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.0" data-width="1080" data-height="1920">
+<div id="raster"></div>
+<div id="logo"><img src="assets/beagle.png" alt=""/></div><div id="brand">HundeFinanzTv</div>
+<div id="pl0" class="pop" style="left:300px;top:700px;opacity:0"><span class="pill" style="background:#ff4d4d;box-shadow:0 0 40px #ff4d4d88">EILMELDUNG</span></div><div id="pl1" class="pop" style="left:360px;top:700px;opacity:0"><span class="pill" style="background:#ff4d4d;box-shadow:0 0 40px #ff4d4d88">▼ −5 %</span></div><div id="pl2" class="pop" style="left:330px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">TIPP: RUHE!</span></div>
+<div id="base"><div id="zoom"><div id="bob"><div id="sq"><img id="st_schock" class="st" src="assets/m/schock.png" style="opacity:0;transform:scale(0.98)"/><img id="st_denkt" class="st" src="assets/m/denkt.png" style="opacity:0;transform:scale(0.98)"/><img id="st_aerger" class="st" src="assets/m/aerger.png" style="opacity:0;transform:scale(0.98)"/><img id="st_freude" class="st" src="assets/m/freude.png" style="opacity:0;transform:scale(0.98)"/><img id="st_facepalm" class="st" src="assets/m/facepalm.png" style="opacity:0;transform:scale(0.98)"/><img id="st_hoch" class="st" src="assets/m/hoch.png" style="opacity:0;transform:scale(0.98)"/><img id="st_megafon" class="st" src="assets/m/megafon.png" style="opacity:0;transform:scale(0.99)"/><img id="st_zeitung" class="st" src="assets/m/zeitung.png" style="opacity:0;transform:scale(0.99)"/><img id="st_tablet" class="st" src="assets/m/tablet.png" style="opacity:0;transform:scale(0.99)"/><img id="st_schild" class="st" src="assets/m/schild.png" style="opacity:0;transform:scale(0.99)"/><img id="st_idee" class="st" src="assets/m/idee.png" style="opacity:0;transform:scale(0.99)"/><img id="st_muenze" class="st" src="assets/m/muenze.png" style="opacity:0;transform:scale(0.99)"/><div id="sg" style="position:absolute;left:144px;top:555px;width:272px;height:170px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:92px;color:#16a34a;opacity:0;z-index:3">+3 %</div></div></div></div></div>
+<div id="cap0" class="cap" style="opacity:0">Achtung, Eilmeldung!</div><div id="cap1" class="cap" style="opacity:0">Der Markt bricht ein!</div><div id="cap2" class="cap" style="opacity:0">Was soll ich jetzt tun?</div><div id="cap3" class="cap" style="opacity:0">Heute wieder im Plus!</div><div id="cap4" class="cap" style="opacity:0">Mein Tipp: Ruhe bewahren!</div>
+<div id="frame"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.set(".st", {opacity: 0}, 0.150); tl.set("#st_megafon", {opacity: 1}, 0.150);
+tl.set(".st", {opacity: 0}, 3.000); tl.set("#st_schock", {opacity: 1}, 3.000);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 3.000);
+tl.set(".st", {opacity: 0}, 6.000); tl.set("#st_denkt", {opacity: 1}, 6.000);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 6.000);
+tl.set(".st", {opacity: 0}, 9.000); tl.set("#st_schild", {opacity: 1}, 9.000);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 9.000);
+tl.set(".st", {opacity: 0}, 12.000); tl.set("#st_idee", {opacity: 1}, 12.000);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 12.000);
+for (let i = 0; i < 13; i++) { tl.to("#bob", {y: -10, rotation: 0.9, duration: 0.55, ease: "sine.inOut"}, 0.7 + i * 1.1); tl.to("#bob", {y: 0, rotation: -0.9, duration: 0.55, ease: "sine.inOut"}, 1.25 + i * 1.1); }
+tl.set("#zoom", {scale: 1}, 0);
+tl.fromTo("#base", {y: 200, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)"}, 0.05);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 0.8); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 2.8);
+tl.to("#zoom", {scale: 1.9, duration: 0.4, ease: "power3.out"}, 3.2); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 4.6);
+tl.to("#zoom", {scale: 1.6, duration: 0.4, ease: "power3.out"}, 6.2); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 8.2);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 12.3); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 14.3);
+tl.to("#root", {x: 14, duration: 0.05}, 3.05); tl.to("#root", {x: -14, duration: 0.05}, 3.0999999999999996); tl.to("#root", {x: 9, duration: 0.05}, 3.15); tl.to("#root", {x: 0, duration: 0.05}, 3.1999999999999997);
+tl.fromTo("#pl0", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 0.6); tl.to("#pl0", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 2.8);
+tl.fromTo("#pl1", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 3.2); tl.to("#pl1", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 5.8);
+tl.fromTo("#pl2", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 12.3); tl.to("#pl2", {scale: 0.6, opacity: 0, duration: 0.25, ease: "power2.in"}, 14.8);
+tl.fromTo("#cap0", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 0.5); tl.to("#cap0", {opacity: 0, duration: 0.15}, 2.9);
+tl.fromTo("#cap1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 3.1); tl.to("#cap1", {opacity: 0, duration: 0.15}, 5.9);
+tl.fromTo("#cap2", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 6.1); tl.to("#cap2", {opacity: 0, duration: 0.15}, 8.9);
+tl.fromTo("#cap3", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 9.1); tl.to("#cap3", {opacity: 0, duration: 0.15}, 11.9);
+tl.fromTo("#cap4", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 12.1); tl.to("#cap4", {opacity: 0, duration: 0.15}, 15.0);
+tl.fromTo("#sg", {scale: 0.3, opacity: 0}, {scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)"}, 9.3); tl.to("#sg", {opacity: 0, duration: 0.1}, 11.9);
+window.__timelines["main"] = tl;
+</script>
+</body></html>
