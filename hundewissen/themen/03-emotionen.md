@@ -1,6 +1,7 @@
 # Video 3: „Wie erkennt dein Hund deine Emotionen?“ – 2 Teile (Entwurf 02.12.)
 Teil 1 = So erkennt dein Hund deine Gefühle, Teil 2 = Was deine Gefühle mit deinem Hund machen + Tipps.
 Neutral formulieren (kein „er“). Shop: kein Produkt nötig.
+Status 02.12.: Bild da (emo-gesicht, emo-schnueffeln, emo-hoeren, emo-troesten, emo-wut, emo-entspannt in brand/aussie). Wartet auf „passt“ zu den Texten.
 
 ## ChatGPT-Bild (1 Prompt, 6 Motive, 2×3) – Vorlage renders/aussie-stil-neu.png
 Zeichne genau diesen Hund (Australian Shepherd, blue merle, gleicher Zeichenstil, gleiche Farben, gleiche Linien) in 6 neuen Szenen, 2 Reihen mit je 3 Szenen, auf reinweißem Hintergrund, ohne Schatten, ohne Text, jede Szene mit Abstand. Menschen nur im gleichen Zeichenstil, freundlich und einfach:
