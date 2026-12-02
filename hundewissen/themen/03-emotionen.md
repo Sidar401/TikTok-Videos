@@ -57,3 +57,4 @@ Beschreibung: Gesicht, Stimme, Geruch, Körpersprache – Hunde lesen uns wie ei
 Titel: Dein Stress färbt auf deinen Hund ab 😮 (Teil 2/2)
 Beschreibung: Hunde spiegeln unsere Gefühle – sogar unseren Stress. Mit diesen 3 Tipps tut ihr euch beiden etwas Gutes 🧡 Spürt dein Hund deine Laune? 👇
 #hundewissen #hundeverhalten #stress #hundeliebe #hundeundmensch #hundetipps #hundebesitzer #hund #fyp
+- 02.12. Nutzer: emo-wut (und emo-gesicht, emo-schnueffeln) haben abgeschnittene Personen → nicht mehr verwenden / neu generieren.

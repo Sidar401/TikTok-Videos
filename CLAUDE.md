@@ -84,6 +84,10 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Text nie über Hund/Bild. Pro Video 3 Vorschläge, Nutzer wählt. Ablage: `renders/thumbnails/`.
    - **Neutral statt „er“ (Nutzer 28.11.):** Hunde nicht als Rüden ansprechen. In Texten, Titeln, Thumbnails und Stimme
      „Hunde“ / „dein Hund“ / „sie“ (Plural) statt „er/ihn“, z. B. „Darum werfen Hunde den Napf um“, „Frisst dein Hund kaum noch?“.
+   - **Menschen/Motive immer komplett (Nutzer 02.12.):** In ChatGPT-Prompts IMMER dazuschreiben: „Jede Person und jeder
+     Hund komplett von Kopf bis Fuß sichtbar, nichts vom Bildrand oder von der Szene abgeschnitten, jede Szene frei stehend
+     mit viel weißem Rand.“ Beim Ausschneiden prüfen: kein gerader Schnitt-Rand an Person/Hund – sonst Bild nicht nutzen
+     und den Nutzer um Neu-Generierung bitten.
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
 3. **HundeFinanzTV**: Geld & Finanzen (faceless, animierte Grafiken) → Skill `/finanz-video`, `kanal.json`, `STIL.md`.
 
