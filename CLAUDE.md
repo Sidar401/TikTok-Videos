@@ -92,6 +92,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Jeans) und/oder denselben **Mann** (kurze braune Strubbelhaare, roter Hoodie, Jeans). Referenz `brand/figuren-referenz.png`
      bei ChatGPT mit anhängen. Prompts: je Person 1 Prompt mit 6 Szenen (Muster `hundewissen/themen/03-emotionen-prompts.md`).
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
+   - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
+     Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
 3. **HundeFinanzTV**: Geld & Finanzen (faceless, animierte Grafiken) → Skill `/finanz-video`, `kanal.json`, `STIL.md`.
 
