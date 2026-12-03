@@ -24,3 +24,9 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 
 ## Hinweis Limit
 Nutzer hat wenig Wochen-Guthaben: kurz antworten, wenige Zwischenschritte, mehrere Aufgaben bündeln.
+
+## vidIQ (Hinweis Shop-Sitzung 03.12.)
+Nutzer hat vidIQ mit Claude verbunden. Prüfen: ToolSearch "vidIQ", dann vidiq_balance (0 Punkte).
+Nützlich: vidiq_instagram_tiktok_outlier_search (virale TikToks → Themen/Einstiege). Jede Suche 5 Punkte,
+alle Kanäle teilen 150 Punkte/Monat (3.12.: 145 übrig, neu am 3.1.) → ca. 1 Suche/Woche. Nur lesen, nichts posten.
+Stand 03.12.: in dieser Sitzung NICHT verfügbar → neue Sitzung nötig.
