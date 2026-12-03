@@ -1,0 +1,12 @@
+{
+ "tag": "",
+ "dauer": 339.4,
+ "format": "16:9",
+ "hook": "Alle Menschen<br /><span class=\"y\">VERSCHWINDEN!</span>",
+ "hook_end": 4.6,
+ "karte": [14.5, 5.4],
+ "kommentar": [[150.5, 7.6, "Welche Tiere gewinnen?", "Die Wölfe!"], [334.0, 4.8, "Welches Thema als Nächstes?", "Mars-Kolonie!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 118px; } #word { top: 1440px; font: 800 88px 'Inter Display', sans-serif; letter-spacing: 2px; text-shadow: 0 4px 30px rgba(0,0,0,.85); } #word .sub { font: 500 38px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 12px; letter-spacing: .5px; } .pl { font-size: 52px !important; }",
+ "css_land": ".hookbig { font-size: 130px !important; } #word { top: 820px !important; font-size: 76px !important; } #word .sub { font-size: 34px !important; } #fk-wrap { left: 590px !important; top: 300px !important; } #fk-touch, #fk-rip { left: 960px !important; top: 668px !important; } #fk-box { transform: none !important; } .km-box { transform: none !important; } .km-wrap { left: 560px !important; top: 280px !important; }"
+}
