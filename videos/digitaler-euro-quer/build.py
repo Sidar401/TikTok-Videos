@@ -21,6 +21,8 @@ if QUER:
     gs.querformat()
 from analyse_kit import KIT_JS, news_kopf  # noqa: E402
 from lf_kit import Kit  # noqa: E402
+import lf_kit as _lk  # noqa: E402
+_lk.rahmen = lambda html, quer: html  # eigene 16:9-Layouts, keine automatische Skalierung der 9:16-Szenen
 
 W, H = (1920, 1080) if QUER else (1080, 1920)
 CX = W // 2
@@ -131,8 +133,8 @@ S("s6", "frei-code-monitor", kom, lambda a, d: nl.cta_overlay_js("co", a + 0.2, 
 
 # ================= Kapitel 2: Was ist der digitale Euro? =================
 S("s7", "frei-smartphone", ti("t7", "Bargeld fürs Handy", pos(520, 190), WH, pos(70, 74))
-  + gs.handy("h7", CX - pos(140, 520), pos(690, 290), pos(280, 230), '<div style="font-size:%dpx;font-weight:900;color:#fff;line-height:1">€</div><div style="font-size:34px;font-weight:800;color:#ff8a1f">digital</div>' % pos(140, 110))
-  + wk("e7", "ezb.svg", pos(CX - 200, CX + 20), pos(580, 330), 400, 120),
+  + gs.handy("h7", CX - pos(140, 520), pos(770, 290), pos(280, 230), '<div style="font-size:%dpx;font-weight:900;color:#fff;line-height:1">€</div><div style="font-size:34px;font-weight:800;color:#ff8a1f">digital</div>' % pos(140, 110))
+  + wk("e7", "ezb.svg", pos(CX - 200, CX + 20), pos(630, 330), 400, 120),
   lambda a, d: f'pop("#t7", {a}); pop("#h7", {a} + 0.2); pop("#e7", {cap("s7", 3)});', bis="s8")
 S("s8", "frei-smartphone", ti("t8", "Überall im Euroraum", pos(520, 190), WH, pos(66, 72)) + wk("f8", "flagge-eu.svg", CX - 190, pos(620, 300), 380, 220)
   + pille("p8a", "Online", pos(900, 560), O, "#111", pos(56, 60), pos(CX - 230, CX - 330)) + pille("p8b", "Offline", pos(900, 560), O, "#111", pos(56, 60), pos(CX + 230, CX))
@@ -150,12 +152,12 @@ S("s11", "frei-smartphone", ti("t11", "Oft aus den USA", pos(520, 190), WH, pos(
 S("s12", "frei-frankfurt-nacht", ti("t12", "Unabhängiger werden", pos(520, 190), WH, pos(70, 76)) + wk("f12", "flagge-eu.svg", pos(CX - 190, CX - 520), pos(640, 280), 380, 220)
   + wk("b12", "bundesbank.png", pos(CX - 230, CX + 140), pos(910, 280), 460, 220) + pille("p12", "„Souveränität“", pos(1180, 620), O, "#111", pos(60, 64)),
   lambda a, d: f'pop("#t12", {a}); pop("#f12", {a} + 0.1); pop("#b12", {cap("s12", 2)}); pop("#p12", {cap("s12", 3)});')
-S("s13", "frei-frankfurt-nacht", ti("t13", "Nicht allein", pos(520, 190), WH, pos(80, 86)) + emoji("e13", "🌍", CX - pos(180, 180), pos(660, 270), pos(360, 330))
+S("s13", "frei-frankfurt-nacht", ti("t13", "Nicht allein", pos(520, 190), WH, pos(80, 86)) + emoji("e13", "🌍", CX - pos(180, 150), pos(660, 340), pos(360, 300))
   + pille("p13", "Viele Zentralbanken testen digitale Währungen", pos(1120, 730), "#1d2330", "#fff", pos(34, 50)),
   lambda a, d: f'pop("#t13", {a}); pop("#e13", {a} + 0.2); pop("#p13", {cap("s13", 3)});')
 
 # ================= Vergleich =================
-cwv, chv = pos(900, 540), pos(220, 400)
+cwv, chv = pos(900, 540), pos(190, 400)
 def vcard(id_, ico, titel, text, farbe, x, y):
     return (f'<div id="{id_}" class="kk" style="left:{x}px;top:{y}px;width:{cwv}px;height:{chv}px;border-color:{farbe}aa;text-align:{"left" if not QUER else "center"}">'
             f'<div style="font-size:{pos(64, 90)}px;line-height:1;{"float:left;margin-right:24px" if not QUER else ""}">{ico}</div>'
@@ -164,10 +166,10 @@ def vcard(id_, ico, titel, text, farbe, x, y):
 S("s14", "frei-laptop", ti("t14", "Drei Wege zu bezahlen", pos(520, 190), WH, pos(66, 72)) + pille("p14", "Wo liegt der Unterschied?", pos(720, 420), "#1d2330", "#fff", pos(56, 60)),
   lambda a, d: f'pop("#t14", {a}); pop("#p14", {cap("s14", 2)});')
 S("s15", "frei-laptop", ti("t15", "Bargeld · Karte · Digitaler Euro", pos(500, 180), WH, pos(52, 56))
-  + vcard("c15a", "💶", "BARGELD", "anfassen · kein Internet · anonym", G, pos(90, 120), pos(590, 300))
-  + vcard("c15b", "💳", "KARTE / HANDY", "Bank + Netz nötig · Anbieter wickelt ab", BL, pos(90, 690), pos(830, 300))
-  + vcard("c15c", "📱", "DIGITALER EURO", "digital + offline · nahezu anonym", O, pos(90, 1260), pos(1070, 300))
-  + pille("p15", "Digitaler Euro = Geld der Zentralbank", pos(1300, 780), "#1d2330", "#fff", pos(40, 44)),
+  + vcard("c15a", "💶", "BARGELD", "anfassen · kein Internet · anonym", G, pos(90, 120), pos(580, 300))
+  + vcard("c15b", "💳", "KARTE / HANDY", "Bank + Netz nötig · Anbieter wickelt ab", BL, pos(90, 690), pos(790, 300))
+  + vcard("c15c", "📱", "DIGITALER EURO", "digital + offline · nahezu anonym", O, pos(90, 1260), pos(1000, 300))
+  + pille("p15", "Digitaler Euro = Geld der Zentralbank", pos(1230, 780), "#1d2330", "#fff", pos(40, 44)),
   lambda a, d: f'pop("#t15", {a}); pop("#c15a", {cap("s15", 0)}); pop("#c15b", {cap("s16", 0)}); pop("#c15c", {cap("s17", 0)}); pop("#p15", {cap("s18", 1)});', bis="s19")
 
 # ================= Kapitel 3: Fahrplan =================
@@ -216,21 +218,22 @@ S("s29", "frei-frankfurt-nacht", ti("t29", "Wie hoch soll sie sein?", pos(520, 1
   + f'<div id="b29" style="position:absolute;left:{bx}px;top:{by}px;width:{bw}px;height:60px;border-radius:30px;background:linear-gradient(90deg,{G},{O},{R});box-shadow:0 0 50px #ff8a1f66;z-index:4"></div>'
   + f'<div id="a29" class="tt" style="left:{bx - 20}px;width:300px;text-align:left;top:{by + 80}px;font-size:{pos(60, 66)}px;color:{G}">500 €</div>'
   + f'<div id="z29" class="tt" style="left:{bx + bw - 300}px;width:320px;text-align:right;top:{by + 80}px;font-size:{pos(60, 66)}px;color:{R}">3.000 €</div>'
-  + stempel("s29x", "NOCH NICHT BESCHLOSSEN", CX, pos(1100, 650), O, pos(46, 54), -4) + pille("p29", "Parlament: Kommission legt später fest", pos(1180, 780), "#1d2330", "#fff", pos(36, 42)) + pille("p29b", "Offline: eigene Grenzen", pos(1250, 850), "#1d2330", "#fff", pos(36, 42)),
+  + stempel("s29x", "NOCH NICHT BESCHLOSSEN", CX, pos(1100, 650), O, pos(46, 54), -4) + pille("p29", "Parlament: Kommission legt später fest", pos(1215, 780), "#1d2330", "#fff", pos(36, 42)) + pille("p29b", "Offline: eigene Grenzen", pos(1215, 780), "#1d2330", "#fff", pos(36, 42)),
   lambda a, d: (f'pop("#t29", {a}); tl.fromTo("#b29", {{ scaleX: 0 }}, {{ scaleX: 1, duration: 0.7, transformOrigin: "0% 50%" }}, {cap("s29", 3)}); pop("#a29", {cap("s29", 4)}); pop("#z29", {cap("s29", 4)} + 0.3);'
-                f' stempeln("#s29x", {cap("s29", 5)}); pop("#p29", {cap("s30", 3)}); pop("#p29b", {cap("s31", 0)});'), bis="s32")
+                f' stempeln("#s29x", {cap("s29", 5)}); pop("#p29", {cap("s30", 3)});'
+                + weg("#p29", cap("s31", 0) - 0.05) + f' pop("#p29b", {cap("s31", 0)});'), bis="s32")
 S("s32", "frei-frankfurt-nacht", ti("t32", "Warum eine Grenze?", pos(520, 190), WH, pos(66, 72))
   + pille("p32a", "BEZAHLEN ✓", pos(720, 330), G, "#fff", pos(70, 80), pos(CX, CX - 300)) + pille("p32b", "SPAREN ✗", pos(900, 330), R, "#fff", pos(70, 80), pos(CX, CX + 300))
   + pille("p32c", "Sonst: Geld fließt von den Banken ab", pos(1090, 600), "#1d2330", "#fff", pos(40, 46)),
   lambda a, d: f'pop("#t32", {a}); pop("#p32a", {cap("s32", 2)}); pop("#p32b", {cap("s32", 3)}); pop("#p32c", {cap("s32", 5)});')
-hmax = pos(420, 440); bwid = pos(220, 240); bxx = pos(200, CX - 520); base = pos(1180, 820)
+hmax = pos(420, 440); bwid = pos(220, 240); bxx = pos(200, CX - 520); base = pos(1180, 760)
 h30, h5 = int(hmax * 3000 / 3500), int(hmax * 500 / 3500)
 S("s33", "frei-frankfurt-nacht", ti("t33", "Beispiel: Einkauf 3.500 €", pos(520, 190), WH, pos(60, 66))
   + f'<div id="w33a" style="position:absolute;left:{bxx}px;top:{base - h30}px;width:{bwid}px;height:{h30}px;border-radius:0 0 12px 12px;background:linear-gradient(180deg,{O},{O}aa);box-shadow:0 0 40px {O}77;z-index:4;transform-origin:50% 100%"></div>'
   + f'<div id="w33b" style="position:absolute;left:{bxx}px;top:{base - h30 - h5}px;width:{bwid}px;height:{h5}px;border-radius:12px 12px 0 0;background:linear-gradient(180deg,{BL},{BL}aa);box-shadow:0 0 40px {BL}77;z-index:4"></div>'
   + f'<div id="l33a" style="position:absolute;left:{bxx + bwid + 30}px;top:{base - h30 // 2 - 40}px;font-weight:900;font-size:{pos(44, 48)}px;color:{O};z-index:5;white-space:nowrap">Grenze 3.000 €<br><span style="font-size:{pos(32, 36)}px;color:#fff">im digitalen Euro</span></div>'
   + f'<div id="l33b" style="position:absolute;left:{bxx + bwid + 30}px;top:{base - h30 - h5 - 30}px;font-weight:900;font-size:{pos(44, 48)}px;color:{BL};z-index:5;white-space:nowrap">+ 500 €<br><span style="font-size:{pos(32, 36)}px;color:#fff">vom Girokonto</span></div>'
-  + pille("p33", "Bezahlen klappt · Sparen ist begrenzt", base + pos(50, 40), "#1d2330", "#fff", pos(40, 44)),
+  + pille("p33", "Bezahlen klappt · Sparen ist begrenzt", base + pos(50, 30), "#1d2330", "#fff", pos(40, 44)),
   lambda a, d: (f'pop("#t33", {a}); tl.fromTo("#w33a", {{ scaleY: 0 }}, {{ scaleY: 1, duration: 0.7 }}, {cap("s33", 1)}); pop("#l33a", {cap("s33", 1)} + 0.5);'
                 f' pop("#w33b", {cap("s34", 2)}); pop("#l33b", {cap("s34", 2)} + 0.2); pop("#p33", {cap("s35", 1)});'), bis="s36")
 
@@ -242,7 +245,7 @@ cw2 = pos(900, 760); ch2 = pos(300, 330)
 S("s37", "frei-code-monitor", ti("t37", "Offline vs. online", pos(500, 180), WH, pos(66, 72))
   + kk("k37a", "OFFLINE", [("r37a", "Privatsphäre", "nahezu anonym", G), ("r37b", "wie", "Bargeld", G)], pos(90, 170), pos(660, 300), cw2)
   + kk("k37b", "ONLINE", [("r37c", "läuft über", "deine Bank", O), ("r37d", "anonym?", "nein", R)], pos(90, 1000), pos(1000, 300), cw2)
-  + wk("b37", "bundesbank.png", pos(760, CX + 80), pos(668, 312), 200, 84),
+  + wk("b37", "bundesbank.png", pos(760, 700), pos(668, 312), 200, 84),
   lambda a, d: (f'pop("#t37", {a}); pop("#k37a", {cap("s37", 1)}); pop("#r37a", {cap("s37", 1)} + 0.3); pop("#r37b", {cap("s37", 2)}); pop("#b37", {cap("s37", 3)});'
                 f' pop("#k37b", {cap("s38", 0)}); pop("#r37c", {cap("s38", 1)}); pop("#r37d", {cap("s38", 2)});'), bis="s39")
 S("s39", "frei-code-monitor", ti("t39", "Gerücht: Ablaufdatum?", pos(560, 220), WH, pos(70, 76)) + emoji("e39", "⏳", CX - 150, pos(740, 320), 300)
@@ -250,11 +253,11 @@ S("s39", "frei-code-monitor", ti("t39", "Gerücht: Ablaufdatum?", pos(560, 220),
   lambda a, d: f'pop("#t39", {a}); pop("#e39", {a} + 0.3); stempeln("#s39x", {cap("s39", 3)}); pop("#p39", {cap("s40", 2)});', bis="s41")
 
 # ================= Kapitel 6: Wer verdient? =================
-S("s41", "frei-frankfurt-staedel", ti("t41", "Wer verdient? Wer verliert?", pos(640, 330), WH, pos(78, 100)) + emoji("e41", "⚖️", CX - 140, pos(1000, 450), 280),
+S("s41", "frei-frankfurt-staedel", ti("t41", "Wer verdient? Wer verliert?", pos(640, 330), WH, pos(78, 100)) + emoji("e41", "⚖️", CX - 140, pos(1000, 520), 280),
   lambda a, d: f'pop("#t41", {a}); pop("#e41", {a} + 0.3);')
 cw3 = pos(900, 580); ch3 = pos(220, 440)
 def pcard(id_, ico, titel, zeilen, farbe, x, y):
-    t = "".join(f'<div id="{id_}{i}" style="font-weight:800;font-size:{pos(36, 38)}px;color:#e5e7eb;margin-top:8px;opacity:0">{z}</div>' for i, z in enumerate(zeilen))
+    t = "".join(f'<div id="{id_}{i}" style="font-weight:800;font-size:{pos(36, 40)}px;color:#e5e7eb;margin-top:8px;opacity:0">{z}</div>' for i, z in enumerate(zeilen))
     return (f'<div id="{id_}" class="kk" style="left:{x}px;top:{y}px;width:{cw3}px;border-color:{farbe}aa"><div style="font-weight:900;font-size:{pos(48, 52)}px;color:{farbe}">{ico} {titel}</div>{t}</div>')
 S("s42", "frei-frankfurt-staedel", ti("t42", "Die Gewinner und Verlierer", pos(500, 180), WH, pos(60, 66))
   + pcard("c42a", "🙂", "DU", ["Grundfunktionen weitgehend kostenlos", "Banken: Zusatzleistungen bepreisen?"], G, pos(90, 90), pos(560, 280))
