@@ -62,3 +62,7 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 `python3 scripts/shop_vertonen.py shop/<ordner>/<video>.json <sprechtext.txt>` – Stimme (erster Satz lauter), Szenen automatisch an die Sätze angepasst (Satz i = Szene i, letzter Satz = Endkarte), baut das Video. Danach rendern.
 - **Beschreibungen (Nutzer 30.11.):** zu jedem fertigen Video immer eine Beschreibung mitliefern – kurz (1 Zeile), ohne Hashtags.
 - **Beim Posten (TikTok):** Fenster „KI-Synchronisation mit mehreren Sprechern“ → **„Mit einem Sprecher fortfahren“**. Produktname kurz umbenennen (unter 20 Zeichen, ohne „BlackFriday“).
+
+## Neu 3.12. (vidIQ)
+- Länge **15–17 s**. Einstiege: „Zeig das bloß keinem Hundehalter …“, „Jeder Hundehalter braucht das …“.
+- Motive passend zum Produkt wählen (LED-Geschirr: dunkel/abends statt Tag-Fenster). Neue Motive → ChatGPT-Aufträge für den Nutzer.
