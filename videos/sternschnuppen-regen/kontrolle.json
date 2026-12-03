@@ -1,0 +1,40 @@
+{
+ "gehoert": "Ab heute regnet es Sternschnuppen. Ab dem 4. Dezember fliegen die Geminiden über unseren Himmel. Das ist einer der stärksten Sternschnuppenströme des ganzen Jahres. Am stärksten wird es in der Nacht vom 13. auf den 14. Dezember. Unter einem dunklen Himmel kann man dann bis zu 150 Sternschnuppen pro Stunde sehen. Das Besondere: Fast alle Sternschnuppen stammen von Kometen. Diese aber nicht. Was glaubst du, woher kommen die Geminiden? Schreib deinen Tipp in die Kommentare. Die Antwort: Von einem Asteroiden namens Phaethon, rund fünf Kilometer groß. Er fliegt so nah an der Sonne vorbei, dass sein Gestein über 700 Grad heiß wird und zerbröselt. Die Erde fliegt jedes Jahr durch diese Staubspur. Die Körnchen sind oft kaum größer als Sandkörner, aber sie rasen mit über 100.000 Kilometern pro Stunde in unsere Luft und verglühen. Am besten schaust du nach Mitternacht weit weg von Stadtlichtern. Zu welchem Thema sollen wir das nächste Video machen? Schreib es in die Kommentare.",
+ "abweichungen": [
+  [
+   "replace",
+   "vierten",
+   "4"
+  ],
+  [
+   "replace",
+   "sternschnuppen ströme",
+   "sternschnuppenströme"
+  ],
+  [
+   "replace",
+   "dreizehnten",
+   "13"
+  ],
+  [
+   "replace",
+   "vierzehnten",
+   "14"
+  ],
+  [
+   "replace",
+   "hundertfünfzig",
+   "150"
+  ],
+  [
+   "replace",
+   "siebenhundert",
+   "700"
+  ],
+  [
+   "replace",
+   "hunderttausend",
+   "100 000"
+  ]
+ ]
+}

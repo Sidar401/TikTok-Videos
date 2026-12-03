@@ -1,0 +1,10 @@
+{
+ "tag": "4. DEZEMBER 2026",
+ "dauer": 64.4,
+ "hook": "Ab heute regnet es<br /><span class=\"y\">STERNSCHNUPPEN!</span>",
+ "hook_end": 2.4,
+ "karte": [10.45, 5.4],
+ "kommentar": [[26.6, 4.8, "Woher kommen sie?", "Vom Mond? 🌙"], [59.5, 4.8, "Welches Thema als Nächstes?", "Polarlichter!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 104px; } #word { top: 1130px; font-size: 92px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

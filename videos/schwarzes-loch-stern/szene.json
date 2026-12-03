@@ -1,0 +1,10 @@
+{
+ "tag": "4. DEZEMBER 2026",
+ "dauer": 65.6,
+ "hook": "Dieser Stern ist ein<br /><span class=\"y\">SCHWARZES LOCH!</span>",
+ "hook_end": 3.2,
+ "karte": [11.85, 5.4],
+ "kommentar": [[21.0, 5.0, "Was steckt dahinter?", "Ein Riesenstern?"], [59.5, 5.4, "Hättest du das gedacht?", "Niemals! 🤯"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 110px; } #word { top: 1130px; font-size: 92px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
