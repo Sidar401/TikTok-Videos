@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/magazin.css" />
+    <style>
+      .h { text-align: center; }
+      .pose { position: absolute; filter: drop-shadow(0 26px 30px #00000030); }
+      .shadow { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(#0000002a, transparent 70%); }
+      .chip { position: absolute; left: 80px; padding: 16px 34px 20px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 44px; }
+      .call { position: absolute; padding: 14px 30px 18px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 40px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62.76" data-width="1080" data-height="1920">
+      <div id="s1" class="scene">
+        <div id="h1" class="h" style="top: 470px; font-size: 110px">6 Tricks: <i>Mehr trinken!</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:344px;top:1378px;width:391px"></div>
+        <img id="p1" class="pose" src="assets/aussie/tr-trinkt.png" style="left:307px;top:880px;width:466px" alt="" />
+        <div id="x1"></div></div>
+      </div>
+      <div id="s2" class="scene">
+        <div id="h2" class="h" style="top: 470px; font-size: 100px">Teil 2: <i>Trick 6 kennt kaum wer.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:333px;top:1378px;width:415px"></div>
+        <img id="p2" class="pose" src="assets/aussie/zeigend.png" style="left:293px;top:820px;width:494px" alt="" />
+        <div id="x2"></div></div>
+      </div>
+      <div id="s3" class="scene">
+        <div id="h3" class="h" style="top: 470px; font-size: 110px">Schick das Video <i>weiter!</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:370px;top:1378px;width:339px"></div>
+        <img id="p3" class="pose" src="assets/aussie/fig-paar-lacht.png" style="left:338px;top:780px;width:404px" alt="" />
+        <div id="x3"></div></div>
+      </div>
+      <div id="s4" class="scene">
+        <div id="h4" class="h" style="top: 470px; font-size: 110px">Trick 1: <i>Frisches Wasser.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:323px;top:1378px;width:433px"></div>
+        <img id="p4" class="pose" src="assets/aussie/trinkend.png" style="left:282px;top:860px;width:516px" alt="" />
+        <div id="x4"></div></div>
+      </div>
+      <div id="s5" class="scene">
+        <div id="h5" class="h" style="top: 470px; font-size: 110px">Trick 2: <i>Mehrere Näpfe.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:126px;top:1378px;width:408px"></div>
+        <img id="p5" class="pose" src="assets/themen/wasserschale.png" style="left:87px;top:1100px;width:486px" alt="" />
+        <div id="x5"><img class="pose x" src="assets/themen/napf-voll.png" style="left:584px;top:1130px;width:411px" alt="" /></div></div>
+      </div>
+      <div id="s6" class="scene">
+        <div id="h6" class="h" style="top: 470px; font-size: 110px">Trick 3: <i>Trinkbrunnen.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:322px;top:1378px;width:436px"></div>
+        <img id="p6" class="pose" src="assets/aussie/tr-brunnen.png" style="left:280px;top:860px;width:519px" alt="" />
+        <div id="x6"></div></div>
+      </div>
+      <div id="s7" class="scene">
+        <div id="h7" class="h" style="top: 470px; font-size: 100px">Trick 4: <i>Wasser für unterwegs.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:351px;top:1378px;width:377px"></div>
+        <img id="p7" class="pose" src="assets/aussie/tr-flasche.png" style="left:316px;top:760px;width:449px" alt="" />
+        <div id="x7"></div></div>
+      </div>
+      <div id="s8" class="scene">
+        <div id="h8" class="h" style="top: 470px; font-size: 104px">Trick 5: <i>Wasser ins Futter.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:396px;top:1378px;width:287px"></div>
+        <img id="p8" class="pose" src="assets/aussie/wartet-napf.png" style="left:369px;top:860px;width:342px" alt="" />
+        <div id="x8"></div></div>
+      </div>
+      <div id="s9" class="scene">
+        <div id="h9" class="h" style="top: 470px; font-size: 116px">Trick 6: <i>Eiswürfel!</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:343px;top:1378px;width:393px"></div>
+        <img id="p9" class="pose" src="assets/aussie/fig-mann-leckerli.png" style="left:306px;top:820px;width:468px" alt="" />
+        <div id="x9"></div></div>
+      </div>
+      <div id="s10" class="scene">
+        <div id="h10" class="h" style="top: 470px; font-size: 96px">Plötzlich viel Durst? <i>Zum Tierarzt.</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:339px;top:1378px;width:402px"></div>
+        <img id="p10" class="pose" src="assets/aussie/nachdenken.png" style="left:301px;top:840px;width:478px" alt="" />
+        <div id="x10"></div></div>
+      </div>
+      <div id="s11" class="scene">
+        <div id="h11" class="h" style="top: 470px; font-size: 104px">Welchen Trick <i>probierst du?</i></div>
+        <div style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:358px;top:1378px;width:365px"></div>
+        <img id="p11" class="pose" src="assets/aussie/fig-mann-daumen.png" style="left:323px;top:780px;width:434px" alt="" />
+        <div id="x11"></div></div>
+      </div>
+
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="name">HundeWissenTv</div>
+      <div id="cta"><div class="ring"><img src="assets/beagle.png" alt="" /></div><div class="n">HundeWissenTv</div><div class="pill"><span>+ Folgen</span></div></div>
+      <div id="co"><div class="t1">Kommentare</div><div class="row"><div class="av"><img src="assets/beagle.png" alt="" /></div><div class="in"><span class="tz">I</span><span class="tz">c</span><span class="tz">h</span><span class="tz">&nbsp;</span><span class="tz">p</span><span class="tz">r</span><span class="tz">o</span><span class="tz">b</span><span class="tz">i</span><span class="tz">e</span><span class="tz">r</span><span class="tz">&nbsp;</span><span class="tz">T</span><span class="tz">r</span><span class="tz">i</span><span class="tz">c</span><span class="tz">k</span><span class="tz">&nbsp;</span><span class="tz">3</span><span class="tz">!</span><span id="co-cur"></span></div></div><div class="bt"><span class="ab">Abbrechen</span><span id="co-btn">Kommentieren</span></div></div><div id="co-z"><svg viewBox="0 0 24 24" style="width:100%;height:100%;filter:drop-shadow(0 4px 6px #0006)"><path d="M4 2 L4 20 L9 15.5 L12.5 23 L15.5 21.6 L12 14.3 L19 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id="co-bn"><span>WELCHER TRICK? <b>KOMMENTIER!</b></span></div>
+      <audio id="ctasnd" src="assets/cta.wav" data-start="0" data-duration="62.76" data-track-index="5" data-volume="0.7"></audio>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="62.76" data-track-index="4"></audio>
+      <div id="teil">TEIL 2 VON 2</div>
+      <div id="teilen"><span>📤 Teile das Video mit Freunden!</span></div>
+      <div id="ls-bg"></div><div id="ls-ring"></div><div id="ls-logo"><img src="assets/beagle.png" alt="" /></div><div id="ls-txt"><div id="ls-name">HundeWissen<b>Tv</b></div><div id="ls-tag">GESUNDHEIT <i>|</i> VERHALTEN <i>|</i> ERZIEHUNG</div></div>
+      <audio id="jingle" src="assets/logo-jingle.mp3" data-start="10.91" data-duration="2.5" data-track-index="6"></audio>
+      <div id="grain"></div>
+      <div id="frame"></div>
+    </div>
+    <script>
+      const DUR = 62.76;
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script src="assets/magazin.js"></script>
+    <script>
+      kopf2();
+      scenes([["#s1", 0.0, 2.65], ["#s2", 2.65, 6.49], ["#s3", 6.49, 10.86], ["#s4", 13.81, 22.93], ["#s5", 22.93, 27.81], ["#s6", 27.81, 33.01], ["#s7", 33.01, 38.53], ["#s8", 38.53, 44.37], ["#s9", 44.37, 50.21], ["#s10", 50.21, 55.89], ["#s11", 55.89, 59.74]]);
+      up("#h1", 0.25, 0.6);
+      tl.fromTo("#p1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 0.5);
+      tl.fromTo("#x1 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 1.4);
+      up("#h2", 2.9, 0.6);
+      tl.fromTo("#p2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 3.15);
+      tl.fromTo("#x2 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 4.05);
+      up("#h3", 6.74, 0.6);
+      tl.fromTo("#p3", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 6.99);
+      tl.fromTo("#x3 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 7.890000000000001);
+      up("#h4", 14.06, 0.6);
+      tl.fromTo("#p4", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 14.31);
+      tl.fromTo("#x4 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 15.21);
+      up("#h5", 23.18, 0.6);
+      tl.fromTo("#p5", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 23.43);
+      tl.fromTo("#x5 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 24.33);
+      up("#h6", 28.06, 0.6);
+      tl.fromTo("#p6", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 28.31);
+      tl.fromTo("#x6 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 29.209999999999997);
+      up("#h7", 33.26, 0.6);
+      tl.fromTo("#p7", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 33.51);
+      tl.fromTo("#x7 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 34.41);
+      up("#h8", 38.78, 0.6);
+      tl.fromTo("#p8", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 39.03);
+      tl.fromTo("#x8 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 39.93);
+      up("#h9", 44.62, 0.6);
+      tl.fromTo("#p9", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 44.87);
+      tl.fromTo("#x9 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 45.769999999999996);
+      up("#h10", 50.46, 0.6);
+      tl.fromTo("#p10", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 50.71);
+      tl.fromTo("#x10 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 51.61);
+      up("#h11", 56.14, 0.6);
+      tl.fromTo("#p11", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 56.39);
+      tl.fromTo("#x11 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 57.29);
+      logoIntro(10.86, 3.0);
+      kommentar(55.94, 20);
+      teilen(6.64);
+      schluss(59.54);
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+    </script>
+  </body>
+</html>

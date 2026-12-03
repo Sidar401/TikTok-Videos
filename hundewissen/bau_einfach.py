@@ -256,10 +256,38 @@ VIDEOS = {
         dict(h='Tipp 3: <i>Kuschelzeit.</i>', size=116, pose='gekrault', ph=540, caps=[]),
         dict(h='Spürt dein Hund <i>deine Laune?</i>', size=104, pose='verliebt', ph=560, caps=[]),
     ],
+    "hw-trinken-teil1": [
+        dict(h='Trinkt dein Hund <i>genug?</i>', size=110, pose='tr-hechelt', ph=420, caps=[]),
+        dict(h='Wie viel trinkt <i>deiner?</i>', size=110, pose='fig-frau-denkt', ph=620, caps=[]),
+        dict(h='Teil 1: <i>Mit Test am Ende.</i>', size=104, pose='zeigend', ph=580, caps=[]),
+        dict(h='Faustregel: <i>50–60 ml pro Kilo.</i>', size=100, pose='tr-trinkt', ph=520, caps=[]),
+        dict(h='20 Kilo = <i>gut 1 Liter.</i>', size=110, pose='waage', ph=520, caps=[], infos=[('☀️ Im <b>Sommer</b> mehr', 300, 1500)]),
+        dict(h='Nassfutter? <i>Weniger Durst.</i>', size=104, pose='fressend', ph=540, caps=[]),
+        dict(h='Warnzeichen: <i>müde & schlapp.</i>', size=100, pose='erschoepft', ph=480, caps=[]),
+        dict(h='Klebriges <i>Zahnfleisch?</i>', size=110, pose='tr-zahnfleisch', ph=620, caps=[]),
+        dict(h='Der Test: <i>Hautfalte im Nacken.</i>', size=100, pose='tr-frau-streichelt', ph=600, caps=[]),
+        dict(h='Falte bleibt? <i>Ab zum Tierarzt.</i>', size=100, pose='fig-frau-erschrocken', ph=620, caps=[]),
+        dict(h='Teil 2: <i>6 Tricks zum Trinken.</i>', size=100, pose='fig-frau-handy', ph=580, caps=[]),
+    ],
+    "hw-trinken-teil2": [
+        dict(h='6 Tricks: <i>Mehr trinken!</i>', size=110, pose='tr-trinkt', ph=520, caps=[]),
+        dict(h='Teil 2: <i>Trick 6 kennt kaum wer.</i>', size=100, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='fig-paar-lacht', ph=620, caps=[]),
+        dict(h='Trick 1: <i>Frisches Wasser.</i>', size=110, pose='trinkend', ph=540, caps=[]),
+        dict(h='Trick 2: <i>Mehrere Näpfe.</i>', size=110, pose='themen/wasserschale', ph=300, px=330, caps=[], bilder=[('themen/napf-voll', 270, 790, 1130)]),
+        dict(h='Trick 3: <i>Trinkbrunnen.</i>', size=110, pose='tr-brunnen', ph=540, caps=[]),
+        dict(h='Trick 4: <i>Wasser für unterwegs.</i>', size=100, pose='tr-flasche', ph=640, caps=[]),
+        dict(h='Trick 5: <i>Wasser ins Futter.</i>', size=104, pose='wartet-napf', ph=540, caps=[]),
+        dict(h='Trick 6: <i>Eiswürfel!</i>', size=116, pose='fig-mann-leckerli', ph=580, caps=[]),
+        dict(h='Plötzlich viel Durst? <i>Zum Tierarzt.</i>', size=96, pose='nachdenken', ph=560, caps=[]),
+        dict(h='Welchen Trick <i>probierst du?</i>', size=104, pose='fig-mann-daumen', ph=620, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-trinken-teil1": ("Meiner trinkt 1 Liter!", "WIE VIEL TRINKT DEINER? <b>KOMMENTIER!</b>"),
+    "hw-trinken-teil2": ("Ich probier Trick 3!", "WELCHER TRICK? <b>KOMMENTIER!</b>"),
     "hw-emotionen-teil1": ("Meiner merkt alles!", "SCHREIB'S IN DIE <b>KOMMENTARE</b>"),
     "hw-emotionen-teil2": ("Meine tröstet mich!", "SPÜRT DEINER ES? <b>KOMMENTIER!</b>"),
     "hw-napf-teil2": ("Trick 3 hat geklappt!", "WELCHER TRICK? <b>KOMMENTIER!</b>"),
