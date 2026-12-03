@@ -1,4 +1,4 @@
-# Übergabe HundeWissenTv (Stand 02.12.2026)
+# Übergabe HundeWissenTv (Stand 03.12.2026)
 Alle Regeln: CLAUDE.md (Kanal 1). Werkzeuge: hundewissen/ (bau_einfach.py, plan_voice.py, stimme.py, pruefen.js, cover.py,
 posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 
@@ -6,6 +6,10 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 - Schnellfresser Teil 1–3, Napf umwerfen Teil 1–2, Emotionen Teil 1–2 (renders/ + renders/thumbnails/).
 
 ## Offen
+- Mundgeruch (04.12.): Skript in hundewissen/themen/05-mundgeruch.md (Nutzer noch kein OK). Lebensmittel-Bilder da
+  (brand/themen/karotte usw.). Nutzer macht ab 16 Uhr Bild zu Code 2 (Szenen Hund/Frau/Mann, Text im Chat 03.12.).
+  Danach: ausschneiden, Stimme, 2 Videos, Thumbnails. Regeln: erst Skript, „Tipp“ statt „Trick“.
+- Fertig 03.12.: Trinken Teil 1+2 (renders/hw-trinken-teil{1,2}.mp4, Cover gewählt).
 - Emotionen: 3 Bilder hatten abgeschnittene Personen (emo-gesicht, emo-schnueffeln, emo-wut). Nutzer lässt bei ChatGPT
   ein neues Bild mit 6 Motiven machen (Prompt unten). Danach: ausschneiden, Szenen in bau_einfach.py tauschen
   (1 Gesicht, 2 Geruch, 3 Wut; neu 4 = Körpersprache Teil 1, 5 = „Tief durchatmen“ Teil 2, 6 = „Ruhig sprechen“ Teil 2),
