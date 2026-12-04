@@ -60,3 +60,8 @@ Ersetzt den weißen Clipart-Stil für Shorts UND Longform (Nutzer, 27.10.). Deta
 - **Longform-Thumbnails immer zusätzlich in 9:16** (Nutzer 6.11.).
 
 - **CTAs früh/Mitte, nie am Ende** (Nutzer 7.11.).
+
+## Einstiegs-Tipps (Nutzer 4.12., aus ManyChat-Video)
+- Vergleich-Einstieg: Unbekanntes mit Bekanntem vergleichen, z. B. „Dein Hund kostet so viel wie ein Kleinwagen!“
+- Negativ-Einstieg: Problem statt Versprechen, z. B. „Darum hast du mit 30 noch nichts gespart!“ (statt „So sparst du mit 30“).
+- Später (noch nicht umsetzen): Stichwort im Kommentar → Link per Nachricht. Braucht erst ein Gratis-Angebot (z. B. Spar-Liste).

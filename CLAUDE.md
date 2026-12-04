@@ -82,3 +82,5 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **vidIQ:** Nutzer will vidIQ in der neuen Sitzung nutzen (Tools `mcp__vidIQ__*`, Suche kostet ca. 5 Punkte; nur auf Wunsch des Nutzers einsetzen, z. B. Trend-/Outlier-Suche für Ideen).
 - **Fehlende Logos:** Munich Re, Hannover Rück, MTU, Hochtief, Zscaler, Fortinet, Palo Alto, Deutsche Post (bei Bedarf von Wikimedia holen).
 - **Technik:** Render ca. 20–25 min je Short (Hintergrund + warten), MP4 > 100 MB vor Push mit ffmpeg verkleinern; Push-Remote meldet „Repository moved“ (harmlos, Push klappt).
+
+- **Lieferung DIREKT im Chat (Nutzer 04.12., „warum muss ich dir das jedes Mal sagen?“):** Fertige MP4s und Thumbnails IMMER sofort mit `SendUserFile` (display render) in den Chat schicken, nicht nur „liegt in renders/“ sagen. Gilt für jedes Video/jede Fassung (9:16 und 16:9) plus alle Thumbnails.
