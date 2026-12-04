@@ -1,0 +1,11 @@
+{
+ "tag": "4. DEZEMBER 2026",
+ "dauer": 300,
+ "format": "16:9",
+ "hook": "Wie viele Erden<br /><span class=\"y\">passen in die SONNE?</span>",
+ "hook_end": 4.0,
+ "css": ".hookbig { font-size: 120px; }",
+ "css_land": ".hookbig { font-size: 130px !important; } #fk-wrap { left: 590px !important; top: 300px !important; } #fk-touch, #fk-rip { left: 960px !important; top: 668px !important; } #fk-box { transform: none !important; }",
+ "karte": [7.2, 4.6],
+ "kommentar": [[281, 14, "Welches Thema als Nächstes?", "Wow, so riesig!"]]
+}
