@@ -1,0 +1,45 @@
+{
+ "name": "shop-r8-badebuerste",
+ "produkt": {
+  "bild": "shop/produkte/badebuerste/tuerkis.png",
+  "preis": "",
+  "sterne": "4,3",
+  "verkauft": "29.400× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Baden|*ohne Drama*",
+   "hund": "shop/produkte/badebuerste/tuerkis"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Schäumt|*von allein*",
+   "hund": "shop/produkte/badebuerste/schaum"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Massieren|*statt ziepen*",
+   "hund": "badewanne"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*29.400×*|verkauft",
+   "hund": "stolz"
+  }
+ ],
+ "stimme": true
+}

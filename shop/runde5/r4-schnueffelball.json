@@ -1,0 +1,45 @@
+{
+ "name": "shop-r4-schnueffelball",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelball/vorne.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "21.700× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Laufen allein|*reicht nicht*",
+   "hund": "springend"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Die *Nase*|will arbeiten",
+   "hund": "schnueffelnd"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Leckerli|*verstecken*",
+   "hund": "schnueffelball-sucht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Danach: *müde*|und zufrieden",
+   "hund": "erschoepft"
+  }
+ ],
+ "stimme": true
+}

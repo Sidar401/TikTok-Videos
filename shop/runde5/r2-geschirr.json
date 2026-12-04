@@ -1,0 +1,45 @@
+{
+ "name": "shop-r2-geschirr",
+ "produkt": {
+  "bild": "shop/produkte/geschirr/gruen.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "3.112× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.1,
+   "bg": "hell",
+   "titel": "Fehler Nr. 1|beim *Gassi*",
+   "hund": "auto-nacht"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.32,
+   "bg": "hell",
+   "titel": "Ab 17 Uhr|*unsichtbar*",
+   "hund": "led-dunkel"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.24,
+   "bg": "hell",
+   "titel": "Jetzt sieht|*jeder* deinen Hund",
+   "hund": "led-nacht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.08,
+   "bg": "hell",
+   "titel": "1 h laden,|*20 h Licht*",
+   "hund": "shop/produkte/geschirr/knopf-usb"
+  }
+ ],
+ "stimme": true
+}

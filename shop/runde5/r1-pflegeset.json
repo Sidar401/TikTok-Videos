@@ -1,0 +1,45 @@
+{
+ "name": "shop-r1-pflegeset",
+ "produkt": {
+  "bild": "shop/produkte/pflegeset/geraet.png",
+  "preis": "",
+  "sterne": "4,8",
+  "verkauft": "7.488× verkauft",
+  "cta": "Hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.5,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.86,
+   "bg": "hell",
+   "titel": "Fehler Nr. 1|beim *Bürsten*",
+   "hund": "haare-sofa"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.48,
+   "bg": "hell",
+   "titel": "Haare *überall*",
+   "hund": "gebuerstet"
+  },
+  {
+   "typ": "titel",
+   "dur": 5.0,
+   "bg": "hell",
+   "titel": "Bürsten *und saugen*|in einem",
+   "hund": "pflege-sauger"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.56,
+   "bg": "hell",
+   "titel": "Alle Haare|*im Behälter*",
+   "hund": "shop/produkte/pflegeset/behaelter-haare"
+  }
+ ],
+ "stimme": true
+}
