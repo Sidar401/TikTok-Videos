@@ -282,10 +282,38 @@ VIDEOS = {
         dict(h='Plötzlich viel Durst? <i>Zum Tierarzt.</i>', size=96, pose='nachdenken', ph=560, caps=[]),
         dict(h='Welchen Trick <i>probierst du?</i>', size=104, pose='fig-mann-daumen', ph=620, caps=[]),
     ],
+    "hw-mundgeruch-teil1": [
+        dict(h='Riecht dein Hund <i>aus dem Maul?</i>', size=104, pose='mg-riecht', ph=640, px=540, caps=[]),
+        dict(h='Hat deiner <i>Mundgeruch?</i>', size=110, pose='fig-frau-denkt', ph=620, caps=[]),
+        dict(h='Teil 1: <i>Die ersten 3 Lebensmittel.</i>', size=100, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schuld sind <i>Bakterien.</i>', size=110, pose='mg-zaehne', ph=600, caps=[], infos=[('Im <b>Zahnbelag</b>', 330, 760)]),
+        dict(h='Oft schon <i>ab 3 Jahren.</i>', size=110, pose='zahnbuerste', ph=560, caps=[], infos=[('Die meisten Hunde haben <b>Zahnprobleme</b>', 160, 760)]),
+        dict(h='Lebensmittel 1: <i>Karotte.</i>', size=110, pose='mg-karotte', ph=520, caps=[]),
+        dict(h='Roh & in <i>großen Stücken.</i>', size=104, pose='themen/karotte', ph=500, px=760, caps=[], infos=[('Reibt <b>Belag</b> ab', 60, 1000), ('Richtig <b>kauen</b>', 60, 1150)]),
+        dict(h='Lebensmittel 2: <i>Apfel.</i>', size=110, pose='mg-apfel', ph=560, caps=[]),
+        dict(h='Achtung: <i>Ohne Kerne!</i>', size=110, pose='themen/apfel', ph=440, px=760, caps=[], infos=[('❌ Kein <b>Kerngehäuse</b>', 60, 1000), ('❌ Keine <b>Kerne</b>', 60, 1150)]),
+        dict(h='Lebensmittel 3: <i>Petersilie.</i>', size=110, pose='themen/petersilie', ph=480, px=760, caps=[], infos=[('Nur <b>wenig</b>', 60, 1000), ('Fein <b>gehackt</b>', 60, 1150)]),
+        dict(h='Teil 2: <i>3 weitere Lebensmittel.</i>', size=100, pose='fig-frau-handy', ph=580, caps=[]),
+    ],
+    "hw-mundgeruch-teil2": [
+        dict(h='3 Lebensmittel gegen <i>Mundgeruch.</i>', size=100, pose='mg-riecht', ph=640, px=540, caps=[]),
+        dict(h='Teil 2: <i>Mit Warnzeichen am Ende.</i>', size=100, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='fig-paar-lacht', ph=620, caps=[]),
+        dict(h='Lebensmittel 4: <i>Naturjoghurt.</i>', size=104, pose='mg-joghurt', ph=560, caps=[]),
+        dict(h='Nur ohne <i>Zucker!</i>', size=116, pose='themen/joghurt', ph=300, px=760, caps=[], infos=[('❌ Kein <b>Zucker</b>', 60, 1000), ('❌ Kein <b>Xylit</b> – giftig!', 60, 1150)]),
+        dict(h='Lebensmittel 5: <i>Gurke.</i>', size=110, pose='themen/gurke', ph=380, px=760, caps=[], infos=[('Fast nur <b>Wasser</b>', 60, 1000), ('Erfrischt das <b>Maul</b>', 60, 1150)]),
+        dict(h='Lebensmittel 6: <i>Sellerie.</i>', size=110, pose='themen/sellerie', ph=480, px=760, caps=[], infos=[('Knackig & <b>leicht</b>', 60, 1000), ('In <b>kleinen Stücken</b>', 60, 1150)]),
+        dict(h='Ersetzt kein <i>Zähneputzen!</i>', size=104, pose='zahnbuerste', ph=560, caps=[], infos=[('<b>Mehrmals</b> pro Woche', 280, 760)]),
+        dict(h='Stark? <i>Vielleicht Entzündung.</i>', size=100, pose='mg-zaehne', ph=600, caps=[]),
+        dict(h='Süßlich oder Urin? <i>Zum Tierarzt.</i>', size=96, pose='themen/tierarzt-koffer', ph=420, caps=[]),
+        dict(h='Welches bekommt <i>dein Hund?</i>', size=104, pose='mg-kuscheln', ph=600, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-mundgeruch-teil1": ("Meiner hat das auch!", "HAT DEINER MUNDGERUCH? <b>KOMMENTIER!</b>"),
+    "hw-mundgeruch-teil2": ("Meiner liebt Karotten!", "WELCHES LEBENSMITTEL? <b>KOMMENTIER!</b>"),
     "hw-trinken-teil1": ("Meiner trinkt 1 Liter!", "WIE VIEL TRINKT DEINER? <b>KOMMENTIER!</b>"),
     "hw-trinken-teil2": ("Ich probier Trick 3!", "WELCHER TRICK? <b>KOMMENTIER!</b>"),
     "hw-emotionen-teil1": ("Meiner merkt alles!", "SCHREIB'S IN DIE <b>KOMMENTARE</b>"),

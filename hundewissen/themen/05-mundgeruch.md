@@ -26,3 +26,14 @@ Riecht dein Hund trotzdem stark aus dem Maul, kann eine Entzündung dahinterstec
 Riecht der Atem süßlich oder nach Urin, kann sogar eine Krankheit die Ursache sein. Dann bitte zum Tierarzt.
 Welches Lebensmittel bekommt dein Hund schon? Schreib es in die Kommentare.
 Folg uns für mehr Hundewissen.
+Fertig 04.12.: renders/hw-mundgeruch-teil{1,2}.mp4, Thumbnails renders/thumbnails/hw-mundgeruch-teil{1,2}-v{1,2,3}.jpg (Nutzer wählt).
+Szenen-Bilder: brand/aussie/mg-{riecht,karotte,apfel,joghurt,zaehne,kuscheln} (Original brand/themen/original/mundgeruch-szenen.png).
+## Posting
+### Teil 1
+Titel: Mundgeruch beim Hund? Diese 3 Lebensmittel helfen 🥕🍎 (Teil 1/2)
+Beschreibung: Karotte, Apfel, Petersilie – so bekommt dein Hund frischeren Atem 🐶 Hat deiner auch manchmal Mundgeruch? Schreib's in die Kommentare 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #hundegesundheit #mundgeruch #zahnpflege #hundetipps #hundebesitzer #hundeliebe #hund #fyp
+### Teil 2
+Titel: 3 weitere Lebensmittel gegen Mundgeruch 🥒 (Teil 2/2)
+Beschreibung: Joghurt, Gurke, Sellerie – und wann Mundgeruch ein Warnzeichen ist ⚠️ Welches bekommt dein Hund schon? 👇
+#hundewissen #hundegesundheit #mundgeruch #zahnpflege #hundetipps #tierarzt #hundebesitzer #hund #fyp
