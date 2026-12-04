@@ -65,7 +65,7 @@ Fertige Bilder an Claude → `python3 scripts/posen_schneiden.py <bild> name1 �
 - Bilder: rollball/vorne · ball-stupsen · ball-zerren · ball-maul
 - Beschreibung: Was macht dein Hund, wenn du nicht da bist?
 
-## Neue Codes 4.12. abends (nach Kritik: keine Kreise, Mann + Frau, nichts abgeschnitten)
+## (ersetzt) Codes 4.12. abends (nach Kritik: keine Kreise, Mann + Frau, nichts abgeschnitten)
 Bild 1 immer `renders/chatgpt/hund-und-paar.png`.
 
 ### Code 1 – Bild 2: `renders/chatgpt/code1-produkte.png`
@@ -92,4 +92,34 @@ Zeichne genau diese Figuren (gleicher Zeichenstil, gleiche Farben, gleiche Linie
 4. der Hund sitzt stolz und trägt genau das Geschirr Nr. 1, es leuchtet hell grün
 5. die Frau sitzt auf dem Boden und tröstet den ängstlichen Hund, der sich an sie kuschelt
 6. die Frau stellt dem Hund die Leckschale Nr. 2 mit Joghurt hin, der Hund schleckt glücklich
+```
+
+## Codes für 5.12. – Hund + Produkt (wie puzzle-pfote / ball-stupsen), ohne Menschen
+Nutzer 4.12.: 28 markierte Bilder gelöscht. Schritt für Schritt aufbauen, 2 Codes pro Tag.
+Bild 1 immer `renders/chatgpt/hund-stil.png`.
+
+### Code 3 – Bild 2: `renders/chatgpt/code3-produkte.png`
+Namen: led-sitzt, led-laeuft, teppich-sucht, teppich-zufrieden, bad-buerste, pflegeset-liegt
+```
+Bild 1 zeigt unseren Hund. Bild 2 zeigt unsere Produkte Nr. 1 bis 4.
+Zeichne genau diesen Hund (Australian Shepherd, blue merle, gleicher Zeichenstil, gleiche Farben, gleiche Linien) mit genau diesen Produkten in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund. Ohne Hintergrund-Bild, ohne Kreise, ohne Menschen, ohne Text, ohne Zahlen. Hund und Produkt immer komplett zu sehen, nichts abgeschnitten, jede Szene mit viel Abstand:
+1. der Hund sitzt stolz und trägt genau das Geschirr Nr. 1, es leuchtet hell grün
+2. der Hund läuft fröhlich und trägt genau das Geschirr Nr. 1, es leuchtet hell grün
+3. der Hund steckt die Nase in genau den Schnüffelteppich Nr. 2 und sucht Leckerli
+4. der Hund liegt zufrieden auf genau dem Schnüffelteppich Nr. 2
+5. der Hund sitzt glücklich in einer kleinen Wanne voller Schaum, die türkise Bürste Nr. 3 liegt am Wannenrand
+6. der Hund liegt entspannt neben genau dem Pflegeset Nr. 4, der Behälter ist voller Hundehaare
+```
+
+### Code 4 – Bild 2: `renders/chatgpt/code4-produkte.png`
+Namen: sauger-haare, sauger-staunt, leckschale-entspannt, snackball-wartet, schnueffelball-maul, schnueffelball-schlaeft
+```
+Bild 1 zeigt unseren Hund. Bild 2 zeigt unsere Produkte Nr. 1 bis 4.
+Zeichne genau diesen Hund (Australian Shepherd, blue merle, gleicher Zeichenstil, gleiche Farben, gleiche Linien) mit genau diesen Produkten in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund. Ohne Hintergrund-Bild, ohne Kreise, ohne Menschen, ohne Text, ohne Zahlen. Hund und Produkt immer komplett zu sehen, nichts abgeschnitten, jede Szene mit viel Abstand:
+1. der Hund sitzt schuldig neben einem Haufen Hundehaare, daneben liegt genau der Mini-Staubsauger Nr. 1
+2. der Hund schaut staunend auf genau den Mini-Staubsauger Nr. 1, dessen durchsichtiger Behälter voller Hundehaare ist
+3. der Hund liegt entspannt und zufrieden neben genau der Leckschale Nr. 2
+4. der Hund sitzt gespannt vor genau dem Snack-Ball Nr. 3 und wartet
+5. der Hund trägt genau den Schnüffelball Nr. 4 stolz im Maul
+6. der Hund schläft glücklich eingerollt neben genau dem Schnüffelball Nr. 4
 ```

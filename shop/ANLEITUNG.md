@@ -85,3 +85,5 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
   (grüner Pulli, lange braune Locken), immer ganz zu sehen. Vorlage für ChatGPT: `renders/chatgpt/hund-und-paar.png`.
 - **Schluss:** Stimme fordert zum Tippen auf den Button unten links auf, jedes Mal anders, gern auch lustig. Endkarte „Jetzt hier tippen“.
 - ChatGPT: max. **2 Bilder pro Code**, max. **3 Codes pro Tag** → Produkte als Collage (`renders/chatgpt/`).
+- 4.12.: 28 vom Nutzer markierte Aussie-Bilder gelöscht (u. a. satt, medaille, tafel, tisch, waelzen, zahnbuerste, schwimmen). Nur Bilder in `brand/aussie/` nutzen.
+- Neue Motive Schritt für Schritt: 2 Codes pro Tag, zuerst Hund + Produkt zusammen (wie puzzle-pfote, ball-stupsen).
