@@ -18,6 +18,7 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
   junger Mann hält Hand hin, Hund schnüffelt; 3 wütender junger Mann mit Zeigefinger, Hund duckt sich; 4 Person mit
   hängenden Schultern, Hund schaut besorgt; 5 Person atmet mit geschlossenen Augen tief durch, Hund entspannt daneben;
   6 Person kniet und spricht freundlich mit Hund, Hund wedelt.
+- Alter Hund geistig fit (04.12.): Codes + Skript-Entwurf in hundewissen/themen/06-alter-hund*.md – warten auf Bilder + OK.
 - Optional: alte Videos (Schnellfresser, Napf) sagen noch „er“ – Nutzer hat noch nicht entschieden, ob neu.
 
 ## Hinweis Limit
