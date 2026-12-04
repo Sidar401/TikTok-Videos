@@ -95,11 +95,8 @@ def weg(sel, at):
 
 
 def kopf():
-    if QUER:
-        return ('<div style="position:absolute;right:70px;top:64px;display:flex;gap:16px;align-items:center;z-index:8">'
-                '<span style="padding:8px 22px;border-radius:10px;background:#DB8622;color:#fff;font-weight:900;font-size:30px">NEWS</span>'
-                '<span style="color:#ffffffaa;font-size:30px;font-weight:700">03.12.2026</span></div>')
-    return news_kopf("03.12.2026")
+    """Nutzer 04.12.: kein NEWS-Schild, kein Datum oben."""
+    return ""
 
 
 # ================= Einstieg =================
