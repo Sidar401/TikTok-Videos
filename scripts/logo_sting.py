@@ -60,8 +60,40 @@ def sounds(t0):
     return [(t0 + 0.05, "logo-jingle")]  # Nutzer 19.11.: Jingle Nr. 7 immer
 
 
+from pathlib import Path  # noqa: E402
+
+
+def _satzgrenze(a, sr, t0):
+    """Echte Satzgrenze per Sprach-Erkennung (ElevenLabs scribe): erstes Wort mit . ? ! am Ende, das nach t0-0.3 endet.
+    Grund (Nutzer 04.12.): Die Satzzeit in timings.json kann ~1 s zu früh liegen → letztes Wort kam NACH dem Logo-Intro.
+    Rückgabe (wortende, naechster_start) in Sekunden; None bei Fehler."""
+    import json, subprocess, tempfile
+    import numpy as np, soundfile as sf
+    m = a if a.ndim == 1 else a.mean(1)
+    v0 = max(0.0, t0 - 4.0); v1 = min(len(m) / sr, t0 + 6.0)
+    d = Path(tempfile.mkdtemp()); sf.write(str(d / "s.wav"), m[int(v0 * sr):int(v1 * sr)], sr)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(d / "s.wav"), "-ac", "1", "-ar", "16000", str(d / "s16.wav")], check=True)
+    try:
+        r = subprocess.run(["curl", "-s", "-X", "POST", "https://api.elevenlabs.io/v1/speech-to-text", "-F", "model_id=scribe_v1",
+                            "-F", "language_code=deu", "-F", f"file=@{d / 's16.wav'}"], capture_output=True, text=True, timeout=120)
+        w = [x for x in json.loads(r.stdout)["words"] if x["type"] == "word"]
+    except Exception:
+        return None
+    for i, x in enumerate(w[:-1]):
+        if x["text"].rstrip()[-1:] in ".?!" and x["end"] + v0 >= t0 - 0.3:
+            return x["end"] + v0, w[i + 1]["start"] + v0
+    return None
+
+
+def _schnittpunkt(a, sr, t0):
+    """Schnittpunkt = Mitte der Lücke an der echten Satzgrenze; Fallback: t0."""
+    g = _satzgrenze(a, sr, t0)
+    return (g[0] + g[1]) / 2 if g else t0, g
+
+
 def einfuegen(here, ab=30.0):
     """Nach sync.py aufrufen: Pause von DAUER s an der ersten Satzgrenze ab `ab` Sekunden in voice.wav + timings.json.
+    Schnitt sitzt an der ECHTEN Satzgrenze (per Spracherkennung geprüft), das letzte Wort wird nie abgeschnitten.
     Gibt die Startzeit des Logo-Intros zurück (für SZENEN/SFX). Mehrfach-Aufruf sicher (Merker in timings.json)."""
     import json
     from pathlib import Path
@@ -71,13 +103,29 @@ def einfuegen(here, ab=30.0):
         return T["logo_intro"]
     t0 = next((s["end"] for s in T["saetze"] if s["end"] >= ab), T["saetze"][-1]["end"])
     vp = here / "assets/voice.wav"; a, sr = sf.read(str(vp))
-    i = int(t0 * sr); stille = np.zeros((int(DAUER * sr),) + a.shape[1:])
+    c, g = _schnittpunkt(a, sr, t0)
+    S = T["saetze"]
+    k = next((i for i, s in enumerate(S) if s["end"] == t0), None)
+    if g and k is not None and k + 1 < len(S):
+        _dehnen(S[k], S[k]["start"], S[k]["end"], S[k]["start"], g[0])
+        _dehnen(S[k + 1], S[k + 1]["start"], S[k + 1]["end"], g[1], S[k + 1]["end"])
+        t_shift = g[1] - 1e-3
+    else:
+        t_shift = t0 - 1e-3
+    i = int(c * sr); stille = np.zeros((int(DAUER * sr),) + a.shape[1:])
     sf.write(str(vp), np.concatenate([a[:i], stille, a[i:]]), sr)
-    for s in T["saetze"]:
-        if s["start"] >= t0 - 1e-3:
+    for s in S:
+        if s["start"] >= t_shift:
             s["start"] = round(s["start"] + DAUER, 3); s["end"] = round(s["end"] + DAUER, 3)
-            for c in s["captions"]:
-                c["start"] = round(c["start"] + DAUER, 3); c["end"] = round(c["end"] + DAUER, 3)
-    T["dauer"] = round(T["dauer"] + DAUER, 3); T["logo_intro"] = t0
+            for cc in s["captions"]:
+                cc["start"] = round(cc["start"] + DAUER, 3); cc["end"] = round(cc["end"] + DAUER, 3)
+    T["dauer"] = round(T["dauer"] + DAUER, 3); T["logo_intro"] = round(c, 3)
     tp.write_text(json.dumps(T, ensure_ascii=False, indent=1))
-    return t0
+    return T["logo_intro"]
+
+
+def _dehnen(s, a0, a1, b0, b1):
+    for c in s["captions"]:
+        for key in ("start", "end"):
+            c[key] = round(b0 + (c[key] - a0) * (b1 - b0) / (a1 - a0), 3)
+    s["start"], s["end"] = round(b0, 3), round(b1, 3)

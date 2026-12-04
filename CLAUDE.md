@@ -84,3 +84,5 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **Technik:** Render ca. 20–25 min je Short (Hintergrund + warten), MP4 > 100 MB vor Push mit ffmpeg verkleinern; Push-Remote meldet „Repository moved“ (harmlos, Push klappt).
 
 - **Lieferung DIREKT im Chat (Nutzer 04.12., „warum muss ich dir das jedes Mal sagen?“):** Fertige MP4s und Thumbnails IMMER sofort mit `SendUserFile` (display render) in den Chat schicken, nicht nur „liegt in renders/“ sagen. Gilt für jedes Video/jede Fassung (9:16 und 16:9) plus alle Thumbnails.
+
+- **Satz vor dem Logo-Intro (Nutzer 04.12.):** Der Satz davor wurde abgeschnitten (letzte Wörter kamen NACH dem Intro), weil `timings.json` das Satzende ~1 s zu früh angab. `logo_sting.einfuegen` setzt den Schnitt jetzt an die ECHTE Satzgrenze (ElevenLabs-Spracherkennung, Wort mit . ? ! am Ende) und passt Satzende/Untertitel an. Nach jedem Bau kurz prüfen: letztes Wort vor dem Intro komplett gesprochen. Digitaler Euro wurde damit neu gebaut/gerendert; ältere Videos bleiben wie gepostet.
