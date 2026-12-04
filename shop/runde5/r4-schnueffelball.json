@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.42,
    "bg": "hell",
    "titel": "Laufen allein|*reicht nicht*",
    "hund": "springend"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.84,
    "bg": "hell",
    "titel": "Die *Nase*|will arbeiten",
    "hund": "schnueffelnd"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.28,
    "bg": "hell",
    "titel": "Leckerli|*verstecken*",
    "hund": "schnueffelball-sucht"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.4,
    "bg": "hell",
    "titel": "Danach: *müde*|und zufrieden",
    "hund": "erschoepft"

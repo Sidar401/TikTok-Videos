@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.46,
    "bg": "hell",
    "titel": "Wenn du|*weg* bist …",
    "hund": "shop/produkte/rollball/vorne"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.04,
    "bg": "hell",
    "titel": "Rollt|*von allein*",
    "hund": "ball-stupsen"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.44,
    "bg": "hell",
    "titel": "Zwitschert|*wie ein Vogel*",
    "hund": "ball-zerren"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.32,
    "bg": "hell",
    "titel": "Für *kleine*|Hunde",
    "hund": "ball-maul"

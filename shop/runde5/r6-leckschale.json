@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.5,
    "bg": "hell",
    "titel": "Silvester:|*Fehler Nr. 1*",
    "hund": "silvester-angst"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.96,
    "bg": "hell",
    "titel": "Allein mit|dem *Knallen*",
    "hund": "aengstlich"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.0,
    "bg": "hell",
    "titel": "Lecken|*beruhigt*",
    "hund": "leckschale-leckt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 4.16,
    "bg": "hell",
    "titel": "Joghurt rein,|*lange schlecken*",
    "hund": "shop/produkte/leckschale/blau-schraeg"

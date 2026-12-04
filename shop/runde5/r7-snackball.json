@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 3.5,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.34,
    "bg": "hell",
    "titel": "*10 Sekunden* –|Napf leer",
    "hund": "wartet-napf"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 1.92,
    "bg": "hell",
    "titel": "*Schlingen*|statt fressen",
    "hund": "schlingt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Stück|*für Stück*",
    "hund": "snackball-rollt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Für *kleine*|Hunde",
    "hund": "welpe-sitzt"
