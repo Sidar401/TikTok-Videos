@@ -28,6 +28,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Bilder müssen zur Szene passen (z. B. LED-Geschirr → dunkel/abends, nicht heller Tag). Neue Motive macht der Nutzer per ChatGPT; ich schreibe die Aufträge.
 - Einstiegs-Tipps (4.12.): Negativ-Einstieg testen, Text im Bild anders als die Stimme, erste Zeile der Beschreibung spannend → `shop/ANLEITUNG.md`.
 - **Videos erst bauen, wenn der Nutzer Bescheid sagt.**
+- **Bild-Regeln 4.12. (keine Kreise, nur detaillierter Aussie, nichts abgeschnitten, keine einzelnen Hände, Mann+Frau erwünscht, lustige Button-Aufforderung am Schluss): `shop/ANLEITUNG.md` unten.**
 - **Stimme (ab 16.11.): immer die Novaro-Stimme** – ElevenLabs „Dan – Engaging Science Instructor“
   (`BHr135B5EUBtaWheVj8S`, Modell `eleven_v4`). Selbst erzeugen mit `python3 scripts/shop_stimme.py videos/<name> sprechtext.txt`
   (Schlüssel liegt in der Umgebung, Nutzer muss nichts tun).

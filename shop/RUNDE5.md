@@ -65,30 +65,31 @@ Fertige Bilder an Claude → `python3 scripts/posen_schneiden.py <bild> name1 �
 - Bilder: rollball/vorne · ball-stupsen · ball-zerren · ball-maul
 - Beschreibung: Was macht dein Hund, wenn du nicht da bist?
 
-## ChatGPT – Code A: Abend, Regen, Silvester
-Hochladen (nur 2 Bilder): Bild 1 `renders/chatgpt/hund-stil.png`, Bild 2 `renders/chatgpt/code-a-produkte.png` (Produkt 1 Geschirr, 2 Leckschale).
-Namen: led-dunkel, auto-nacht, led-nacht, silvester-angst, leckschale-leckt, regen-fenster
+## Neue Codes 4.12. abends (nach Kritik: keine Kreise, Mann + Frau, nichts abgeschnitten)
+Bild 1 immer `renders/chatgpt/hund-und-paar.png`.
+
+### Code 1 – Bild 2: `renders/chatgpt/code1-produkte.png`
+Namen: frau-buerstet, mann-pflegeset, frau-auto-sauger, teppich-sucht, mann-staunt-napf, frau-snackball
 ```
-Bild 1 zeigt unseren Hund. Bild 2 zeigt unsere Produkte: Nr. 1 ist ein leuchtendes Hundegeschirr, Nr. 2 eine blaue Leckschale.
-Zeichne genau diesen Hund (Australian Shepherd, blue merle, gleicher Zeichenstil, gleiche Farben, gleiche Linien) in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund, ohne Text, ohne Zahlen, jede Szene mit Abstand. Die Szenen 1, 2, 3, 4 und 6 haben jeweils einen runden dunkelblauen Hintergrund-Kreis hinter dem Hund:
-1. der Hund steht abends am Straßenrand ohne Geschirr, fast nicht zu sehen, nur die Augen glänzen, im Kreis ein Mond
-2. ein Auto mit hellen Scheinwerfern fährt abends auf einer Straße, am Rand steht der Hund im Dunkeln und ist kaum zu sehen
-3. der Hund läuft fröhlich abends, trägt genau das Geschirr Nr. 1 und es leuchtet hell grün, im Kreis ein Mond und eine Straßenlaterne
-4. der Hund liegt ängstlich mit angelegten Ohren, im Kreis buntes Feuerwerk am Nachthimmel
-5. der Hund liegt entspannt und schleckt genau die Leckschale Nr. 2 aus, ohne Kreis
-6. der Hund sitzt traurig am Fenster, draußen regnet es grau, im Kreis Regentropfen
+Bild 1 zeigt unseren Hund, unseren Mann (rote Kapuzenjacke) und unsere Frau (grüner Pulli). Bild 2 zeigt unsere Produkte Nr. 1 bis 4.
+Zeichne genau diese Figuren (gleicher Zeichenstil, gleiche Farben, gleiche Linien, gleiche Kleidung) mit genau diesen Produkten in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund. Ohne Hintergrund-Bild, ohne Kreise, ohne Schatten, ohne Text, ohne Zahlen. Alle Personen, der Hund und die Produkte immer komplett von Kopf bis Fuß zu sehen, nichts abgeschnitten, jede Szene mit viel Abstand:
+1. die Frau kniet und bürstet den Hund mit einer normalen Bürste, viele Hundehaare fliegen durch die Luft, die Frau schaut genervt
+2. der Mann kniet und pflegt den entspannten Hund mit dem Handstück vom Pflegeset Nr. 1, das ganze Gerät mit Schlauch steht daneben
+3. die Frau saugt mit dem Mini-Staubsauger Nr. 2 Hundehaare von einem einzelnen Autositz, der Hund sitzt daneben und schaut zu
+4. der Hund steckt die Nase in genau den Schnüffelteppich Nr. 3 und sucht Leckerli
+5. der Mann schaut verblüfft auf seine Armbanduhr, der Hund sitzt zufrieden vor einem leeren Napf
+6. die Frau füllt Trockenfutter in den Snack-Ball Nr. 4, der Hund sitzt daneben und wartet aufgeregt
 ```
 
-## ChatGPT – Code B: Hund mit unseren Produkten
-Hochladen (nur 2 Bilder): Bild 1 `renders/chatgpt/hund-stil.png`, Bild 2 `renders/chatgpt/code-b-produkte.png`.
-Namen: pflege-sauger, haare-sofa, auto-haare, schnueffelball-sucht, snackball-rollt, puzzle-pfote
+### Code 2 – Bild 2: `renders/chatgpt/code2-produkte.png`
+Namen: mann-erschrocken, frau-gassi-dunkel, mann-led-gassi, led-sitzt, frau-troestet, frau-leckschale
 ```
-Bild 1 zeigt unseren Hund. Bild 2 zeigt unsere Produkte: Nr. 1 Pflegeset mit Staubsauger, Nr. 2 Mini-Staubsauger, Nr. 3 Schnüffelball, Nr. 4 Snack-Ball, Nr. 5 Futter-Puzzle.
-Zeichne genau diesen Hund (Australian Shepherd, blue merle, gleicher Zeichenstil, gleiche Farben, gleiche Linien) in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund, ohne Schatten, ohne Text, ohne Zahlen, jede Szene mit Abstand:
-1. der Hund liegt entspannt und wird mit dem Handstück vom Pflegeset Nr. 1 gebürstet, die Haare werden in den Schlauch gesaugt
-2. der Hund sitzt schuldig auf einem Sofa, das voller Hundehaare ist
-3. der Hund sitzt auf einem Autositz voller Hundehaare, daneben saugt der Mini-Staubsauger Nr. 2 die Haare weg
-4. der Hund steckt die Nase in die Stoffrollen vom Schnüffelball Nr. 3 und sucht Leckerli
-5. der Hund stupst den Snack-Ball Nr. 4 mit der Nase an, kleine Futterstücke fallen heraus
-6. der Hund schiebt mit der Pfote am Futter-Puzzle Nr. 5 und schaut konzentriert
+Bild 1 zeigt unseren Hund, unseren Mann (rote Kapuzenjacke) und unsere Frau (grüner Pulli). Bild 2 zeigt Produkt Nr. 1 (leuchtendes Hundegeschirr) und Nr. 2 (blaue Leckschale).
+Zeichne genau diese Figuren (gleicher Zeichenstil, gleiche Farben, gleiche Linien, gleiche Kleidung) in 6 Szenen nebeneinander in 2 Reihen auf reinweißem Hintergrund. Ohne Hintergrund-Bild, ohne Kreise, ohne Schatten, ohne Text, ohne Zahlen. Alle Personen und der Hund immer komplett von Kopf bis Fuß zu sehen, nichts abgeschnitten, jede Szene mit viel Abstand:
+1. der Mann hält den Hund an der Leine und hält sich erschrocken die Hand vor die Augen, weil ihn grelles Licht blendet
+2. die Frau geht mit dem Hund an der Leine spazieren, der Hund trägt kein Geschirr, beide sind nur schwach beleuchtet wie am Abend
+3. der Mann geht fröhlich mit dem Hund spazieren, der Hund trägt genau das Geschirr Nr. 1 und es leuchtet hell grün
+4. der Hund sitzt stolz und trägt genau das Geschirr Nr. 1, es leuchtet hell grün
+5. die Frau sitzt auf dem Boden und tröstet den ängstlichen Hund, der sich an sie kuschelt
+6. die Frau stellt dem Hund die Leckschale Nr. 2 mit Joghurt hin, der Hund schleckt glücklich
 ```

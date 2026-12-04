@@ -174,33 +174,33 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="16.44" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15.80" data-width="1080" data-height="1920">
       <div id="scenes">
         <div id="s1" class="clip scene bg-hell typ-titel" data-start="0.00" data-duration="3.42" data-track-index="1">
           <div class="bgfill"></div><div class="grain"></div>
           <div class="title"><span class="ln"><span class="lni">Laufen allein</span></span><span class="ln"><span class="lni"><em>reicht nicht</em></span></span></div>
-          <img class="hund mitte" src="assets/hund-springend.png" alt="" />
+          <img class="hund mitte" src="assets/hund-rennend.png" alt="" />
         </div>
-        <div id="s2" class="clip scene bg-hell typ-titel" data-start="3.42" data-duration="3.84" data-track-index="1">
+        <div id="s2" class="clip scene bg-hell typ-titel" data-start="3.42" data-duration="2.08" data-track-index="1">
           <div class="bgfill"></div><div class="grain"></div>
           <div class="title"><span class="ln"><span class="lni">Die <em>Nase</em></span></span><span class="ln"><span class="lni">will arbeiten</span></span></div>
           <img class="hund mitte" src="assets/hund-schnueffelnd.png" alt="" />
         </div>
-        <div id="s3" class="clip scene bg-hell typ-titel" data-start="7.26" data-duration="3.28" data-track-index="1">
+        <div id="s3" class="clip scene bg-hell typ-titel" data-start="5.50" data-duration="3.28" data-track-index="1">
           <div class="bgfill"></div><div class="grain"></div>
           <div class="title"><span class="ln"><span class="lni">Leckerli</span></span><span class="ln"><span class="lni"><em>verstecken</em></span></span></div>
           <img class="hund mitte" src="assets/hund-schnueffelball-sucht.png" alt="" />
         </div>
-        <div id="s4" class="clip scene bg-hell typ-titel" data-start="10.54" data-duration="2.40" data-track-index="1">
+        <div id="s4" class="clip scene bg-hell typ-titel" data-start="8.78" data-duration="2.60" data-track-index="1">
           <div class="bgfill"></div><div class="grain"></div>
           <div class="title"><span class="ln"><span class="lni">Danach: <em>müde</em></span></span><span class="ln"><span class="lni">und zufrieden</span></span></div>
           <img class="hund mitte" src="assets/hund-erschoepft.png" alt="" />
         </div>
       </div>
 
-      <div id="end2" class="clip orange" data-start="12.94" data-duration="3.50" data-track-index="1" data-track-kind="graphics"><div id="n-glow"></div><div id="n-badge"><span>Bestseller</span></div><img id="n-prod" src="assets/produkt.png" alt="" /><div id="n-stars">21.700× verkauft</div><div id="n-price"><span>4,6 <b class=st2>★</b></span></div><div id="n-tap">Hier tippen</div><div id="n-ring"></div><svg id="n-arrow" viewBox="0 0 1080 1920"><path class="sh" d="M600 1250 C 420 1270, 250 1300, 175 1400"/><path class="hd" d="M130 1330 L 168 1410 L 255 1395"/></svg></div>
-      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="16.44" data-track-index="4" data-volume="1"></audio>
-      <div id="flash" class="clip" data-start="0" data-duration="16.44" data-track-index="3"></div>
+      <div id="end2" class="clip orange" data-start="11.38" data-duration="4.42" data-track-index="1" data-track-kind="graphics"><div id="n-glow"></div><div id="n-badge"><span>Bestseller</span></div><img id="n-prod" src="assets/produkt.png" alt="" /><div id="n-stars">21.700× verkauft</div><div id="n-price"><span>4,6 <b class=st2>★</b></span></div><div id="n-tap">Jetzt hier tippen</div><div id="n-ring"></div><svg id="n-arrow" viewBox="0 0 1080 1920"><path class="sh" d="M600 1250 C 420 1270, 250 1300, 175 1400"/><path class="hd" d="M130 1330 L 168 1410 L 255 1395"/></svg></div>
+      <audio id="vo" src="assets/voice.wav" data-start="0" data-duration="15.80" data-track-index="4" data-volume="1"></audio>
+      <div id="flash" class="clip" data-start="0" data-duration="15.80" data-track-index="3"></div>
     </div>
 
     <script>
@@ -218,37 +218,37 @@
       tl.fromTo("#s2 .lni", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.08 }, 3.57);
       tl.fromTo("#s2 .title em", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 3.87);
       tl.fromTo("#s2 .hund", { y: 120, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 3.77);
-      tl.to("#s2 .hund", { y: -12, duration: 2.84, ease: "sine.inOut" }, 4.32);
+      tl.to("#s2 .hund", { y: -12, duration: 1.08, ease: "sine.inOut" }, 4.32);
 
       // Szene 3: titel
-      tl.fromTo("#s3 .bgfill", { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "power3.out" }, 7.26);
-      tl.fromTo("#s3", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut" }, 7.26);
-      tl.fromTo("#s3 .lni", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.08 }, 7.41);
-      tl.fromTo("#s3 .title em", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 7.71);
-      tl.fromTo("#s3 .hund", { y: 120, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 7.61);
-      tl.to("#s3 .hund", { y: -12, duration: 2.28, ease: "sine.inOut" }, 8.16);
+      tl.fromTo("#s3 .bgfill", { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "power3.out" }, 5.50);
+      tl.fromTo("#s3", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut" }, 5.50);
+      tl.fromTo("#s3 .lni", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.08 }, 5.65);
+      tl.fromTo("#s3 .title em", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 5.95);
+      tl.fromTo("#s3 .hund", { y: 120, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 5.85);
+      tl.to("#s3 .hund", { y: -12, duration: 2.28, ease: "sine.inOut" }, 6.40);
 
       // Szene 4: titel
-      tl.fromTo("#s4 .bgfill", { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "power3.out" }, 10.54);
-      tl.fromTo("#s4", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut" }, 10.54);
-      tl.fromTo("#s4 .lni", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.08 }, 10.69);
-      tl.fromTo("#s4 .title em", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 10.99);
-      tl.fromTo("#s4 .hund", { y: 120, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 10.89);
-      tl.to("#s4 .hund", { y: -12, duration: 1.40, ease: "sine.inOut" }, 11.44);
+      tl.fromTo("#s4 .bgfill", { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "power3.out" }, 8.78);
+      tl.fromTo("#s4", { clipPath: "inset(0 0 0 100%)" }, { clipPath: "inset(0 0 0 0%)", duration: 0.35, ease: "power3.inOut" }, 8.78);
+      tl.fromTo("#s4 .lni", { yPercent: 110 }, { yPercent: 0, duration: 0.45, ease: "power4.out", stagger: 0.08 }, 8.93);
+      tl.fromTo("#s4 .title em", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)" }, 9.23);
+      tl.fromTo("#s4 .hund", { y: 120, opacity: 0, scale: 0.85 }, { y: 0, opacity: 1, scale: 1, duration: 0.55, ease: "back.out(1.6)" }, 9.13);
+      tl.to("#s4 .hund", { y: -12, duration: 1.60, ease: "sine.inOut" }, 9.68);
 
       // Endkarte
-      tl.fromTo("#end2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 12.94);
-      tl.fromTo("#n-glow", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6 }, 12.94);
-      tl.fromTo("#n-badge", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 12.99);
-      tl.fromTo("#n-prod", { y: 300, rotation: -15, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)" }, 12.99);
-      tl.to("#n-prod", { rotation: 4, y: -10, duration: 0.4, yoyo: true, repeat: 5, ease: "sine.inOut" }, 13.54);
-      tl.fromTo("#n-stars", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 13.24);
-      tl.fromTo("#n-price", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 13.39);
-      tl.fromTo("#n-tap", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 13.64);
-      tl.fromTo("#n-arrow .sh", { strokeDasharray: 700, strokeDashoffset: 700 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, 13.84);
-      tl.fromTo("#n-arrow .hd", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 14.29);
-      tl.to("#n-arrow", { x: -18, y: 18, duration: 0.35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 14.39);
-      tl.fromTo("#n-ring", { scale: 0.3, opacity: 1 }, { scale: 1.3, opacity: 0, duration: 0.8, repeat: 1, ease: "power2.out" }, 14.34);
+      tl.fromTo("#end2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 11.38);
+      tl.fromTo("#n-glow", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.6 }, 11.38);
+      tl.fromTo("#n-badge", { y: -50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 11.43);
+      tl.fromTo("#n-prod", { y: 300, rotation: -15, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.55, ease: "back.out(1.5)" }, 11.43);
+      tl.to("#n-prod", { rotation: 4, y: -10, duration: 0.4, yoyo: true, repeat: 7, ease: "sine.inOut" }, 11.98);
+      tl.fromTo("#n-stars", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 11.68);
+      tl.fromTo("#n-price", { scale: 1.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "power4.out" }, 11.83);
+      tl.fromTo("#n-tap", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 12.08);
+      tl.fromTo("#n-arrow .sh", { strokeDasharray: 700, strokeDashoffset: 700 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, 12.28);
+      tl.fromTo("#n-arrow .hd", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 12.73);
+      tl.to("#n-arrow", { x: -18, y: 18, duration: 0.35, yoyo: true, repeat: 7, ease: "sine.inOut" }, 12.83);
+      tl.fromTo("#n-ring", { scale: 0.3, opacity: 1 }, { scale: 1.3, opacity: 0, duration: 0.8, repeat: 2, ease: "power2.out" }, 12.78);
 
       window.__timelines["main"] = tl;
     </script>

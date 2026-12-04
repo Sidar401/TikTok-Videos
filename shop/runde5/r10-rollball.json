@@ -5,16 +5,16 @@
   "preis": "",
   "sterne": "4,0",
   "verkauft": "12.800× verkauft",
-  "cta": "Hier tippen",
+  "cta": "Jetzt hier tippen",
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3.5,
+ "ende": 4.62,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 2.46,
+   "dur": 2.38,
    "bg": "hell",
    "titel": "Wenn du|*weg* bist …",
    "hund": "shop/produkte/rollball/vorne"
@@ -28,14 +28,14 @@
   },
   {
    "typ": "titel",
-   "dur": 3.44,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Zwitschert|*wie ein Vogel*",
    "hund": "ball-zerren"
   },
   {
    "typ": "titel",
-   "dur": 3.32,
+   "dur": 3.52,
    "bg": "hell",
    "titel": "Für *kleine*|Hunde",
    "hund": "ball-maul"

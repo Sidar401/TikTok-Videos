@@ -72,3 +72,16 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 - **Text im Bild ≠ Stimme:** Der Einstiegstext im Bild sagt etwas anderes als die Stimme, passt aber dazu (z. B. Stimme: Negativ-Satz, Bild: „Fehler Nr. 1 beim Gassi“).
 - **Beschreibung:** Erste Zeile immer spannend (macht neugierig, kein reiner Produktname).
 - Pro Video mindestens 2 davon: Bild, Stimme, Text im Bild, Beschreibung.
+
+## Neu 4.12. abends (Nutzer-Kritik Runde 5 – unbedingt einhalten!)
+- **Keine runden Bilder/Kreise und keine Szenen-Hintergründe.** Nur freigestellte Figuren wie in Video 9/10 (`renders/chatgpt/so-soll-es-aussehen.png`).
+- **Nur der detaillierte Aussie-Stil.** NICHT nutzen (einfacher blau-grauer Stil): aengstlich, bellend, liegend, neugierig, springend, sitzend.
+- **Alles komplett sichtbar** (Hund, Mensch, Produkt nicht abgeschnitten). **Keine einzelnen Hände/Arme.**
+  NICHT nutzen: gebuerstet, gekrault, krallen, ohren-putzen, pfotenbalsam, spritze, zecke, pflege-sauger, auto-haare.
+- Runde Bilder NICHT nutzen: auto-nacht, led-dunkel, led-nacht, regen-fenster, silvester-angst.
+- **Produkt muss genau unser Produkt sein.** NICHT nutzen: schnueffelteppich-frisst (falscher Teppich), auto-haare (falscher Sauger).
+- **schlingt.png nie mehr nutzen** (eklig), gierig auch nicht.
+- **Menschen erwünscht:** dieselben 2 Personen wie bei HundeWissenTv – Mann (rote Kapuzenjacke, braune Locken) und Frau
+  (grüner Pulli, lange braune Locken), immer ganz zu sehen. Vorlage für ChatGPT: `renders/chatgpt/hund-und-paar.png`.
+- **Schluss:** Stimme fordert zum Tippen auf den Button unten links auf, jedes Mal anders, gern auch lustig. Endkarte „Jetzt hier tippen“.
+- ChatGPT: max. **2 Bilder pro Code**, max. **3 Codes pro Tag** → Produkte als Collage (`renders/chatgpt/`).
