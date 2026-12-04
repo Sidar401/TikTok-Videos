@@ -56,3 +56,8 @@ Code-Vorlage: `vorlage/` (Demo: `renders/stil-demo.mp4`).
 Ersetzt den weißen Clipart-Stil für Shorts UND Longform (Nutzer, 27.10.). Details + Regeln: `.claude/skills/finanz-video/SKILL.md` (Abschnitt NEUER STANDARD), Code: `scripts/glow_short.py`.
 
 - **Ausnahme Shorts (ab 27.10.):** Beagle-Logo oben durchgehend sichtbar (Nutzer-Wunsch). Longform weiterhin nur im CTA.
+
+## Einstiegs-Tipps (Nutzer 4.12., aus ManyChat-Video)
+- **Vergleich-Einstieg:** Unbekanntes mit Bekanntem vergleichen, z. B. „Dein Hund kostet so viel wie ein Kleinwagen!“
+- **Negativ-Einstieg:** Problem statt Versprechen, z. B. „Darum hast du mit 30 noch nichts gespart!“ (statt „So sparst du mit 30“).
+- **Später (noch nicht umsetzen):** Stichwort im Kommentar → Link per Nachricht. Braucht erst ein Gratis-Angebot (z. B. Spar-Liste).

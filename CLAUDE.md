@@ -20,6 +20,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Nische: **Geld & Finanzen** (faceless, animierte Grafiken, Zahlen, Diagramme)
 - Ziele: maximale Reichweite, Sympathie, später Monetarisierung
 - Finanzvideos per Code (HyperFrames), **ohne Higgsfield**.
+- Einstiegs-Tipps (4.12.): Vergleich-Einstieg und Negativ-Einstieg nutzen → `STIL.md`.
 
 ## Kanal 2: HundeWissenTv 2.0 (TikTok Shop)
 - Videos **immer mit dem Skill `/shop-video`** bauen. Anleitung: `shop/ANLEITUNG.md`, Vorlage: `scripts/shop_video.py`.
