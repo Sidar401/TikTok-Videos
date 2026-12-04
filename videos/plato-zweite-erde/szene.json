@@ -1,0 +1,10 @@
+{
+ "tag": "4. DEZEMBER 2026",
+ "dauer": 62,
+ "hook": "Ein Satellit sucht<br /><span class=\"y\">eine ZWEITE ERDE!</span>",
+ "hook_end": 2.9,
+ "karte": [9.6, 4.6],
+ "kommentar": [[53.8, 7.5, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 110px; } #word { top: 1180px; font-size: 84px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

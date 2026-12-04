@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit.css" />
+    <script type="importmap">{"imports":{"three":"./assets/three/build/three.module.js","three/addons/":"./assets/three/jsm/"}}</script>
+    <style>
+      @font-face { font-family: "Inter Display"; font-weight: 900; src: url("assets/fonts/InterDisplay-Black.otf"); }
+      @font-face { font-family: "Inter Display"; font-weight: 800; src: url("assets/fonts/InterDisplay-ExtraBold.otf"); }
+      @font-face { font-family: "Inter"; font-weight: 600; src: url("assets/fonts/Inter-SemiBold.otf"); }
+      html, body { background: #000; }
+      #root { font-family: "Inter Display", "Inter", sans-serif; background: #000; }
+      #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .tag { top: 140px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 32px; letter-spacing: 8px; color: rgba(255,255,255,0.6); }
+      #labels { position: absolute; inset: 0; pointer-events: none; }
+      .pl { position: absolute; transform: translate(-50%, -100%); font: 800 76px "Inter Display", sans-serif; color: #fff; white-space: nowrap; text-shadow: 0 4px 30px rgba(0,0,0,.9); letter-spacing: 0.5px; }
+      .pl small { display: block; text-align: center; font: 600 34px "Inter", sans-serif; color: rgba(255,255,255,.7); margin-top: 4px; }
+      #word { position: absolute; left: 0; right: 0; top: 1420px; text-align: center; font: 800 132px "Inter Display", sans-serif; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.9); }
+      .hookbig { top: 620px; font-size: 128px; font-weight: 900; line-height: 1.04; text-shadow: 0 8px 50px rgba(0,0,0,.95); }
+      .hookbig .y { color: #ffd23f; }
+      .hookdim { background: radial-gradient(circle at 50% 40%, rgba(0,0,0,.2), rgba(0,0,0,.75)); }
+      .capw { top: 1500px; font-size: 80px; font-weight: 800; line-height: 1.12; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.95), 0 0 3px #000; }
+      .capw .w { display: inline-block; margin: 0 10px; }
+      .capw .on { color: #ffd23f; }
+      .share { position: absolute; right: 40px; top: 1150px; }
+      .share span { display: inline-block; background: #fe2c55; color: #fff; font-weight: 900; font-size: 50px; padding: 14px 32px; border-radius: 60px; box-shadow: 0 0 34px rgba(254,44,85,.6); }
+      .follow { top: 1150px; }
+      .hookbig { font-size: 110px; } #word { top: 1180px; font-size: 84px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; } .capw, #cap-in { display: none !important; }
+    
+#fk-box { transform-origin: 540px 995px; transform: translateY(330px) scale(.68); }
+#fk-wrap { position: absolute; left: 170px; top: 760px; width: 740px; z-index: 30; }
+#fk { position: relative; width: 740px; padding: 130px 56px 54px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+#fk-wrap > .fk-av { position: absolute; left: 50%; top: -105px; width: 210px; height: 210px; margin-left: -105px; z-index: 3; border-radius: 50%; background: url(assets/avatar.png) center/cover; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.fk-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+#fk .n { font-size: 70px; font-weight: 900; letter-spacing: -1.5px; } #fk .d { font: 600 36px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 10px 0 40px; }
+#fk .btn { position: relative; height: 116px; border-radius: 58px; font-size: 50px; font-weight: 800; }
+#fk .btn .a, #fk .btn .b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; border-radius: inherit; }
+#fk .btn .a { background: #fff; color: #0b0d14; } #fk .btn .b { opacity: 0; background: linear-gradient(180deg, #ffe39a, #f6c04a); color: #1a1406; }
+#fk-shine { position: absolute; top: -20%; bottom: -20%; width: 220px; left: -300px; background: linear-gradient(100deg, transparent, rgba(255,255,255,.22), transparent); transform: skewX(-18deg); }
+#fk-touch, #fk-rip { position: absolute; left: 540px; top: 1127px; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; z-index: 31; opacity: 0; }
+#fk-touch { background: rgba(255,255,255,.32); border: 3px solid rgba(255,255,255,.9); box-shadow: 0 8px 30px rgba(0,0,0,.45); } #fk-rip { border: 3px solid rgba(255,255,255,.8); }
+
+.km-box { transform-origin: 540px 995px; transform: translateY(330px) scale(.68); }
+.km-wrap { position: absolute; left: 140px; top: 760px; width: 800px; z-index: 30; }
+.km { position: relative; width: 800px; padding: 128px 52px 50px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+.km-ic { position: absolute; left: 50%; top: -100px; width: 200px; height: 200px; margin-left: -100px; z-index: 3; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #2a2f42, #0e1018); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.km-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+.km .q { font-size: 58px; font-weight: 900; letter-spacing: -1px; line-height: 1.08; } .km .s { font: 600 34px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 12px 0 34px; }
+.km .f { position: relative; display: flex; align-items: center; gap: 22px; height: 112px; padding: 0 30px; border-radius: 56px; background: rgba(255,255,255,.1); border: 1.5px solid rgba(255,255,255,.18); text-align: left; }
+.km .av { flex: none; width: 66px; height: 66px; border-radius: 50%; background: linear-gradient(135deg, #7ab8ff, #a78bfa); }
+.km .tx { flex: 1; font: 600 40px Inter, sans-serif; color: #fff; white-space: nowrap; overflow: hidden; }
+.km .cur { display: inline-block; width: 3px; height: 42px; margin-left: 4px; background: #ffd06a; vertical-align: middle; }
+.km .ht { flex: none; font-size: 54px; opacity: 0; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62" data-width="1080" data-height="1920">
+      <canvas id="stage" data-layout-allow-overflow width="1080" height="1920"></canvas>
+      <div id="labels" class="clip" data-start="0" data-duration="62" data-track-index="2"></div>
+      <div id="word" class="clip" data-start="0" data-duration="62" data-track-index="3"></div>
+      <div id="tag" class="line tag clip" data-start="0" data-duration="62" data-track-index="1"><span>4. DEZEMBER 2026</span></div>
+      <div id="cap" class="line capw clip" data-start="2.9" data-duration="59.10" data-track-index="4"><span id="cap-in"></span></div>
+      <div id="hookdim" class="hookdim clip" data-start="0" data-duration="2.9" data-track-index="8"><span></span></div>
+      <div id="hookbig" class="line hookbig clip" data-start="0" data-duration="2.9" data-track-index="7"><span id="hookbig-in">Ein Satellit sucht<br /><span class="y">eine ZWEITE ERDE!</span></span></div>
+      <div id="fk-box" class="clip" data-start="9.6" data-duration="4.6" data-track-index="5"><div id="fk-wrap"><div class="fk-av"><div class="fk-ring"></div></div><div id="fk"><div class="n">Novaro</div><div class="d">Weltraum, einfach erklärt</div><div class="btn" id="fk-btn"><span class="a">Folgen</span><span class="b"><svg class="ck" width="44" height="44" viewBox="0 0 44 44"><path d="M8 23l9 9 19-20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48" stroke-dashoffset="48"/></svg>Gefolgt</span></div><div id="fk-shine"></div></div></div><div id="fk-rip"></div><div id="fk-touch"></div></div>
+      <div id="km0-box" class="km-box clip" data-start="53.8" data-duration="7.5" data-track-index="11"><div id="km0-wrap" class="km-wrap"><div class="km-ic"><div class="km-ring"></div><svg viewBox="0 0 100 100" width="118" height="118"><path d="M14 16 L86 16 Q94 16 94 24 L94 62 Q94 70 86 70 L44 70 L24 88 L28 70 L14 70 Q6 70 6 62 L6 24 Q6 16 14 16 Z" fill="none" stroke="#ffe7a8" stroke-width="6" stroke-linejoin="round"/><circle class="kd" cx="32" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="50" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="68" cy="43" r="6" fill="#ffd06a"/></svg></div><div class="km" id="km0"><div class="q">Welches Thema als Nächstes?</div><div class="s">Schreib es in die Kommentare 👇</div><div class="f"><div class="av"></div><div class="tx"><span id="km0-t" data-full="Wow, so cool!"></span><span class="cur" id="km0-c"></span></div><div class="ht" id="km0-h">❤️</div></div></div></div></div>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="53.52" data-track-index="9" data-volume="1"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="62" data-track-index="10" data-volume="0.3"></audio>
+    </div>
+    <img id="tex-day" src="assets/earth-blue-marble.jpg" style="display:none" alt="" />
+    <img id="tex-night" src="assets/earth-night.jpg" style="display:none" alt="" />
+    <img id="tex-topo" src="assets/earth-topology.png" style="display:none" alt="" />
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.from("#hookbig-in", { opacity: 0, scale: 1.3, duration: 0.35, ease: "power3.out" }, 0);
+      tl.to("#hookbig-in", { scale: 0.7, opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 2.9 - 0.32);
+      tl.to("#hookdim", { opacity: 0, duration: 0.3 }, 2.9 - 0.32);
+
+      tl.fromTo("#fk-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 9.6);
+      tl.fromTo(".fk-ring", { rotation: 0 }, { rotation: 200, duration: 4.6, ease: "none" }, 9.6);
+      tl.fromTo("#fk .n, #fk .d, #fk-btn", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.07, ease: "power3.out" }, 9.799999999999999);
+      tl.fromTo("#fk-touch", { opacity: 0, x: 240, y: 260, scale: 1.3 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, 10.5);
+      tl.to("#fk-touch", { scale: 0.72, duration: 0.14 }, 11.36); tl.to("#fk-touch", { scale: 1, duration: 0.25 }, 11.5);
+      tl.to("#fk-btn", { scale: 0.95, duration: 0.14 }, 11.36); tl.to("#fk-btn", { scale: 1, duration: 0.45, ease: "back.out(3)" }, 11.5);
+      tl.fromTo("#fk-rip", { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 3.2, duration: 0.7, ease: "power2.out", immediateRender: false }, 11.5);
+      tl.to("#fk-btn .a", { opacity: 0, duration: 0.18 }, 11.5); tl.to("#fk-btn .b", { opacity: 1, duration: 0.22 }, 11.55);
+      tl.to("#fk-btn .ck path", { attr: { "stroke-dashoffset": 0 }, duration: 0.45, ease: "power2.out" }, 11.65);
+      tl.fromTo("#fk-shine", { x: 0 }, { x: 1400, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 11.85);
+      tl.to("#fk-touch", { opacity: 0, scale: 0.6, duration: 0.4, ease: "power2.in" }, 12.2);
+      tl.to("#fk-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 13.7);
+
+      tl.fromTo("#km0-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 53.8);
+      tl.fromTo("#km0-wrap .km-ring", { rotation: 0 }, { rotation: 200, duration: 7.5, ease: "none" }, 53.8);
+      tl.fromTo("#km0 .q, #km0 .s, #km0 .f", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.08, ease: "power3.out" }, 54.0);
+      tl.fromTo("#km0-wrap .kd", { y: 0 }, { y: -7, duration: 0.25, stagger: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 54.099999999999994);
+      tl.fromTo({ n: 0 }, { n: 0 }, { n: 13, duration: 0.78, ease: "none", onUpdate: function () { const e = document.getElementById("km0-t"); e.textContent = Array.from(e.dataset.full).slice(0, Math.round(this.targets()[0].n)).join(""); } }, 54.8);
+      tl.fromTo("#km0-c", { opacity: 1 }, { opacity: 0, duration: 0.3, yoyo: true, repeat: 11, ease: "steps(1)" }, 54.4);
+      tl.fromTo("#km0-h", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }, 55.879999999999995);
+      tl.to("#km0-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 60.8);
+      tl.to({}, { duration: 0.01 }, 62 - 0.01);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script type="module">
+      import * as K from "./assets/kino.js";
+      const { THREE, V, lerp, eio, eout, prog, cl, rnd } = K;
+      window.FMT = { W: 1080, H: 1920 };
+      const WORDS = [{"w": "Ein", "s": 0.0, "e": 0.24}, {"w": "Satellit", "s": 0.36, "e": 0.8}, {"w": "sucht", "s": 0.88, "e": 1.08}, {"w": "nach", "s": 1.12, "e": 1.2}, {"w": "einer", "s": 1.28, "e": 1.52}, {"w": "zweiten", "s": 1.6, "e": 2.0}, {"w": "Erde!", "s": 2.08, "e": 2.88}, {"w": "Teile", "s": 2.96, "e": 3.28}, {"w": "das", "s": 3.36, "e": 3.44}, {"w": "Video", "s": 3.56, "e": 3.68}, {"w": "mit", "s": 3.76, "e": 3.84}, {"w": "jemandem,", "s": 3.88, "e": 4.28}, {"w": "der", "s": 4.32, "e": 4.4}, {"w": "das", "s": 4.52, "e": 4.64}, {"w": "nicht", "s": 4.72, "e": 4.96}, {"w": "weiß!", "s": 5.08, "e": 5.601}, {"w": "Er", "s": 5.681, "e": 5.761}, {"w": "heißt", "s": 5.801, "e": 6.081}, {"w": "PLATO", "s": 6.161, "e": 6.721}, {"w": "und", "s": 6.801, "e": 6.961}, {"w": "kommt", "s": 7.041, "e": 7.201}, {"w": "von", "s": 7.281, "e": 7.361}, {"w": "der", "s": 7.441, "e": 7.521}, {"w": "europäischen", "s": 7.721, "e": 8.161}, {"w": "Raumfahrtagentur", "s": 8.241, "e": 9.121}, {"w": "ESA.", "s": 9.281, "e": 10.067}, {"w": "Er", "s": 10.147, "e": 10.227}, {"w": "beobachtet", "s": 10.307, "e": 10.867}, {"w": "Sterne,", "s": 10.947, "e": 11.507}, {"w": "und", "s": 11.587, "e": 11.667}, {"w": "zwar", "s": 11.707, "e": 11.907}, {"w": "über", "s": 12.067, "e": 12.227}, {"w": "lange", "s": 12.307, "e": 12.547}, {"w": "Zeit,", "s": 12.707, "e": 13.267}, {"w": "ganz", "s": 13.347, "e": 13.667}, {"w": "ruhig", "s": 13.747, "e": 14.147}, {"w": "und", "s": 14.267, "e": 14.387}, {"w": "ohne", "s": 14.547, "e": 14.787}, {"w": "Pause.", "s": 14.987, "e": 15.313}, {"w": "Warum?", "s": 15.393, "e": 16.113}, {"w": "Wenn", "s": 16.193, "e": 16.353}, {"w": "ein", "s": 16.433, "e": 16.513}, {"w": "Planet", "s": 16.593, "e": 16.993}, {"w": "vor", "s": 17.073, "e": 17.153}, {"w": "seinem", "s": 17.233, "e": 17.393}, {"w": "Stern", "s": 17.473, "e": 17.793}, {"w": "vorbeizieht,", "s": 17.873, "e": 18.513}, {"w": "wird", "s": 18.593, "e": 18.753}, {"w": "der", "s": 18.793, "e": 18.833}, {"w": "Stern", "s": 18.993, "e": 19.313}, {"w": "für", "s": 19.393, "e": 19.473}, {"w": "einen", "s": 19.58, "e": 19.793}, {"w": "kurzen", "s": 19.873, "e": 20.193}, {"w": "Moment", "s": 20.273, "e": 20.673}, {"w": "ein", "s": 20.793, "e": 20.913}, {"w": "kleines", "s": 20.993, "e": 21.393}, {"w": "bisschen", "s": 21.473, "e": 21.873}, {"w": "dunkler.", "s": 21.913, "e": 22.449}, {"w": "Das", "s": 22.529, "e": 22.609}, {"w": "ist", "s": 22.689, "e": 22.769}, {"w": "wie", "s": 22.849, "e": 23.009}, {"w": "ein", "s": 23.089, "e": 23.169}, {"w": "Schatten", "s": 23.249, "e": 23.569}, {"w": "auf", "s": 23.649, "e": 23.729}, {"w": "einer", "s": 23.769, "e": 23.969}, {"w": "Lampe.", "s": 24.022, "e": 24.689}, {"w": "Diese", "s": 24.769, "e": 25.089}, {"w": "winzige", "s": 25.249, "e": 25.729}, {"w": "Veränderung", "s": 25.809, "e": 26.449}, {"w": "misst", "s": 26.529, "e": 26.769}, {"w": "der", "s": 26.809, "e": 26.849}, {"w": "Satellit.", "s": 26.929, "e": 27.64}, {"w": "Er", "s": 27.72, "e": 27.8}, {"w": "soll", "s": 27.84, "e": 28.04}, {"w": "viele", "s": 28.12, "e": 28.36}, {"w": "Planeten", "s": 28.44, "e": 28.92}, {"w": "finden,", "s": 29.04, "e": 29.48}, {"w": "und", "s": 29.6, "e": 29.72}, {"w": "einige", "s": 29.84, "e": 30.12}, {"w": "davon", "s": 30.2, "e": 30.52}, {"w": "könnten", "s": 30.68, "e": 31.0}, {"w": "der", "s": 31.08, "e": 31.16}, {"w": "Erde", "s": 31.24, "e": 31.48}, {"w": "ähnlich", "s": 31.56, "e": 31.88}, {"w": "sein.", "s": 32.04, "e": 32.256}, {"w": "Er", "s": 32.336, "e": 32.416}, {"w": "fliegt", "s": 32.456, "e": 32.736}, {"w": "zu", "s": 32.776, "e": 32.816}, {"w": "einem", "s": 32.896, "e": 33.136}, {"w": "Punkt", "s": 33.216, "e": 33.376}, {"w": "im", "s": 33.456, "e": 33.536}, {"w": "All,", "s": 33.616, "e": 33.856}, {"w": "der", "s": 33.976, "e": 34.096}, {"w": "L2", "s": 34.176, "e": 34.736}, {"w": "heißt,", "s": 34.896, "e": 35.376}, {"w": "etwa", "s": 35.456, "e": 35.776}, {"w": "anderthalb", "s": 35.936, "e": 36.256}, {"w": "Millionen", "s": 36.336, "e": 36.736}, {"w": "Kilometer", "s": 36.816, "e": 37.296}, {"w": "von", "s": 37.376, "e": 37.456}, {"w": "uns", "s": 37.536, "e": 37.616}, {"w": "entfernt.", "s": 37.696, "e": 38.381}, {"w": "Der", "s": 38.461, "e": 38.541}, {"w": "Start", "s": 38.621, "e": 38.941}, {"w": "ist", "s": 39.021, "e": 39.101}, {"w": "für", "s": 39.181, "e": 39.261}, {"w": "Dezember", "s": 39.381, "e": 39.741}, {"w": "geplant,", "s": 39.821, "e": 40.381}, {"w": "mit", "s": 40.461, "e": 40.541}, {"w": "einer", "s": 40.621, "e": 40.781}, {"w": "Ariane-6-Rakete.", "s": 40.861, "e": 42.272}, {"w": "Stell", "s": 42.397, "e": 42.637}, {"w": "dir", "s": 42.717, "e": 42.877}, {"w": "vor,", "s": 42.957, "e": 43.437}, {"w": "irgendwo", "s": 43.517, "e": 43.997}, {"w": "da", "s": 44.077, "e": 44.157}, {"w": "draußen", "s": 44.277, "e": 44.637}, {"w": "gibt", "s": 44.717, "e": 44.877}, {"w": "es", "s": 44.957, "e": 45.037}, {"w": "eine", "s": 45.117, "e": 45.277}, {"w": "zweite", "s": 45.357, "e": 45.757}, {"w": "Erde", "s": 45.917, "e": 46.237}, {"w": "mit", "s": 46.477, "e": 46.637}, {"w": "Wolken", "s": 46.717, "e": 47.197}, {"w": "und", "s": 47.357, "e": 47.517}, {"w": "vielleicht", "s": 47.597, "e": 47.917}, {"w": "Wasser.", "s": 47.957, "e": 48.477}, {"w": "Wer", "s": 48.637, "e": 48.797}, {"w": "weiß?", "s": 48.877, "e": 49.277}, {"w": "Zu", "s": 49.448, "e": 49.528}, {"w": "welchem", "s": 49.608, "e": 49.848}, {"w": "Thema", "s": 49.928, "e": 50.168}, {"w": "sollen", "s": 50.248, "e": 50.408}, {"w": "wir", "s": 50.488, "e": 50.568}, {"w": "das", "s": 50.648, "e": 50.728}, {"w": "nächste", "s": 50.808, "e": 51.048}, {"w": "Video", "s": 51.128, "e": 51.368}, {"w": "machen?", "s": 51.448, "e": 52.008}, {"w": "Schreib", "s": 52.088, "e": 52.328}, {"w": "es", "s": 52.368, "e": 52.408}, {"w": "in", "s": 52.488, "e": 52.528}, {"w": "die", "s": 52.568, "e": 52.648}, {"w": "Kommentare!", "s": 52.728, "e": 53.528}]; const CHUNKS = [[0.0, 2.88], [2.96, 5.601], [5.681, 10.067], [10.147, 15.313], [15.393, 22.449], [22.529, 27.64], [27.72, 32.256], [32.336, 38.381], [38.461, 42.272], [42.397, 49.277], [49.448, 53.528]];
+      const cap = K.captions(WORDS, CHUNKS, document.getElementById("cap-in"), 2.9, {});
+      const img = (id) => document.getElementById(id);
+      const imgsReady = Promise.all(["tex-day", "tex-night", "tex-topo"].map((id) => { const im = img(id); return im.complete ? Promise.resolve(im) : new Promise((r) => (im.onload = () => r(im))); }));
+      const E = K.setup(document.getElementById("stage"));
+      const cam = E.cam;
+      const TL = new THREE.TextureLoader();
+      const tex = async (f) => { const t = await TL.loadAsync("assets/tex/" + f); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+      // Beschriftungen, die an 3D-Objekten hängen
+      const LB = document.getElementById("labels"), WORD = document.getElementById("word");
+      const labels = [];
+      const label = (html, obj, r, o = {}) => { const d = document.createElement("div"); d.className = "pl"; d.innerHTML = html; LB.appendChild(d); const L = { d, obj, r, t0: o.t0 ?? 0, t1: o.t1 ?? 999, gap: o.gap ?? 40, size: o.size }; if (o.size) d.style.fontSize = o.size + "px"; labels.push(L); return L; };
+      const P = (v) => { const q = v.clone().project(cam); return [(q.x + 1) / 2 * 1080, (1 - q.y) / 2 * 1920]; };
+      const updLabels = (t) => { cam.updateMatrixWorld(true); labels.forEach((L) => { const p = L.obj.getWorldPosition(new THREE.Vector3()); const top = p.clone().add(cam.up.clone().multiplyScalar(L.r)); const [x] = P(p), [, y] = P(top);
+        const a = cl((t - L.t0) / 0.4) * (1 - cl((t - L.t1) / 0.4)); L.d.style.opacity = a; L.d.style.left = x + "px"; L.d.style.top = y - L.gap + "px"; L.d.style.transform = `translate(-50%,-100%) translateY(${(1 - a) * 20}px)`; }); };
+      let lastWord = ""; const word = (h, a) => { if (h !== lastWord) { WORD.innerHTML = h; lastWord = h; } WORD.style.opacity = a; WORD.style.transform = `translateY(${(1 - a) * 30}px)`; };
+      let renderAt = () => {};
+      const ready = imgsReady.then(async ([day, night, topo]) => {
+        // PLATO: Planet zieht vor dem Stern vorbei, Stern wird kurz dunkler
+        const sc = new THREE.Scene();
+        const st = K.stars(sc, 2500, -1, 30000, 1.4); st.material.opacity = 0.5;
+        const sunT = await tex("sun.jpg");
+        const sun = new THREE.Mesh(new THREE.SphereGeometry(80, 128, 96), new THREE.MeshBasicMaterial({ map: sunT, color: new THREE.Color(1.5, 1.1, 0.8), toneMapped: false })); sc.add(sun);
+        const glow = K.sprite(sc, K.glowTex("rgba(255,160,60,.5)"), 300, V(0, 0, -40), 0.9);
+        const EA = K.earth(sc, { day, night, topo }, 9); EA.group.children[EA.group.children.length - 1].scale.setScalar(0.93);
+        EA.U.sun.value.copy(V(0.4, 0.3, 1).normalize());
+        EA.group.position.set(-170, 0, 120);
+        const logo = (f, h = 90) => `<div style="display:inline-block;background:#fff;border-radius:22px;padding:12px 26px;margin-bottom:14px"><img src='assets/logos/${f}' style='height:${h}px;display:block'></div><br>`;
+        const W = [
+          [5.7, 15.0, logo("esa.svg") + "PLATO"],
+          [17.9, 25.0, "Stern wird kurz dunkler"],
+          [27.7, 33.0, "Viele Planeten"],
+          [34.2, 38.4, "L2: 1,5 Mio. km weg"],
+          [38.5, 48.4, "Start: Dezember<br><span style='font:600 44px Inter,sans-serif;color:rgba(255,255,255,.75)'>mit Ariane 6</span>"],
+          [48.6, 53.5, "Zweite Erde?"],
+        ];
+        renderAt = (t) => {
+          E.look([1, 1, 1], [0, 0, 0], 0.12, 0.96); E.grade.uniforms.flash.value = 0;
+          cam.fov = 40; cam.aspect = window.FMT.W / window.FMT.H; cam.updateProjectionMatrix();
+          cam.position.set(0, 0, 420); cam.lookAt(0, 0, 0);
+          EA.group.position.x = lerp(-170, 170, K.eio(K.prog(t, 16.5, 7)));
+          EA.group.visible = t > 16 && t < 24;
+          const bump = Math.exp(-Math.pow((t - 20.3) / 1.3, 2)); const dim = 1 - 0.3 * bump;
+          sun.material.color.setRGB(1.5 * dim, 1.1 * dim, 0.8 * dim);
+          sun.rotation.y = t * 0.02; EA.mesh.rotation.y = t * 0.2; EA.clouds.rotation.y = t * 0.22;
+          E.render(sc, t);
+          let html = "", a = 0;
+          for (const w of W) if (t >= w[0] && t < w[1]) { html = w[2]; a = K.cl(Math.min((t - w[0]) / 0.4, (w[1] - t) / 0.4)); }
+          word(html, a);
+        };
+        renderAt(lastT);
+      });
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {}; window.__hf.buildReady.scene = ready;
+      let lastT = 0;
+      window.addEventListener("hf-seek", (e) => { lastT = e.detail.time; renderAt(lastT); });
+    </script>
+  </body>
+</html>

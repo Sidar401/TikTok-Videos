@@ -1,0 +1,20 @@
+{
+ "gehoert": "Dieser Satellit entscheidet mit, ob es morgen regnet. Teile das Video mit jemandem, der das nicht weiß. Er heißt Metop-SGB1 und fliegt im Auftrag der ESA und der Wetterbehörde EUMETSAT ins All. Er kreist in etwa 800 Kilometern Höhe um die Erde, von Pol zu Pol. Dabei misst er Temperatur, Feuchtigkeit und Wind in der Atmosphäre. Jeden Tag liefert er Daten, die in die Wettervorhersage fließen. Ein einzelner Satellit reicht aber nicht. Er gehört zu einer ganzen Familie von Wettersatelliten. Der Start ist für den 17. Dezember geplant, mit einer Ariane-62-Rakete aus Französisch-Guayana. Wie gut deine Wettervorhersage ist, hängt also auch von Satelliten wie diesem ab. Zu welchem Thema sollen wir das nächste Video machen? Schreib es in die Kommentare.",
+ "abweichungen": [
+  [
+   "replace",
+   "sg b1",
+   "sgb1"
+  ],
+  [
+   "replace",
+   "achthundert",
+   "800"
+  ],
+  [
+   "replace",
+   "siebzehnten",
+   "17"
+  ]
+ ]
+}
