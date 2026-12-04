@@ -6,8 +6,8 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 F = R / "videos/hw-mag-farben/assets/fonts"
 CSS = f"""<style>
-@font-face{{font-family:FR;font-weight:900;src:url(file://{F}/fraunces-latin-900-normal.woff2)}}
-@font-face{{font-family:FR;font-weight:900;font-style:italic;src:url(file://{F}/fraunces-latin-900-italic.woff2)}}
+@font-face{{font-family:FR;font-weight:900;src:url(file://{F}/merriweather-900-normal.woff2)}}
+@font-face{{font-family:FR;font-weight:900;font-style:italic;src:url(file://{F}/merriweather-900-italic.woff2)}}
 @font-face{{font-family:IN;font-weight:900;src:url(file://{F}/InterDisplay-Black.otf)}}
 @font-face{{font-family:IN;font-weight:800;src:url(file://{F}/InterDisplay-ExtraBold.otf)}}
 *{{margin:0;box-sizing:border-box}} body{{width:1080px;height:1920px;position:relative;overflow:hidden;color:#1d1b19;

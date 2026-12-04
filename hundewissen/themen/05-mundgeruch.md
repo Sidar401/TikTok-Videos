@@ -2,12 +2,12 @@
 Bilder: brand/themen/{karotte,apfel,petersilie,joghurt,gurke,sellerie} + vorhandene Posen/fig-*.
 ## Teil 1
 Riecht dein Hund aus dem Maul? Diese Lebensmittel können helfen.
-Hat dein Hund auch manchmal Mundgeruch? Schreib es gleich in die Kommentare.
+Wann riecht dein Hund am stärksten aus dem Maul? Morgens, nach dem Fressen oder immer? Schreib es gleich in die Kommentare.
 Das ist Teil eins. Hier kommen die ersten drei Lebensmittel.
 Woher kommt Mundgeruch? Meist von Bakterien im Zahnbelag.
 Und die meisten Hunde haben schon mit drei Jahren Probleme mit den Zähnen.
 Lebensmittel eins: die Karotte. Sie ist knackig und reibt beim Kauen Belag von den Zähnen.
-Gib sie roh und in großen Stücken. So muss dein Hund richtig kauen.
+Gib sie roh und in großen Stücken. So muss dein Hund richtig kauen. Und Karotten haben kaum Kalorien.
 Lebensmittel zwei: der Apfel. Auch er ist knackig und sorgt für frischeren Atem.
 Aber Achtung: Entferne immer das Kerngehäuse und die Kerne.
 Lebensmittel drei: Petersilie. Sie kann den Atem frischer machen. Gib aber nur wenig, fein gehackt übers Futter.
@@ -24,16 +24,16 @@ Lebensmittel sechs: Staudensellerie. Knackig, kalorienarm und gut für frischere
 Aber: Diese Lebensmittel ersetzen kein Zähneputzen. Putz deinem Hund am besten mehrmals pro Woche die Zähne.
 Riecht dein Hund trotzdem stark aus dem Maul, kann eine Entzündung dahinterstecken.
 Riecht der Atem süßlich oder nach Urin, kann sogar eine Krankheit die Ursache sein. Dann bitte zum Tierarzt.
-Welches Lebensmittel bekommt dein Hund schon? Schreib es in die Kommentare.
+Wie oft putzt du deinem Hund die Zähne pro Woche? Nie, einmal oder jeden Tag? Schreib deine Zahl in die Kommentare.
 Folg uns für mehr Hundewissen.
 Fertig 04.12.: renders/hw-mundgeruch-teil{1,2}.mp4, Thumbnails renders/thumbnails/hw-mundgeruch-teil{1,2}-v{1,2,3}.jpg (Nutzer wählt).
 Szenen-Bilder: brand/aussie/mg-{riecht,karotte,apfel,joghurt,zaehne,kuscheln} (Original brand/themen/original/mundgeruch-szenen.png).
 ## Posting
 ### Teil 1
 Titel: Mundgeruch beim Hund? Diese 3 Lebensmittel helfen 🥕🍎 (Teil 1/2)
-Beschreibung: Karotte, Apfel, Petersilie – so bekommt dein Hund frischeren Atem 🐶 Hat deiner auch manchmal Mundgeruch? Schreib's in die Kommentare 👇 Teil 2 kommt gleich – folg uns! 🐾
+Beschreibung: Karotte, Apfel, Petersilie – so bekommt dein Hund frischeren Atem 🐶 Wann riecht deiner am stärksten – morgens, nach dem Fressen oder immer? Schreib's in die Kommentare 👇 Teil 2 kommt gleich – folg uns! 🐾
 #hundewissen #hundegesundheit #mundgeruch #zahnpflege #hundetipps #hundebesitzer #hundeliebe #hund #fyp
 ### Teil 2
 Titel: 3 weitere Lebensmittel gegen Mundgeruch 🥒 (Teil 2/2)
-Beschreibung: Joghurt, Gurke, Sellerie – und wann Mundgeruch ein Warnzeichen ist ⚠️ Welches bekommt dein Hund schon? 👇
+Beschreibung: Joghurt, Gurke, Sellerie – und wann Mundgeruch ein Warnzeichen ist ⚠️ Wie oft putzt du deinem Hund die Zähne pro Woche? Schreib deine Zahl 👇
 #hundewissen #hundegesundheit #mundgeruch #zahnpflege #hundetipps #tierarzt #hundebesitzer #hund #fyp

@@ -1,8 +1,8 @@
 /* HundeWissenTv – Magazin-Stil (vom Nutzer gewählt 13.11.2026) */
-@font-face { font-family: "FR"; font-weight: 700; src: url("fonts/fraunces-latin-700-normal.woff2"); }
-@font-face { font-family: "FR"; font-weight: 900; src: url("fonts/fraunces-latin-900-normal.woff2"); }
-@font-face { font-family: "FR"; font-weight: 700; font-style: italic; src: url("fonts/fraunces-latin-700-italic.woff2"); }
-@font-face { font-family: "FR"; font-weight: 900; font-style: italic; src: url("fonts/fraunces-latin-900-italic.woff2"); }
+@font-face { font-family: "FR"; font-weight: 700; src: url("fonts/merriweather-900-normal.woff2"); }
+@font-face { font-family: "FR"; font-weight: 900; src: url("fonts/merriweather-900-normal.woff2"); }
+@font-face { font-family: "FR"; font-weight: 700; font-style: italic; src: url("fonts/merriweather-900-italic.woff2"); }
+@font-face { font-family: "FR"; font-weight: 900; font-style: italic; src: url("fonts/merriweather-900-italic.woff2"); }
 @font-face { font-family: "IN"; font-weight: 600; src: url("fonts/Inter-SemiBold.otf"); }
 @font-face { font-family: "IN"; font-weight: 800; src: url("fonts/InterDisplay-ExtraBold.otf"); }
 @font-face { font-family: "IN"; font-weight: 900; src: url("fonts/InterDisplay-Black.otf"); }

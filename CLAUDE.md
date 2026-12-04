@@ -94,6 +94,11 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
    - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
      Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
+   - **Nutzer 04.12.:** Überschrift-Schrift jetzt **Merriweather 900** (statt Fraunces – f/J/3 sahen unschön aus;
+     magazin.css + cover.py umgestellt, Dateien `assets/fonts/merriweather-900-*.woff2`, Quelle `videos/hw-mag-farben/assets/fonts`).
+     **Kommentar-Fragen konkret** mit Auswahl/Zahl (z. B. „Wie oft putzt du deinem Hund die Zähne pro Woche? Nie, einmal
+     oder jeden Tag?“) – nie nur „Schreib es in die Kommentare“. Info-Kästchen **nie an Kopf/Bild kleben**: Bild rechts
+     (`px≈740–760`), Kästchen links (x=60, y≥1000). Vor dem Rendern Standbilder ansehen, `pruefen.js` übersieht das.
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
 3. **HundeFinanzTV**: Geld & Finanzen (faceless, animierte Grafiken) → Skill `/finanz-video`, `kanal.json`, `STIL.md`.
 
