@@ -26,6 +26,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Immer **9:16**. Länge: ab 3.12. **15–17 s** (vorher 25–30 s). Ca. 3 Videos/Tag.
 - Einstiege (3.12., aus vidIQ-Trends): „Zeig das bloß keinem Hundehalter …“, „Jeder Hundehalter braucht das …“.
 - Bilder müssen zur Szene passen (z. B. LED-Geschirr → dunkel/abends, nicht heller Tag). Neue Motive macht der Nutzer per ChatGPT; ich schreibe die Aufträge.
+- Einstiegs-Tipps (4.12.): Negativ-Einstieg testen, Text im Bild anders als die Stimme, erste Zeile der Beschreibung spannend → `shop/ANLEITUNG.md`.
 - **Videos erst bauen, wenn der Nutzer Bescheid sagt.**
 - **Stimme (ab 16.11.): immer die Novaro-Stimme** – ElevenLabs „Dan – Engaging Science Instructor“
   (`BHr135B5EUBtaWheVj8S`, Modell `eleven_v4`). Selbst erzeugen mit `python3 scripts/shop_stimme.py videos/<name> sprechtext.txt`

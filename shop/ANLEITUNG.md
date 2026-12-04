@@ -66,3 +66,9 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 ## Neu 3.12. (vidIQ)
 - Länge **15–17 s**. Einstiege: „Zeig das bloß keinem Hundehalter …“, „Jeder Hundehalter braucht das …“.
 - Motive passend zum Produkt wählen (LED-Geschirr: dunkel/abends statt Tag-Fenster). Neue Motive → ChatGPT-Aufträge für den Nutzer.
+
+## Neu 4.12. (Einstiegs-Tipps, aus ManyChat-Video)
+- **Negativ-Einstieg testen:** Problem/Fehler statt Versprechen, z. B. „Darum sieht dich nachts kein Autofahrer mit deinem Hund!“ (statt „So bist du nachts sicher“).
+- **Text im Bild ≠ Stimme:** Der Einstiegstext im Bild sagt etwas anderes als die Stimme, passt aber dazu (z. B. Stimme: Negativ-Satz, Bild: „Fehler Nr. 1 beim Gassi“).
+- **Beschreibung:** Erste Zeile immer spannend (macht neugierig, kein reiner Produktname).
+- Pro Video mindestens 2 davon: Bild, Stimme, Text im Bild, Beschreibung.
