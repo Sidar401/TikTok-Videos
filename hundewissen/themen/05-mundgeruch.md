@@ -37,3 +37,4 @@ Beschreibung: Karotte, Apfel, Petersilie – so bekommt dein Hund frischeren Ate
 Titel: 3 weitere Lebensmittel gegen Mundgeruch 🥒 (Teil 2/2)
 Beschreibung: Joghurt, Gurke, Sellerie – und wann Mundgeruch ein Warnzeichen ist ⚠️ Wie oft putzt du deinem Hund die Zähne pro Woche? Schreib deine Zahl 👇
 #hundewissen #hundegesundheit #mundgeruch #zahnpflege #hundetipps #tierarzt #hundebesitzer #hund #fyp
+Cover gewählt 04.12.: Teil 1 = v1, Teil 2 = v2 (renders/thumbnails/hw-mundgeruch-teil{1,2}-cover.jpg).
