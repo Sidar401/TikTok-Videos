@@ -1,4 +1,4 @@
-# Video 6: „So hältst du einen alten Hund geistig fit“ – 2 Teile (Skript-Entwurf 04.12., wartet auf OK)
+# Video 6: „So hältst du einen alten Hund geistig fit“ – 2 Teile (Skript-Entwurf 04.12., wartet auf OK) – Bilder: brand/aussie/af-*
 ## Teil 1
 Dein Hund wird älter. Und sein Kopf braucht jetzt genauso Training wie sein Körper.
 Wie alt ist dein Hund? Unter acht, acht bis zwölf oder über zwölf Jahre? Schreib es gleich in die Kommentare.
