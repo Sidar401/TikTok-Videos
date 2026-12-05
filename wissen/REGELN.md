@@ -110,3 +110,7 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - Sobald Video und Thumbnail fertig sind, direkt darunter in der Antwort: **Titel**, **Beschreibung**, **Hashtags** und **angepinnter Kommentar** – ohne Nachfrage.
 - Beschreibung enthält immer: „Planeten-Texturen: Solar System Scope (CC BY 4.0) / NASA“ (NASA, sobald Erd- oder NASA-Texturen genutzt werden).
 - Titel = die Hook (kurz, laut), Kommentar passend zur gesprochenen Frage.
+
+## Longform: KEIN Datum (Nutzer 05.12., AB SOFORT IMMER)
+- Bei Longform-Videos (Quer- und Hochformat, 5 Min.) steht oben im Bild KEIN Datum. In szene.json `"tag": ""`.
+- Das Datum gilt nur für Shorts (60 s).
