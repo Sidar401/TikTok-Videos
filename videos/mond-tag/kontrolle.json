@@ -1,0 +1,25 @@
+{
+ "gehoert": "Ein Tag auf dem Mond dauert so lange wie ein ganzer Monat. Teile das Video mit jemandem, der das nicht weiß. Der Mond dreht sich sehr langsam um sich selbst. Von Sonnenaufgang bis zum nächsten Sonnenaufgang dauert ein Mondtag rund 29 einhalb Erdentage. Das heißt, zwei Wochen lang ist es hell und danach zwei Wochen lang Nacht. Am Tag werden über 120 Grad heiß. Nachts fällt es unter minus anderthalb 100 Grad. Warum so langsam? Der Mond braucht fast genauso lange für eine Drehung um sich selbst wie für eine Runde um die Erde. Deshalb sehen wir von der Erde aus immer die gleiche Seite des Mondes. Zu welchem Thema sollen wir das nächste Video machen? Schreib es in die Kommentare.",
+ "abweichungen": [
+  [
+   "replace",
+   "mond tag",
+   "mondtag"
+  ],
+  [
+   "replace",
+   "neunundzwanzigeinhalb",
+   "29 einhalb"
+  ],
+  [
+   "replace",
+   "hundertzwanzig",
+   "120"
+  ],
+  [
+   "replace",
+   "anderthalbhundert",
+   "anderthalb 100"
+  ]
+ ]
+}

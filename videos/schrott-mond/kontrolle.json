@@ -1,0 +1,25 @@
+{
+ "gehoert": "Vier Tonnen Schrott schlagen auf dem Mond ein. Teile das Video mit jemandem, der das nicht weiß. Es war ein Teil einer SpaceX-Rakete, genauer die Oberstufe einer Falcon 9. Sie startete im Januar 2025 und brachte zwei Mondlandegeräte ins All. Danach ließ sie sich nicht mehr steuern, weil sie ihren Restspriet schon abgelassen hatte. Am 5. August 2026 krachte sie mit rund 8.700 Kilometern pro Stunde auf den Mond. Der Einschlag hinterließ einen Krater von etwa 18 Metern Breite. Nachgewiesen wurde er unter anderem mit einem Teleskop in Chile. Für die Erde besteht keine Gefahr. Es ist erst der zweite Fall dieser Art nach einem chinesischen Teil im Jahr 2022. Zu welchem Thema sollen wir das nächste Video machen? Schreib es in die Kommentare.",
+ "abweichungen": [
+  [
+   "replace",
+   "restsprit",
+   "restspriet"
+  ],
+  [
+   "replace",
+   "fünften",
+   "5"
+  ],
+  [
+   "replace",
+   "achttausendsiebenhundert",
+   "8 700"
+  ],
+  [
+   "replace",
+   "achtzehn",
+   "18"
+  ]
+ ]
+}
