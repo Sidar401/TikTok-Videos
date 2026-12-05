@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HundeFinanzTv Short 06.12.2026: Steuerzinsen verdoppeln sich (0,15 -> 0,3 %/Monat = 1,8 -> 3,6 %/Jahr ab 2027). Bundestag 12.11., Bundesrat 18.12. Quellen: cash-online, ms-aktuell, plpartner, finanz.de."""
+"""HundeFinanzTv Short 05.12.2026: Steuerzinsen verdoppeln sich (0,15 -> 0,3 %/Monat = 1,8 -> 3,6 %/Jahr ab 2027). Bundestag 12.11., Bundesrat 18.12. Quellen: cash-online, ms-aktuell, plpartner, finanz.de."""
 import json
 import sys
 from pathlib import Path
@@ -120,7 +120,7 @@ html, code = ls.szene(hell=False)
 K.SZ.append((T0, T0 + ls.DAUER, html, code, 7))
 K.SFX.extend(ls.sounds(T0))
 K.SZ.append(laufband_szene([("STEUERZINSEN ● 1,8 % → 3,6 %", O), ("AB 01.01.2027", W), ("BUNDESRAT 18.12.", G), ("1.000 € NACHZAHLUNG: 18 € → 36 €", R)], K.dauer, top=1560, farbe=G))
-K.SZ.append((0.0, K.dauer, news_kopf("06.12.2026"), lambda a, d: "", 8))
+K.SZ.append((0.0, K.dauer, news_kopf("05.12.2026"), lambda a, d: "", 8))
 
 if __name__ == "__main__":
     gs.build(HERE, K.SZ, K.SFX)

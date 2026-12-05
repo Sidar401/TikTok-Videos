@@ -1,4 +1,4 @@
-# Steuerzinsen (Mittags-Video So 06.12.2026, am Vorabend gebaut)
+# Steuerzinsen (Mittags-Video Sa 05.12.2026)
 
 **TITEL:** 💸 Das Finanzamt zahlt dir bald 3,6 % Zinsen – und verlangt sie auch
 
