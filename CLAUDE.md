@@ -94,6 +94,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
    - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
      Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
+   - **Gratis-Guide (Nutzer 05.12.):** Nutzer hat kostenlose E-Books/Guides in der Bio (z. B. Bellen). Gibt es einen zum
+     Thema: in Teil 1 + 2 am Ende Satz „…kostenlosen Guide… Link in unserer Bio“ + Szene mit `guide="…"` (Karte oben). Vorher fragen, ob es einen Guide gibt.
    - **Nutzer 05.12. (3):** Kommentar-Fenster jetzt **oben/mittig** (y 760, Banner 1030) – unten war es auf TikTok kaum
      zu sehen (Bedienleiste). Bild rückt währenddessen automatisch kleiner nach unten (`.pw` in magazin.js).
      **Gesperrte Bilder** in `brand/aussie/gesperrt/` (alter flacher Zeichenstil: aengstlich, bellend, liegend, neugierig,

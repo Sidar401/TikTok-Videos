@@ -18,7 +18,7 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
   junger Mann hält Hand hin, Hund schnüffelt; 3 wütender junger Mann mit Zeigefinger, Hund duckt sich; 4 Person mit
   hängenden Schultern, Hund schaut besorgt; 5 Person atmet mit geschlossenen Augen tief durch, Hund entspannt daneben;
   6 Person kniet und spricht freundlich mit Hund, Hund wedelt.
-- Fertig 05.12.: Mental fit Teil 1+2 (renders/hw-mentalfit-teil{1,2}.mp4), Cover gewählt (T1 v2, T2 v1). Nächstes: Bellen (Bilder bl-* fertig, Skript schreiben + OK).
+- Fertig 05.12.: Mental fit Teil 1+2 (renders/hw-mentalfit-teil{1,2}.mp4), Cover gewählt (T1 v2, T2 v1). Fertig 05.12.: Bellen Teil 1+2 (mit Gratis-Guide), Cover v1–v3 – Nutzer wählt.
 - Optional: alte Videos (Schnellfresser, Napf) sagen noch „er“ – Nutzer hat noch nicht entschieden, ob neu.
 
 ## Hinweis Limit

@@ -333,10 +333,39 @@ VIDEOS = {
         dict(h='Lieber <i>oft und kurz.</i>', size=110, pose='themen/stoppuhr', ph=380, px=760, caps=[], infos=[('5–10 <b>Minuten</b> reichen', 60, 1000)]),
         dict(h='Welchen Tipp <i>probierst du?</i>', size=104, pose='fig-mann-daumen', ph=620, caps=[]),
     ],
+    "hw-bellen-teil1": [
+        dict(h='Dein Hund bellt <i>ständig?</i>', size=110, pose='bl-ohren', ph=620, caps=[]),
+        dict(h='Tür, Gassi oder <i>allein?</i>', size=110, pose='fig-frau-denkt', ph=620, caps=[]),
+        dict(h='Teil 1: <i>Mit dem größten Fehler.</i>', size=96, pose='zeigend', ph=580, caps=[]),
+        dict(h='Bellen ist <i>Hundesprache.</i>', size=110, pose='bellt-froh', ph=540, caps=[]),
+        dict(h='Grund 1: <i>Wachsamkeit.</i>', size=110, pose='haustuer', ph=600, caps=[]),
+        dict(h='Grund 2: <i>Langeweile.</i>', size=110, pose='gelangweilt', ph=320, caps=[]),
+        dict(h='Grund 3: <i>Aufmerksamkeit.</i>', size=104, pose='bettelnd', ph=560, caps=[]),
+        dict(h='Grund 4: <i>Angst.</i>', size=116, pose='gewitter', ph=380, caps=[]),
+        dict(h='Der größte Fehler: <i>Schimpfen!</i>', size=100, pose='bl-schimpfen', ph=620, caps=[]),
+        dict(h='Klingt wie <i>Mitbellen.</i>', size=110, pose='bl-schimpfen', ph=560, px=760, caps=[], infos=[('Bellen wird oft <b>lauter</b>', 60, 1000)]),
+        dict(h='Teil 2: <i>So wird dein Hund ruhiger.</i>', size=96, pose='bl-ignorieren', ph=620, caps=[]),
+        dict(h='Mehr Tipps: <i>Gratis-Guide!</i>', size=104, pose='bl-decke', ph=440, caps=[], guide='Kostenloser Guide gegen Bellen!'),
+    ],
+    "hw-bellen-teil2": [
+        dict(h='5 Tipps: <i>Weniger Bellen!</i>', size=110, pose='bl-handzeichen', ph=560, caps=[]),
+        dict(h='Teil 2: <i>Tipp 4 ist der wichtigste.</i>', size=96, pose='zeigend', ph=560, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='fig-paar-lacht', ph=620, caps=[]),
+        dict(h='Tipp 1: <i>Bleib ruhig.</i>', size=110, pose='emo-entspannt', ph=600, caps=[]),
+        dict(h='Tipp 2: <i>Wegdrehen.</i>', size=110, pose='bl-ignorieren', ph=620, caps=[]),
+        dict(h='Tipp 3: <i>Ruhe-Signal.</i>', size=110, pose='bl-handzeichen', ph=560, caps=[]),
+        dict(h='Tipp 4: <i>Ruhe belohnen.</i>', size=110, pose='bl-leckerli', ph=560, caps=[]),
+        dict(h='Tipp 5: <i>Auslastung.</i>', size=110, pose='bl-decke', ph=480, caps=[]),
+        dict(h='Trotzdem viel Gebell? <i>Hundetrainer.</i>', size=100, pose='nachdenken', ph=560, caps=[]),
+        dict(h='Was klappt <i>am besten?</i>', size=110, pose='bl-leckerli', ph=560, caps=[]),
+        dict(h='Alle Tipps: <i>Gratis-Guide!</i>', size=104, pose='bl-decke', ph=440, caps=[], guide='Kostenloser Guide gegen Bellen!'),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-bellen-teil1": ("Bei uns an der Tür!", "WANN BELLT DEINER? <b>KOMMENTIER!</b>"),
+    "hw-bellen-teil2": ("Bei uns: Leckerli!", "WAS KLAPPT? <b>KOMMENTIER!</b>"),
     "hw-mentalfit-teil1": ("Bei uns 5 Minuten", "WIE LANGE? <b>KOMMENTIER!</b>"),
     "hw-mentalfit-teil2": ("Ich probier Tipp 4!", "WELCHER TIPP? <b>KOMMENTIER!</b>"),
     "hw-mundgeruch-teil1": ("Bei uns morgens!", "WANN RIECHT DEINER? <b>KOMMENTIER!</b>"),
@@ -381,6 +410,9 @@ def infos_html(sz):
 
 
 def shopk(sz):
+    if sz.get("guide"):  # Hinweis auf kostenlosen Guide/E-Book in der Bio (Nutzer 05.12.) – oben, nicht in der TikTok-Leiste
+        return (f'<div class="shopk" style="top:780px"><img src="assets/beagle.png" alt="" /><div>📘 {sz["guide"]}'
+                f'<small>👆 Link in unserer Bio</small></div></div>')
     if not sz.get("shop"):
         return ""
     ding = sz["shop"] if isinstance(sz["shop"], str) else "Das"
@@ -530,8 +562,8 @@ def bau(name):
             js.append(f'      show("#k{i}{k}", {ca}, {cb});')
         js.append(f'      up("#h{i}", {a + 0.25}, 0.6);')
         js.append(f'      tl.fromTo("#p{i}", {{ y: 50, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }}, {a + 0.5});')
-        if sz.get("shop"):
-            ts = b - 2.6
+        if sz.get("shop") or sz.get("guide"):
+            ts = a + 1.0 if sz.get("guide") else b - 2.6
             js.append(f'      tl.fromTo("#s{i} .shopk", {{ y: 80, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }}, {ts});')
             pops.append(ts)
         if sz.get("shopbtn"):
