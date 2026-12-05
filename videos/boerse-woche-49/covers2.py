@@ -19,7 +19,7 @@ def aufkleber(datei, x, y, h=64, rot=-6):
 
 cd.speichern(cd.BG_GRUEN + cd.kopf([("DIE BÖRSEN-", None), ("WOCHE", G)], y=270, gr=124) + kreis("frankfurt-skyline.jpg", G)
   + aufkleber("flagge-deutschland.svg", 40, 1010, 64)
-  + cd.neon(1230, "+2 %", G, 240) + cd.neon(1510, "Dax &middot; 25.917", "#fff", 70), OUT + "tiktok.jpg")
+  + cd.neon(1230, "2 %", G, 240) + cd.neon(1510, "Dax &middot; 25.917", "#fff", 70), OUT + "tiktok.jpg")
 cd.speichern(cd.BG + cd.kopf([("USA", None), ("WACKELN", R)], y=270, gr=132) + kreis("nyse.jpg", R)
   + aufkleber("nvidia.svg", 40, 1010, 64)
   + cd.neon(1230, "&minus;8 %", R, 240) + cd.neon(1510, "Nvidia &middot; Nasdaq &minus;2,6 %", "#fff", 62), OUT + "B.jpg")

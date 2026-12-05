@@ -31,7 +31,7 @@ def css(w=1080, h=1920):
 
 def speichern(inhalt, ziel, quer=False):
     w, h = (1920, 1080) if quer else (1080, 1920)
-    html = ("<html><body>" + css(w, h) + netz(w, h) + inhalt +
+    html = ("<html><head><meta charset=\"utf-8\"></head><body>" + css(w, h) + netz(w, h) + inhalt +
             '<div style="position:absolute;inset:0;border:26px solid #DB8622;z-index:20"></div></body></html>')
     d = Path(tempfile.mkdtemp())
     (d / "c.html").write_text(html)
