@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.94,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.94,
    "bg": "hell",
    "titel": "Noch *4 Wochen*|bis Silvester",
    "hund": "gewitter"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.04,
    "bg": "hell",
    "titel": "*Angst*|vor dem Knall",
    "hund": "zittert"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.88,
    "bg": "hell",
    "titel": "Schlecken|*beruhigt*",
    "hund": "leckschale-leckt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.88,
    "bg": "hell",
    "titel": "Joghurt *rein*",
    "hund": "shop/produkte/leckschale/blau-schraeg"

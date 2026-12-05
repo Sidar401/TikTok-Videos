@@ -1,0 +1,20 @@
+{
+ "gehoert": "Sag das bloß keinem Hundehalter. Shampoo rein und die Bürste schäumt von allein. Weiche Borsten massieren. Dein Hund genießt es. Fast 30.000 Mal verkauft und das unter 20 Euro. Tippe unten links auf den Button. Der Badetag kann kommen.",
+ "abweichungen": [
+  [
+   "replace",
+   "zeig",
+   "sag"
+  ],
+  [
+   "replace",
+   "dreißigtausend",
+   "30 000"
+  ],
+  [
+   "replace",
+   "zwanzig",
+   "20"
+  ]
+ ]
+}

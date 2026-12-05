@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.46,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.26,
    "bg": "hell",
    "titel": "Deine|*Schuhe*?",
    "hund": "schuh"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 1.84,
    "bg": "hell",
    "titel": "*Langeweile*",
    "hund": "gelangweilt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.64,
    "bg": "hell",
    "titel": "Rollt|*von allein*",
    "hund": "ball-jagen"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.4,
    "bg": "hell",
    "titel": "Laden|per *USB*",
    "hund": "usb"

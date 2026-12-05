@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.62,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.38,
    "bg": "hell",
    "titel": "Der Ball|für die *Nase*",
    "hund": "shop/produkte/schnueffelball/vorne"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.72,
    "bg": "hell",
    "titel": "*Kopfarbeit*",
    "hund": "schnueffelnd"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.48,
    "bg": "hell",
    "titel": "Leckerli|*verstecken*",
    "hund": "schnueffelball-sucht"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.88,
    "bg": "hell",
    "titel": "*4,6 Sterne*",
    "hund": "erschoepft"
