@@ -1,17 +1,77 @@
 {
  "titel": "Börsenwoche KW 49",
  "saetze": [
-  {"id":"s1","sprechtext":"Alles, was diese Woche an der Börse passiert ist – in 60 Sekunden.","text":"Alles, was diese Woche an der Börse passiert ist – in 60 Sekunden","bild":""},
-  {"id":"s2","sprechtext":"Der Dax steigt um knapp zwei Prozent auf 25.917 Punkte. Die zweite Gewinnwoche in Folge.","text":"Der Dax steigt um knapp 2 % auf 25.917 Punkte. Die zweite Gewinnwoche in Folge","bild":""},
-  {"id":"s3","sprechtext":"Wir zeigen dir jetzt, wer verloren hat und warum am Freitag in den USA alles wackelte.","text":"Wir zeigen dir jetzt, wer verloren hat und warum am Freitag in den USA alles wackelte","bild":""},
-  {"id":"s4","sprechtext":"Nach einem kleinen Minus am Montag lag der Dax vier Tage in Folge im Plus. Airbus sprang am Mittwoch um 6,4 Prozent nach oben.","text":"Nach einem kleinen Minus am Montag lag der Dax vier Tage in Folge im Plus. Airbus sprang am Mittwoch um 6,4 % nach oben","bild":""},
-  {"id":"s5","sprechtext":"Schwach waren VW mit minus 6,7 Prozent, Zalando mit minus 5 Prozent sowie Mercedes und die Commerzbank mit jeweils rund minus 3,8 Prozent.","text":"Schwach waren VW mit −6,7 %, Zalando mit −5 % sowie Mercedes und die Commerzbank mit jeweils rund −3,8 %","bild":""},
-  {"id":"s6","sprechtext":"Am Freitag kamen schwache Jobzahlen aus den USA: 6.000 Stellen weniger. Das dämpfte die Angst vor Zinserhöhungen.","text":"Am Freitag kamen schwache Jobzahlen aus den USA: 6.000 Stellen weniger. Das dämpfte die Angst vor Zinserhöhungen","bild":""},
-  {"id":"s7","sprechtext":"Trotzdem fielen die US-Börsen. Der Nasdaq 100 verlor 2,6 Prozent, weil die Sorgen um künstliche Intelligenz zurück sind.","text":"Trotzdem fielen die US-Börsen. Der Nasdaq 100 verlor 2,6 %, weil die Sorgen um künstliche Intelligenz zurück sind","bild":""},
-  {"id":"s8","sprechtext":"Nvidia stürzte um fast 8 Prozent ab. Bitcoin fiel unter 50.000 Dollar.","text":"Nvidia stürzte um fast 8 % ab. Bitcoin fiel unter 50.000 Dollar","bild":""},
-  {"id":"s9","sprechtext":"Am Mittwoch, dem 9. Dezember, entscheidet die US-Notenbank Fed über die Zinsen.","text":"Am Mittwoch, dem 9. Dezember, entscheidet die US-Notenbank Fed über die Zinsen","bild":""},
-  {"id":"s10","sprechtext":"Merk dir: Der Dax war stark, aber die KI-Sorgen in den USA können auch ihn bewegen.","text":"Merk dir: Der Dax war stark, aber die KI-Sorgen in den USA können auch ihn bewegen","bild":""},
-  {"id":"s11","sprechtext":"Teile das Video mit deinen Freunden und folge uns, wir bringen jeden Tag neue Geld-Tipps!","text":"Teile das Video mit deinen Freunden und folge uns, wir bringen jeden Tag neue Geld-Tipps","bild":""},
-  {"id":"s12","sprechtext":"Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung.","text":"Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung","bild":""}
+  {
+   "id": "s1",
+   "sprechtext": "Alles, was diese Woche an der Börse passiert ist – in 60 Sekunden.",
+   "text": "Alles, was diese Woche an der Börse passiert ist – in 60 Sekunden",
+   "bild": ""
+  },
+  {
+   "id": "s2",
+   "sprechtext": "Der Dax steigt um knapp zwei Prozent auf 25.917 Punkte. Die zweite Gewinnwoche in Folge.",
+   "text": "Der Dax steigt um knapp 2 % auf 25.917 Punkte. Die zweite Gewinnwoche in Folge",
+   "bild": ""
+  },
+  {
+   "id": "s3",
+   "sprechtext": "Wir zeigen dir jetzt, wer verloren hat und warum am Freitag in den USA alles wackelte.",
+   "text": "Wir zeigen dir jetzt, wer verloren hat und warum am Freitag in den USA alles wackelte",
+   "bild": ""
+  },
+  {
+   "id": "s4",
+   "sprechtext": "Nach einem kleinen Minus am Montag lag der Dax vier Tage in Folge im Plus.",
+   "text": "Nach einem kleinen Minus am Montag lag der Dax vier Tage in Folge im Plus",
+   "bild": ""
+  },
+  {
+   "id": "s5",
+   "sprechtext": "Schwach waren VW mit minus 6,7 Prozent, Zalando mit minus 5 Prozent sowie Mercedes und die Commerzbank mit jeweils rund minus 3,8 Prozent.",
+   "text": "Schwach waren VW mit −6,7 %, Zalando mit −5 % sowie Mercedes und die Commerzbank mit jeweils rund −3,8 %",
+   "bild": ""
+  },
+  {
+   "id": "s6",
+   "sprechtext": "Am Freitag kamen schwache Jobzahlen aus den USA: 6.000 Stellen weniger. Das dämpfte die Angst vor Zinserhöhungen.",
+   "text": "Am Freitag kamen schwache Jobzahlen aus den USA: 6.000 Stellen weniger. Das dämpfte die Angst vor Zinserhöhungen",
+   "bild": ""
+  },
+  {
+   "id": "s7",
+   "sprechtext": "Trotzdem fielen die US-Börsen. Der Nasdaq 100 verlor 2,6 Prozent, weil die Sorgen um künstliche Intelligenz zurück sind.",
+   "text": "Trotzdem fielen die US-Börsen. Der Nasdaq 100 verlor 2,6 %, weil die Sorgen um künstliche Intelligenz zurück sind",
+   "bild": ""
+  },
+  {
+   "id": "s8",
+   "sprechtext": "Nvidia stürzte um fast 8 Prozent ab.",
+   "text": "Nvidia stürzte um fast 8 % ab",
+   "bild": ""
+  },
+  {
+   "id": "s9",
+   "sprechtext": "Am Mittwoch, dem 9. Dezember, entscheidet die US-Notenbank Fed über die Zinsen.",
+   "text": "Am Mittwoch, dem 9. Dezember, entscheidet die US-Notenbank Fed über die Zinsen",
+   "bild": ""
+  },
+  {
+   "id": "s10",
+   "sprechtext": "Merk dir: Der Dax war stark, aber die KI-Sorgen in den USA können auch ihn bewegen.",
+   "text": "Merk dir: Der Dax war stark, aber die KI-Sorgen in den USA können auch ihn bewegen",
+   "bild": ""
+  },
+  {
+   "id": "s11",
+   "sprechtext": "Teile das Video mit deinen Freunden und folge uns, wir bringen jeden Tag neue Geld-Tipps!",
+   "text": "Teile das Video mit deinen Freunden und folge uns, wir bringen jeden Tag neue Geld-Tipps",
+   "bild": ""
+  },
+  {
+   "id": "s12",
+   "sprechtext": "Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung.",
+   "text": "Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung",
+   "bild": ""
+  }
  ]
 }
