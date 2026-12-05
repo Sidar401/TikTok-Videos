@@ -501,6 +501,12 @@ HTML = """<!doctype html>
 """
 
 
+def ohne_punkt(h):
+    """Nutzer 05.12.: Überschriften ohne Schluss-Punkt („Grund 3: Aufmerksamkeit“). ? und ! bleiben."""
+    import re
+    return re.sub(r"\.(\s*</i>)?\s*$", lambda m: m.group(1) or "", h)
+
+
 def bildpfad(n):
     return ROOT / "brand" / (f"{n}.png" if "/" in n else f"aussie/{n}.png")
 
@@ -550,7 +556,7 @@ def bau(name):
             bw0, bh0 = Image.open(bildpfad(bn)).size; bw = round(bw0 * bh / bh0)
             mehr += f'<img class="pose x" src="{img(bn)}" style="left:{bx - bw / 2:.0f}px;top:{by}px;width:{bw}px" alt="" />'
         scenes.append(f'''      <div id="s{i}" class="scene">
-        <div id="h{i}" class="h" style="top: 470px; font-size: {sz["size"]}px">{sz["h"]}</div>
+        <div id="h{i}" class="h" style="top: 470px; font-size: {sz["size"]}px">{ohne_punkt(sz["h"])}</div>
         <div class="pw" style="position:absolute;inset:0;transform:translateY({0 if UNTERTITEL else 100}px)">
         <div class="shadow" style="left:{cx - pw * 0.42:.0f}px;top:1378px;width:{pw * 0.84:.0f}px"></div>
         <img id="p{i}" class="pose" src="{img(sz["pose"])}" style="left:{cx - pw / 2:.0f}px;top:{top}px;width:{pw}px" alt="" />
