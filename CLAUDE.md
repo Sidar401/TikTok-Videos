@@ -94,6 +94,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
    - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
      Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
+   - **Nutzer 05.12. (2): KEINE Shop-Produkte/Shop-Hinweise mehr** in diesem Kanal, bis der Nutzer Bescheid gibt (Shop-Regeln oben ruhen).
    - **Nutzer 05.12.:** Nur **1 ChatGPT-Code (6 Motive) pro Thema** (Nutzer hat 3 Bilder/Tag, einer geht an den Shop) – Frau+Mann in einem Code, Rest aus vorhandenen Bildern.
    - **Nutzer 04.12.:** Überschrift-Schrift jetzt **Merriweather 900** (statt Fraunces – f/J/3 sahen unschön aus;
      magazin.css + cover.py umgestellt, Dateien `assets/fonts/merriweather-900-*.woff2`, Quelle `videos/hw-mag-farben/assets/fonts`).

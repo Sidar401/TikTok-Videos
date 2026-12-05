@@ -308,10 +308,37 @@ VIDEOS = {
         dict(h='Süßlich oder Urin? <i>Zum Tierarzt.</i>', size=96, pose='themen/tierarzt-koffer', ph=420, caps=[]),
         dict(h='Wie oft putzt du <i>pro Woche?</i>', size=104, pose='mg-zaehne', ph=600, caps=[]),
     ],
+    "hw-mentalfit-teil1": [
+        dict(h='Kommt dein Hund <i>nie zur Ruhe?</i>', size=100, pose='af-verwirrt', ph=600, caps=[]),
+        dict(h='Wie lange <i>Kopfarbeit</i> am Tag?', size=104, pose='fig-frau-denkt', ph=620, caps=[]),
+        dict(h='Teil 1: <i>Warum Kopfarbeit zählt.</i>', size=96, pose='zeigend', ph=580, caps=[]),
+        dict(h='Schnüffeln, denken, <i>Aufgaben lösen.</i>', size=96, pose='schnueffelnd', ph=480, caps=[]),
+        dict(h='Zeichen 1: <i>Unruhig.</i>', size=110, pose='rennend', ph=460, caps=[]),
+        dict(h='Zeichen 2: <i>Zerkaut & buddelt.</i>', size=100, pose='buddeln', ph=480, caps=[]),
+        dict(h='Zeichen 3: <i>Bellt viel.</i>', size=110, pose='bellend', ph=540, caps=[]),
+        dict(h='Oft steckt <i>Langeweile</i> dahinter.', size=100, pose='gelangweilt', ph=320, caps=[]),
+        dict(h='Kopfarbeit <i>macht müde.</i>', size=110, pose='af-becher', ph=440, px=760, caps=[], infos=[('15 Min. Suchen', 60, 1000), ('≈ langer <b>Spaziergang</b>', 60, 1150)]),
+        dict(h='Zum Beispiel: <i>Futterball.</i>', size=104, pose='themen/futterball', ph=400, px=760, caps=[], infos=[('Futter selbst <b>herausholen</b>', 60, 1000)]),
+        dict(h='Ausgelastet = <i>entspannt.</i>', size=104, pose='bl-decke', ph=480, caps=[]),
+    ],
+    "hw-mentalfit-teil2": [
+        dict(h='5 Tipps: <i>Mental fit!</i>', size=110, pose='af-sitz', ph=620, caps=[]),
+        dict(h='Teil 2: <i>Tipp 5 vergessen die meisten.</i>', size=92, pose='zeigend', ph=560, caps=[]),
+        dict(h='Schick das Video <i>weiter!</i>', size=110, pose='fig-paar-lacht', ph=620, caps=[]),
+        dict(h='Tipp 1: <i>Neue Wege.</i>', size=110, pose='af-gassi', ph=600, caps=[]),
+        dict(h='Tipp 2: <i>Schnüffeln lassen.</i>', size=104, pose='schnueffelteppich-frisst', ph=480, caps=[]),
+        dict(h='Tipp 3: <i>Neuer Trick.</i>', size=110, pose='af-pfote', ph=560, caps=[]),
+        dict(h='Tipp 4: <i>Ratespiele.</i>', size=110, pose='af-faeuste', ph=580, caps=[]),
+        dict(h='Tipp 5: <i>Ruhe & Schlaf.</i>', size=110, pose='schlafend', ph=380, caps=[]),
+        dict(h='Lieber <i>oft und kurz.</i>', size=110, pose='themen/stoppuhr', ph=380, px=760, caps=[], infos=[('5–10 <b>Minuten</b> reichen', 60, 1000)]),
+        dict(h='Welchen Tipp <i>probierst du?</i>', size=104, pose='fig-mann-daumen', ph=620, caps=[]),
+    ],
 }
 
 # Kommentar-Aufruf am Ende der letzten Szene: (getippter Text, Banner)
 KOMMENTAR = {
+    "hw-mentalfit-teil1": ("Bei uns 5 Minuten", "WIE LANGE? <b>KOMMENTIER!</b>"),
+    "hw-mentalfit-teil2": ("Ich probier Tipp 4!", "WELCHER TIPP? <b>KOMMENTIER!</b>"),
     "hw-mundgeruch-teil1": ("Bei uns morgens!", "WANN RIECHT DEINER? <b>KOMMENTIER!</b>"),
     "hw-mundgeruch-teil2": ("Bei uns 2× pro Woche", "WIE OFT PUTZT DU? <b>KOMMENTIER!</b>"),
     "hw-trinken-teil1": ("Meiner trinkt 1 Liter!", "WIE VIEL TRINKT DEINER? <b>KOMMENTIER!</b>"),
