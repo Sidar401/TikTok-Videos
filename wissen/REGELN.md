@@ -105,3 +105,8 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - Weniger selbstgebastelte Formen; wenn nötig, Kamera so, dass echte Erde/Planeten das Bild füllen.
 - Komprimieren ohne `hqdn3d` (schärfer), `-b:v 6.5M`.
 - Falls der Nutzer die neuen Videos nicht mag: zurück zum alten Stil.
+
+## Pro fertigem Video automatisch (Nutzer 05.12.) – AB SOFORT IMMER
+- Sobald Video und Thumbnail fertig sind, direkt darunter in der Antwort: **Titel**, **Beschreibung**, **Hashtags** und **angepinnter Kommentar** – ohne Nachfrage.
+- Beschreibung enthält immer: „Planeten-Texturen: Solar System Scope (CC BY 4.0) / NASA“ (NASA, sobald Erd- oder NASA-Texturen genutzt werden).
+- Titel = die Hook (kurz, laut), Kommentar passend zur gesprochenen Frage.
