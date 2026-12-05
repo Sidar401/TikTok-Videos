@@ -43,6 +43,9 @@ const kommentar = (a, n) => {
   tl.to("#co-z", { scale: 0.82, duration: 0.08, yoyo: true, repeat: 1 }, k);
   tl.to("#co-btn", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, k);
   tl.to(["#co", "#co-bn", "#co-z"], { opacity: 0, duration: 0.3 }, k + 0.9);
+  // Bild rückt während des Aufrufs kleiner nach unten, damit nichts verdeckt wird (Nutzer 05.12.)
+  tl.to(".pw", { y: 230, scale: 0.7, transformOrigin: "540px 1500px", duration: 0.4, ease: "power2.out" }, a);
+  tl.to(".pw", { y: 100, scale: 1, duration: 0.4, ease: "power2.inOut" }, k + 0.9);
 };
 // Logo-Intro (3 s): Logo knallt in die Mitte, rutscht nach links, Name fährt rein, darunter 3 Begriffe.
 const logoIntro = (a, d = 3) => {

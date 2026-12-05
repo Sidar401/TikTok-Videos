@@ -35,3 +35,4 @@ Beschreibung: Vielleicht fehlt nicht Bewegung, sondern Kopfarbeit 🧩 Wie lange
 Titel: 5 Tipps: So hältst du deinen Hund mental fit 🧠 (Teil 2/2)
 Beschreibung: Neue Wege, Schnüffeln, Ratespiele … Tipp 5 vergessen die meisten 😮 Welchen probierst du heute aus – 1, 2, 3, 4 oder 5? Schreib deine Zahl 👇
 #hundewissen #hundetraining #auslastung #kopfarbeit #schnüffelteppich #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt 05.12.: Teil 1 = v2, Teil 2 = v1 (…-cover.jpg).

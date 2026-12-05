@@ -519,7 +519,7 @@ def bau(name):
             mehr += f'<img class="pose x" src="{img(bn)}" style="left:{bx - bw / 2:.0f}px;top:{by}px;width:{bw}px" alt="" />'
         scenes.append(f'''      <div id="s{i}" class="scene">
         <div id="h{i}" class="h" style="top: 470px; font-size: {sz["size"]}px">{sz["h"]}</div>
-        <div style="position:absolute;inset:0;transform:translateY({0 if UNTERTITEL else 100}px)">
+        <div class="pw" style="position:absolute;inset:0;transform:translateY({0 if UNTERTITEL else 100}px)">
         <div class="shadow" style="left:{cx - pw * 0.42:.0f}px;top:1378px;width:{pw * 0.84:.0f}px"></div>
         <img id="p{i}" class="pose" src="{img(sz["pose"])}" style="left:{cx - pw / 2:.0f}px;top:{top}px;width:{pw}px" alt="" />
         <div id="x{i}">{sz.get("extra", "")}{mehr}</div>{infos_html(sz)}</div>{src}{shopk(sz)}{SHOP if sz.get("shopbtn") else ""}
