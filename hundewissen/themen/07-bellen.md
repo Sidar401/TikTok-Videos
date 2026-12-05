@@ -37,3 +37,4 @@ Beschreibung: 4 Gründe fürs Bellen – und der größte Fehler, den fast alle 
 Titel: 5 Tipps gegen ständiges Bellen 🤫🐶 (Teil 2/2)
 Beschreibung: Tipp 4 ist der wichtigste 👀 Was klappt bei deinem Hund am besten – wegdrehen, Handzeichen oder Leckerli? 👇 📘 Alle Tipps im kostenlosen Guide – Link in der Bio!
 #hundewissen #hundeerziehung #bellen #hundetraining #hundeverhalten #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt 05.12.: Teil 1 = v1, Teil 2 = v1.
