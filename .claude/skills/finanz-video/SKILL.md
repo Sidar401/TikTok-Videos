@@ -296,6 +296,7 @@ Longform (≈ 30 s, 5–6 Sätze):
    („Und der dritte Punkt ist der, den fast alle übersehen.“ / „Am Ende zeigen wir dir, was du jetzt tun kannst.“) – muss im Video eingelöst werden.
 5. **CTA** (Kommentar-Aussage ODER Teilen, kurz).
 6. **Überleitung zum Logo:** kurzer Schlag-Satz („Schauen wir uns das genau an.“) → Logo-Intro.
+   **PFLICHT ab 05.12. (Nutzer):** der Satz vor dem Intro kündigt an, was jetzt kommt („Wir zeigen dir jetzt, was sich ändert und was du tun kannst.“), sonst denken Zuschauer beim Logo „Video zu Ende“. Gilt für alle neuen Videos (auch Börsenrückblick).
 Short (≈ 15 s, 3 Sätze): Hook → worum + warum es dich betrifft → offene Schleife; danach Logo, der CTA kommt direkt nach dem Logo.
 Im Chat beim Skript kurz markieren, wo das Logo-Intro sitzt.
 
