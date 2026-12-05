@@ -31,6 +31,6 @@ Noch fehlt: Shop-Screenshots mit Preis/Sternen/Verkäufen für Pflegeset, Snack-
 | Futter-Puzzle | `puzzle/rosa-zu`, `rosa-offen`, `blau-offen`, `rosa-seite`, `nah-schieber`, `futter` |
 
 **Staubsauger – Bilder (Nutzer 30.11.: Gerät muss KOMPLETT zu sehen sein):**
-- ✅ komplett: `staubsauger/seite-licht` (Hauptbild), `blasen`, `zubehoer` (Shop-Fotos schneiden das Gerät selbst ab → nicht nutzen; für Farben Grün/Blau fehlt noch ein ChatGPT-Bild)
+- ✅ komplett (5.12.): `staubsauger/groesse` (Hauptbild), `schwarz-ganz`, `gruen-ganz`, `blau-ganz`, `farben` · ❌ `seite-licht` (Griff unten abgeschnitten) · älter: , `blasen`, `zubehoer` (Shop-Fotos schneiden das Gerät selbst ab → nicht nutzen; für Farben Grün/Blau fehlt noch ein ChatGPT-Bild)
 - ❌ nicht nehmen (abgeschnitten): `staubsauger/seite`, `nah-hinten`, `filter-wasser`
 - Allgemein: Produktbilder immer vorher prüfen – nur ganze Produkte zeigen.
