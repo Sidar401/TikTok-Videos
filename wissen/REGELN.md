@@ -114,3 +114,7 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 ## Longform: KEIN Datum (Nutzer 05.12., AB SOFORT IMMER)
 - Bei Longform-Videos (Quer- und Hochformat, 5 Min.) steht oben im Bild KEIN Datum. In szene.json `"tag": ""`.
 - Das Datum gilt nur für Shorts (60 s).
+
+## KEIN Datum oben im Bild – für ALLE Videos (Nutzer 05.12., AB SOFORT NIE WIEDER)
+- Oben im Bild steht nie ein Datum. In szene.json immer `"tag": ""`.
+- Der Veröffentlichungstag steht nur in der Planung, nicht im Video.
