@@ -1,0 +1,45 @@
+{
+ "name": "shop-s3-staubsauger",
+ "produkt": {
+  "bild": "shop/produkte/staubsauger/seite-licht.png",
+  "preis": "",
+  "sterne": "4,2",
+  "verkauft": "21.400× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Haare|*überall*?",
+   "hund": "haare-sofa"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Auto, Sofa,|*Kofferraum*",
+   "hund": "shop/produkte/staubsauger/seite-licht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Klein,|aber *stark*",
+   "hund": "shop/produkte/staubsauger/zubehoer"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*21.400×*|verkauft",
+   "hund": "stolz"
+  }
+ ],
+ "stimme": true
+}

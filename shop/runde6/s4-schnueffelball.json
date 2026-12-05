@@ -1,0 +1,45 @@
+{
+ "name": "shop-s4-schnueffelball",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelball/vorne.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "21.700× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Der Ball|für die *Nase*",
+   "hund": "shop/produkte/schnueffelball/vorne"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Kopfarbeit*",
+   "hund": "schnueffelnd"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Leckerli|*verstecken*",
+   "hund": "schnueffelball-sucht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*4,6 Sterne*",
+   "hund": "erschoepft"
+  }
+ ],
+ "stimme": true
+}

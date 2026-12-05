@@ -1,0 +1,45 @@
+{
+ "name": "shop-s10-rollball",
+ "produkt": {
+  "bild": "shop/produkte/rollball/vorne.png",
+  "preis": "",
+  "sterne": "4,0",
+  "verkauft": "12.800× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Deine|*Schuhe*?",
+   "hund": "schuh"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Langeweile*",
+   "hund": "gelangweilt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Rollt|*von allein*",
+   "hund": "ball-jagen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Laden|per *USB*",
+   "hund": "usb"
+  }
+ ],
+ "stimme": true
+}

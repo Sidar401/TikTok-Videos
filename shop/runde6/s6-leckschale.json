@@ -1,0 +1,45 @@
+{
+ "name": "shop-s6-leckschale",
+ "produkt": {
+  "bild": "shop/produkte/leckschale/blau-vorne.png",
+  "preis": "",
+  "sterne": "4,3",
+  "verkauft": "2.677× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Noch *4 Wochen*|bis Silvester",
+   "hund": "gewitter"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Angst*|vor dem Knall",
+   "hund": "zittert"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Schlecken|*beruhigt*",
+   "hund": "leckschale-leckt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Joghurt *rein*",
+   "hund": "shop/produkte/leckschale/blau-schraeg"
+  }
+ ],
+ "stimme": true
+}

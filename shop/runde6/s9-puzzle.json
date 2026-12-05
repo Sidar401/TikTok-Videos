@@ -1,0 +1,45 @@
+{
+ "name": "shop-s9-puzzle",
+ "produkt": {
+  "bild": "shop/produkte/puzzle/rosa-zu.png",
+  "preis": "",
+  "sterne": "4,4",
+  "verkauft": "1.335× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Für *schlaue*|Hunde",
+   "hund": "nachdenken"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Erst|*knobeln*",
+   "hund": "shop/produkte/puzzle/nah-schieber"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Kopf *müde*,|Hund zufrieden",
+   "hund": "puzzle-pfote"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Unter|*20 Euro*",
+   "hund": "shop/produkte/puzzle/rosa-offen"
+  }
+ ],
+ "stimme": true
+}

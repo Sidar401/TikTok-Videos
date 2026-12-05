@@ -1,0 +1,45 @@
+{
+ "name": "shop-s1-pflegeset",
+ "produkt": {
+  "bild": "shop/produkte/pflegeset/geraet.png",
+  "preis": "",
+  "sterne": "4,8",
+  "verkauft": "7.488× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 5.3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.86,
+   "bg": "hell",
+   "titel": "Dein *Sofa*|nach dem Bürsten",
+   "hund": "haare-sofa"
+  },
+  {
+   "typ": "titel",
+   "dur": 4.32,
+   "bg": "hell",
+   "titel": "*Alles*|in einem",
+   "hund": "shop/produkte/pflegeset/geraet"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.16,
+   "bg": "hell",
+   "titel": "Haare|*direkt weg*",
+   "hund": "pflegeset-liegt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.44,
+   "bg": "hell",
+   "titel": "*4,8 Sterne*",
+   "hund": "shop/produkte/pflegeset/behaelter-haare"
+  }
+ ],
+ "stimme": true
+}
