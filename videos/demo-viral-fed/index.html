@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="31.71" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="2.373" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="h-fed" style="position:absolute;left:340px;top:450px;width:400px;height:190px;padding:27px 32px;border-radius:34px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/fed.png" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="h1" class="t " style="top:700px;font-size:130px"><span class="box">ZINSEN ▲</span></div><div id="h-h" class="hand" style="position:absolute;left:540px;top:940px;font-size:80px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">schon am Mittwoch!</div><div id="tk" style="position:absolute;left:0;top:1190px;width:1080px;height:86px;background:#0b0d0ef0;border-top:3px solid #ff4d4d66;border-bottom:3px solid #ff4d4d66;overflow:hidden;z-index:4"><div id="tk-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:44px"><span style="margin:0 34px;color:#ff8a1f">FED</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ffd54a">9. DEZEMBER</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#fff">3,75–4 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff4d4d">▲ +0,25</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">ZINSEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">FED</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ffd54a">9. DEZEMBER</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#fff">3,75–4 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff4d4d">▲ +0,25</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">ZINSEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">FED</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ffd54a">9. DEZEMBER</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#fff">3,75–4 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff4d4d">▲ +0,25</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">ZINSEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">FED</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ffd54a">9. DEZEMBER</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#fff">3,75–4 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff4d4d">▲ +0,25</span><span style="color:#ff8a1f">●</span><span style="margin:0 34px;color:#ff8a1f">ZINSEN</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="2.373" data-duration="2.079" data-track-index="1"><div id="z1-i" class="inner"><div id="k2" style="position:absolute;left:380px;top:470px;width:320px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 0 60px #ff4d4d66, 0 30px 50px #000;z-index:3;text-align:center"><div style="background:#ff4d4d;color:#fff;font-weight:900;font-size:54px;padding:12px 0">DEZ</div><div style="font-weight:900;font-size:160px;color:#111;line-height:1.1;padding:0px 0 14px">9<div class="mono" style="font-size:29px;color:#555;margin-top:4px">Fed-Sitzung</div></div></div><div id="k2s" style="position:absolute;left:150px;top:920px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:78px;letter-spacing:4px;white-space:nowrap;transform:rotate(-8deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">ENTSCHEIDUNG</div><div id="k2h" class="hand" style="position:absolute;left:540px;top:1110px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">14 Uhr US-Zeit</div></div></div>
+      <div id="z2" class="scene clip" data-start="4.452" data-duration="6.93" data-track-index="1"><div id="z2-i" class="inner"><div id="z-k" style="position:absolute;left:90px;top:440px;width:900px;height:800px;border-radius:30px;background-color:#14181bee;background-image:linear-gradient(#ffffff10 1px, transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px),linear-gradient(#ffffff06 1px, transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;border:3px solid #ff8a1f66;box-shadow:0 0 60px #ff8a1f33, 0 30px 60px #000;z-index:2"><div style="position:absolute;left:36px;top:26px;font-weight:900;font-size:40px;color:#fff">Leitzins USA</div><div class="mono" style="position:absolute;left:36px;top:80px;font-size:26px;color:#8a949c">Zielspanne</div></div><div id="z-s" style="position:absolute;left:170px;top:740px;width:740px;height:30px;border-radius:15px;background:#ffffff1a;z-index:3"><div id="z-s-f" style="position:absolute;left:162.8px;width:414.40000000000003px;top:0;height:30px;border-radius:15px;background:#ff8a1f;box-shadow:0 0 40px #ff8a1f;transform-origin:0 50%"></div><div id="z-s-a" style="position:absolute;left:136.8px;top:-11px;width:52px;height:52px;border-radius:50%;background:#fff;border:7px solid #ff8a1f"></div><div id="z-s-b" style="position:absolute;left:551.2px;top:-11px;width:52px;height:52px;border-radius:50%;background:#fff;border:7px solid #ff8a1f"></div><div class="mono" style="position:absolute;left:12.800000000000011px;width:300px;top:60px;text-align:center;font-size:56px;color:#fff">3,75 %</div><div class="mono" style="position:absolute;left:427.20000000000005px;width:300px;top:60px;text-align:center;font-size:56px;color:#fff">4 %</div></div><div id="z-z" class="t glow-o" style="top:900px;font-size:120px">3,75 – 4 %</div><svg id="z-pf" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:4;pointer-events:none"><path id="z-pf-p" d="M640 1010 Q645 837 800 760" fill="none" stroke="#ffd54a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/><path id="z-pf-k" d="M781 788 L800 760 L766 759" fill="none" stroke="#ffd54a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg><div id="z-p" class="t glow-r" style="top:1060px;font-size:150px">+ 0,25</div><div id="z-h" class="hand" style="position:absolute;left:540px;top:1210px;font-size:52px;color:#ffd54a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Märkte rechnen damit</div></div></div>
+      <div id="z3" class="scene clip" data-start="11.382" data-duration="1.867" data-track-index="1"><div id="z3-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der einen Kredit hat!</div></div></div>
+      <div id="z4" class="scene clip" data-start="13.249" data-duration="4.364" data-track-index="1"><div id="z4-i" class="inner"><div id="n-k" style="position:absolute;left:90px;top:440px;width:900px;height:800px;border-radius:30px;background-color:#14181bee;background-image:linear-gradient(#ffffff10 1px, transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px),linear-gradient(#ffffff06 1px, transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;border:3px solid #ff8a1f66;box-shadow:0 0 60px #ff8a1f33, 0 30px 60px #000;z-index:2"><div style="position:absolute;left:36px;top:26px;font-weight:900;font-size:40px;color:#fff">Leitzins USA</div><div class="mono" style="position:absolute;left:36px;top:80px;font-size:26px;color:#8a949c">danach</div></div><div id="n-s" style="position:absolute;left:170px;top:740px;width:740px;height:30px;border-radius:15px;background:#ffffff1a;z-index:3"><div id="n-s-f" style="position:absolute;left:333.0px;width:259.0px;top:0;height:30px;border-radius:15px;background:#ff4d4d;box-shadow:0 0 40px #ff4d4d;transform-origin:0 50%"></div><div id="n-s-a" style="position:absolute;left:307.0px;top:-11px;width:52px;height:52px;border-radius:50%;background:#fff;border:7px solid #ff4d4d"></div><div id="n-s-b" style="position:absolute;left:566.0px;top:-11px;width:52px;height:52px;border-radius:50%;background:#fff;border:7px solid #ff4d4d"></div><div class="mono" style="position:absolute;left:183.0px;width:300px;top:60px;text-align:center;font-size:56px;color:#fff">4 %</div><div class="mono" style="position:absolute;left:442.0px;width:300px;top:60px;text-align:center;font-size:56px;color:#fff">4,25 %</div></div><div id="n-z" class="t glow-r" style="top:900px;font-size:130px">4 – 4,25 %</div><div id="n-h" class="hand" style="position:absolute;left:540px;top:1100px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">ein Schritt nach oben</div><svg id="n-kr" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:5;pointer-events:none"><path id="n-kr-p" d="M299 887 L338 881 L380 876 L423 873 L468 870 L514 868 L560 868 L606 869 L650 872 L691 876 L728 882 L762 888 L793 895 L822 902 L850 909 L878 917 L904 925 L929 934 L948 944 L959 955 L962 966 L955 977 L939 987 L917 997 L890 1006 L861 1014 L830 1021 L797 1027 L762 1033 L725 1039 L685 1043 L643 1046 L600 1048 L556 1048 L511 1048 L467 1047 L423 1045 L379 1042 L335 1039 L292 1034 L253 1028 L219 1020 L193 1011 L174 1002 L163 992 L159 982 L159 972 L161 962 L164 953 L168 944 L174 934 L183 925 L197 915 L218 906 L245 898 L278 890 L315 884 L355 879 L398 875 L442 872 L487 869" fill="none" stroke="#ffd54a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg></div></div>
+      <div id="z5" class="scene clip" data-start="17.613" data-duration="4.493" data-track-index="1"><div id="z5-i" class="inner"><div id="j-us" style="position:absolute;left:400px;top:450px;width:280px;height:170px;padding:34px 22px;border-radius:31px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/flagge-usa.svg" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="j-k" style="position:absolute;left:190px;top:660px;width:700px;height:180px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:64px;color:#fff;line-height:1.05">Jobzahlen</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">USA · November</div></div><div id="j-s" style="position:absolute;left:330px;top:880px;padding:12px 34px;border:9px solid #ff4d4d;border-radius:18px;color:#ff4d4d;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(-8deg);text-shadow:0 0 20px #ff4d4d88;box-shadow:0 0 30px #ff4d4d55, inset 0 0 30px #ff4d4d33;background:#0e1012cc;z-index:6">SCHWACH</div><div id="j-z" class="t glow-r" style="top:1060px;font-size:190px">6.000</div><div id="j-h" class="hand" style="position:absolute;left:540px;top:1250px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Stellen weg</div></div></div>
+      <div id="z6" class="scene clip" data-start="22.106" data-duration="2.82" data-track-index="1"><div id="z6-i" class="inner"><div id="g-gs" style="position:absolute;left:390px;top:430px;width:300px;height:300px;padding:15px 24px;border-radius:54px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/goldman.svg" alt="" style="width:100%;height:100%;object-fit:contain;display:block"/></div><div id="g-k" style="position:absolute;left:340px;top:770px;width:400px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 0 60px #2fd27a66, 0 30px 50px #000;z-index:3;text-align:center"><div style="background:#2fd27a;color:#fff;font-weight:900;font-size:68px;padding:12px 0">MÄR</div><div style="font-weight:900;font-size:120px;color:#111;line-height:1.1;padding:32px 0 14px">2027<div class="mono" style="font-size:36px;color:#555;margin-top:4px">nächster Schritt</div></div></div><div id="g-h" class="hand" style="position:absolute;left:540px;top:1190px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">erwartet Goldman Sachs</div></div></div>
+      <div id="z7" class="scene clip" data-start="24.926" data-duration="2.119" data-track-index="1"><div id="z7-i" class="inner"><div id="c-k" style="position:absolute;left:190px;top:520px;width:700px;height:200px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:70px;color:#fff;line-height:1.05">Dein Kredit</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">Zinsen</div></div><div id="c-z" class="t glow-r" style="top:800px;font-size:150px">▲ teurer</div><div id="c-h" class="hand" style="position:absolute;left:540px;top:1050px;font-size:56px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">höhere Zinsen = höhere Raten</div></div></div>
+      <div id="z8" class="scene clip" data-start="27.045" data-duration="4.665" data-track-index="1"><div id="z8-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:560px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:86px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Anlage&shy;beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:940px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="0.967" data-track-index="2"><span id="w1-0">Achtung!</span> <span id="w1-1">Die</span> <span id="w1-2">Fed</span> </div>
+        <div id="c2" class="cap clip" data-start="0.967" data-duration="1.406" data-track-index="2"><span id="w2-0">erhöht</span> <span id="w2-1">wohl</span> <span id="w2-2">die</span> <span id="w2-3">Zinsen!</span> </div>
+        <div id="c3" class="cap clip" data-start="2.373" data-duration="1.168" data-track-index="2"><span id="w3-0">Am</span> <span id="w3-1">9.</span> <span id="w3-2">Dezember</span> <span id="w3-3">fällt</span> </div>
+        <div id="c4" class="cap clip" data-start="3.541" data-duration="0.911" data-track-index="2"><span id="w4-0">die</span> <span id="w4-1">Entscheidung</span> </div>
+        <div id="c5" class="cap clip" data-start="4.452" data-duration="1.889" data-track-index="2"><span id="w5-0">Heute</span> <span id="w5-1">liegt</span> <span id="w5-2">der</span> <span id="w5-3">Zins</span> </div>
+        <div id="c6" class="cap clip" data-start="6.341" data-duration="1.548" data-track-index="2"><span id="w6-0">bei</span> <span id="w6-1">3,75</span> <span id="w6-2">bis</span> <span id="w6-3">4 %</span> </div>
+        <div id="c7" class="cap clip" data-start="7.889" data-duration="1.966" data-track-index="2"><span id="w7-0">Die</span> <span id="w7-1">Märkte</span> <span id="w7-2">rechnen</span> <span id="w7-3">mit</span> <span id="w7-4">+</span> </div>
+        <div id="c8" class="cap clip" data-start="9.855" data-duration="1.527" data-track-index="2"><span id="w8-0">0,25</span> <span id="w8-1">Prozentpunkten</span> </div>
+        <div id="c9" class="cap clip" data-start="11.382" data-duration="0.931" data-track-index="2"><span id="w9-0">Schick</span> <span id="w9-1">das</span> <span id="w9-2">jemandem,</span> </div>
+        <div id="c10" class="cap clip" data-start="12.313" data-duration="0.936" data-track-index="2"><span id="w10-0">der</span> <span id="w10-1">einen</span> <span id="w10-2">Kredit</span> <span id="w10-3">hat</span> </div>
+        <div id="c11" class="cap clip" data-start="13.249" data-duration="2.03" data-track-index="2"><span id="w11-0">Jetzt</span> <span id="w11-1">wird</span> <span id="w11-2">es</span> <span id="w11-3">spannend:</span> </div>
+        <div id="c12" class="cap clip" data-start="15.279" data-duration="2.334" data-track-index="2"><span id="w12-0">Dann</span> <span id="w12-1">wären</span> <span id="w12-2">es</span> <span id="w12-3">4</span> <span id="w12-4">bis</span> <span id="w12-5">4,25 %</span> </div>
+        <div id="c13" class="cap clip" data-start="17.613" data-duration="0.735" data-track-index="2"><span id="w13-0">Und</span> <span id="w13-1">das</span> <span id="w13-2">trotz</span> </div>
+        <div id="c14" class="cap clip" data-start="18.348" data-duration="1.069" data-track-index="2"><span id="w14-0">schwacher</span> <span id="w14-1">Jobzahlen</span> </div>
+        <div id="c15" class="cap clip" data-start="19.417" data-duration="1.059" data-track-index="2"><span id="w15-0">Im</span> <span id="w15-1">November</span> <span id="w15-2">sind</span> </div>
+        <div id="c16" class="cap clip" data-start="20.476" data-duration="1.63" data-track-index="2"><span id="w16-0">6.000</span> <span id="w16-1">Stellen</span> <span id="w16-2">weggefallen</span> </div>
+        <div id="c17" class="cap clip" data-start="22.106" data-duration="1.2" data-track-index="2"><span id="w17-0">Goldman</span> <span id="w17-1">Sachs</span> <span id="w17-2">erwartet</span> </div>
+        <div id="c18" class="cap clip" data-start="23.306" data-duration="1.62" data-track-index="2"><span id="w18-0">im</span> <span id="w18-1">März</span> <span id="w18-2">den</span> <span id="w18-3">nächsten</span> <span id="w18-4">Schritt</span> </div>
+        <div id="c19" class="cap clip" data-start="24.926" data-duration="1.293" data-track-index="2"><span id="w19-0">Höhere</span> <span id="w19-1">Zinsen</span> <span id="w19-2">machen</span> </div>
+        <div id="c20" class="cap clip" data-start="26.219" data-duration="0.826" data-track-index="2"><span id="w20-0">Kredite</span> <span id="w20-1">teurer</span> </div>
+        <div id="c21" class="cap clip" data-start="27.045" data-duration="1.438" data-track-index="2"><span id="w21-0">Kurzer</span> <span id="w21-1">Hinweis:</span> <span id="w21-2">Das</span> <span id="w21-3">ist</span> </div>
+        <div id="c22" class="cap clip" data-start="28.483" data-duration="1.419" data-track-index="2"><span id="w22-0">keine</span> <span id="w22-1">Anlageberatung,</span> </div>
+        <div id="c23" class="cap clip" data-start="29.902" data-duration="1.207" data-track-index="2"><span id="w23-0">nur</span> <span id="w23-1">eine</span> <span id="w23-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="31.71" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 2.373, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); tl.fromTo("#h-fed", { y: 300, opacity: 0, rotation: 8 }, { y: 0, opacity: 1, rotation: -2, duration: 0.45, ease: "back.out(1.7)" }, 0.0 + 0.05); slam("#h1", 0.967); flash(0.967, 0.6); pop("#h-h", 0.967 + 0.8); tl.fromTo("#tk", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.0 + 0.3); lauf("#tk", 0.0, 2.373);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 2.079, ease: "none" }, 2.373);
+      pop("#k2", 2.373); stempeln("#k2s", 3.541); pop("#k2h", 3.541 + 0.6);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 6.93, ease: "none" }, 4.452);
+      pop("#z-k", 4.452); spann("#z-s", 4.452 + 0.4); slam("#z-z", 6.341); draw("#z-pf-p", 7.889 + 0.3, 0.45); pop("#z-pf-k", 7.889 + 0.75); slam("#z-p", 9.855); pop("#z-h", 9.855 + 0.7);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 1.867, ease: "none" }, 11.382);
+      pop("#te-r", 11.382); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 11.382 + 0.4); pop("#te-t", 11.382 + 0.6);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 4.364, ease: "none" }, 13.249);
+      pop("#n-k", 13.249); spann("#n-s", 15.279 - 0.3); slam("#n-z", 15.279 + 0.4); draw("#n-kr-p", 15.279 + 1.0, 0.5); pop("#n-h", 15.279 + 1.5);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 4.493, ease: "none" }, 17.613);
+      pop("#j-us", 17.613); pop("#j-k", 17.613 + 0.2); stempeln("#j-s", 18.348); slam("#j-z", 19.417 + 0.3); zaehl("#j-z", 0, 6000, 19.417 + 0.3, 0.8, ""); pop("#j-h", 20.476 + 0.4);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 2.82, ease: "none" }, 22.106);
+      pop("#g-gs", 22.106); pop("#g-k", 23.306); pop("#g-h", 23.306 + 0.7);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 2.119, ease: "none" }, 24.926);
+      pop("#c-k", 24.926); slam("#c-z", 26.219); pop("#c-h", 26.219 + 0.7);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 4.665, ease: "none" }, 27.045);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 27.045); stempeln("#hw-s", 28.483);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.to("#w1-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.512);
+      tl.fromTo("#w1-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.512);
+      tl.to("#w1-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.739);
+      tl.fromTo("#w1-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.739);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.967);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.377);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.377);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.67);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.67);
+      tl.to("#w2-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.904);
+      tl.fromTo("#w2-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.904);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.373);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.54);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.54);
+      tl.to("#w3-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.707);
+      tl.fromTo("#w3-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.707);
+      tl.to("#w3-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.207);
+      tl.fromTo("#w3-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.207);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.541);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.755);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.755);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.452);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.992);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.992);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.531);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.531);
+      tl.to("#w5-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.891);
+      tl.fromTo("#w5-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.891);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.341);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.705);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.705);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.161);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.161);
+      tl.to("#w6-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.525);
+      tl.fromTo("#w6-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.525);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.889);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.204);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.204);
+      tl.to("#w7-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.754);
+      tl.fromTo("#w7-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.754);
+      tl.to("#w7-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.383);
+      tl.fromTo("#w7-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.383);
+      tl.to("#w7-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.698);
+      tl.fromTo("#w7-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.698);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.855);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.237);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.237);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.382);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.692);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.692);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.87);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.87);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.313);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.491);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.491);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.759);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.759);
+      tl.to("#w10-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.071);
+      tl.fromTo("#w10-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.071);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.249);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.757);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.757);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.179);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.179);
+      tl.to("#w11-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.433);
+      tl.fromTo("#w11-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.433);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.279);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.711);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.711);
+      tl.to("#w12-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.23);
+      tl.fromTo("#w12-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.23);
+      tl.to("#w12-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.489);
+      tl.fromTo("#w12-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.489);
+      tl.to("#w12-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.662);
+      tl.fromTo("#w12-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.662);
+      tl.to("#w12-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.008);
+      tl.fromTo("#w12-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.008);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.613);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.823);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.823);
+      tl.to("#w13-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.033);
+      tl.fromTo("#w13-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.033);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.348);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.883);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.883);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.417);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.604);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.604);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.165);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.165);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.476);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.852);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.852);
+      tl.to("#w16-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.354);
+      tl.fromTo("#w16-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.354);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.106);
+      tl.to("#w17-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.523);
+      tl.fromTo("#w17-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.523);
+      tl.to("#w17-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.836);
+      tl.fromTo("#w17-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.836);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.306);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.474);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.474);
+      tl.to("#w18-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.753);
+      tl.fromTo("#w18-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.753);
+      tl.to("#w18-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.976);
+      tl.fromTo("#w18-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.976);
+      tl.to("#w18-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.479);
+      tl.fromTo("#w18-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.479);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.926);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.357);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.357);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.788);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.788);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.219);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.66);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.66);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.045);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.464);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.464);
+      tl.to("#w21-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.004);
+      tl.fromTo("#w21-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.004);
+      tl.to("#w21-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.243);
+      tl.fromTo("#w21-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.243);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.483);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.87);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.87);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.902);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.156);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.156);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.474);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.474);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

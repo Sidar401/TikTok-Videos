@@ -1,0 +1,197 @@
+{
+  "dauer": 31.71,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 2.373,
+      "captions": [
+        {
+          "text": "Achtung! Die Fed",
+          "start": 0.0,
+          "end": 0.967
+        },
+        {
+          "text": "erhöht wohl die Zinsen!",
+          "start": 0.967,
+          "end": 2.373
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 2.373,
+      "end": 4.452,
+      "captions": [
+        {
+          "text": "Am 9. Dezember fällt",
+          "start": 2.373,
+          "end": 3.541
+        },
+        {
+          "text": "die Entscheidung",
+          "start": 3.541,
+          "end": 4.452
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 4.452,
+      "end": 7.889,
+      "captions": [
+        {
+          "text": "Heute liegt der Zins",
+          "start": 4.452,
+          "end": 6.341
+        },
+        {
+          "text": "bei 3,75 bis 4 %",
+          "start": 6.341,
+          "end": 7.889
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 7.889,
+      "end": 11.382,
+      "captions": [
+        {
+          "text": "Die Märkte rechnen mit +",
+          "start": 7.889,
+          "end": 9.855
+        },
+        {
+          "text": "0,25 Prozentpunkten",
+          "start": 9.855,
+          "end": 11.382
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 11.382,
+      "end": 13.249,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 11.382,
+          "end": 12.313
+        },
+        {
+          "text": "der einen Kredit hat",
+          "start": 12.313,
+          "end": 13.249
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 13.249,
+      "end": 17.613,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend:",
+          "start": 13.249,
+          "end": 15.279
+        },
+        {
+          "text": "Dann wären es 4 bis 4,25 %",
+          "start": 15.279,
+          "end": 17.613
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 17.613,
+      "end": 19.417,
+      "captions": [
+        {
+          "text": "Und das trotz",
+          "start": 17.613,
+          "end": 18.348
+        },
+        {
+          "text": "schwacher Jobzahlen",
+          "start": 18.348,
+          "end": 19.417
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 19.417,
+      "end": 22.106,
+      "captions": [
+        {
+          "text": "Im November sind",
+          "start": 19.417,
+          "end": 20.476
+        },
+        {
+          "text": "6.000 Stellen weggefallen",
+          "start": 20.476,
+          "end": 22.106
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 22.106,
+      "end": 24.926,
+      "captions": [
+        {
+          "text": "Goldman Sachs erwartet",
+          "start": 22.106,
+          "end": 23.306
+        },
+        {
+          "text": "im März den nächsten Schritt",
+          "start": 23.306,
+          "end": 24.926
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 24.926,
+      "end": 27.045,
+      "captions": [
+        {
+          "text": "Höhere Zinsen machen",
+          "start": 24.926,
+          "end": 26.219
+        },
+        {
+          "text": "Kredite teurer",
+          "start": 26.219,
+          "end": 27.045
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "start": 27.045,
+      "end": 31.109,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 27.045,
+          "end": 28.483
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 28.483,
+          "end": 29.902
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 29.902,
+          "end": 31.109
+        }
+      ]
+    }
+  ]
+}

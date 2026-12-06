@@ -1,0 +1,197 @@
+{
+  "dauer": 35.88,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 3.882,
+      "captions": [
+        {
+          "text": "VW verliert fast 7 %!",
+          "start": 0.0,
+          "end": 2.057
+        },
+        {
+          "text": "In nur einer Woche!",
+          "start": 2.057,
+          "end": 3.882
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 3.882,
+      "end": 5.907,
+      "captions": [
+        {
+          "text": "Das war der schwächste",
+          "start": 3.882,
+          "end": 5.223
+        },
+        {
+          "text": "Wert im Dax",
+          "start": 5.223,
+          "end": 5.907
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 5.907,
+      "end": 9.019,
+      "captions": [
+        {
+          "text": "Dahinter folgt",
+          "start": 5.907,
+          "end": 7.383
+        },
+        {
+          "text": "Zalando mit −5 %",
+          "start": 7.383,
+          "end": 9.019
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 9.019,
+      "end": 12.439,
+      "captions": [
+        {
+          "text": "Mercedes und die Commerzbank",
+          "start": 9.019,
+          "end": 10.849
+        },
+        {
+          "text": "verlieren jeweils fast 4 %",
+          "start": 10.849,
+          "end": 12.439
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 12.439,
+      "end": 14.489,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 12.439,
+          "end": 13.556
+        },
+        {
+          "text": "der Autoaktien hat",
+          "start": 13.556,
+          "end": 14.489
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 14.489,
+      "end": 17.893,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend:",
+          "start": 14.489,
+          "end": 15.926
+        },
+        {
+          "text": "Der Dax selbst stieg trotzdem",
+          "start": 15.926,
+          "end": 17.893
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 17.893,
+      "end": 22.369,
+      "captions": [
+        {
+          "text": "Plus knapp",
+          "start": 17.893,
+          "end": 19.309
+        },
+        {
+          "text": "2 % auf 25.917 Punkte",
+          "start": 19.309,
+          "end": 22.369
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 22.369,
+      "end": 24.203,
+      "captions": [
+        {
+          "text": "Die zweite",
+          "start": 22.369,
+          "end": 23.026
+        },
+        {
+          "text": "Gewinnwoche in Folge",
+          "start": 23.026,
+          "end": 24.203
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 24.203,
+      "end": 28.335,
+      "captions": [
+        {
+          "text": "Nur am Freitag fiel",
+          "start": 24.203,
+          "end": 26.021
+        },
+        {
+          "text": "der Nasdaq 100 um 2,6 %",
+          "start": 26.021,
+          "end": 28.335
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 28.335,
+      "end": 31.078,
+      "captions": [
+        {
+          "text": "Der Grund: Sorgen um",
+          "start": 28.335,
+          "end": 29.605
+        },
+        {
+          "text": "künstliche Intelligenz",
+          "start": 29.605,
+          "end": 31.078
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "start": 31.078,
+      "end": 35.276,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 31.078,
+          "end": 32.573
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 32.573,
+          "end": 34.048
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 34.048,
+          "end": 35.276
+        }
+      ]
+    }
+  ]
+}

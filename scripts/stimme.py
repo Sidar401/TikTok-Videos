@@ -20,6 +20,8 @@ API = "https://api.elevenlabs.io/v1"
 _ap = Path(__file__).resolve().parent.parent / "brand/aussprache.json"
 AUSSPRACHE = json.loads(_ap.read_text()) if _ap.exists() else None
 H = {"xi-api-key": "proxy-injected", "Content-Type": "application/json"}
+import os
+EINZELN = bool(os.environ.get("ERSTER_EINZELN"))  # ERSTER_EINZELN=1: Satz 1 einzeln erzeugen (Hook mit Betonung, Nutzer 06.12.)
 
 
 def stand():
@@ -55,7 +57,7 @@ if __name__ == "__main__":
     # In Abschnitte (≤ ~900 Zeichen) teilen – lange Texte brechen sonst mit 502 ab; mit previous_text für gleichmäßigen Klang
     teile, cur = [], []
     for satz in (s["sprechtext"] for s in saetze):
-        if cur and sum(len(x) + 1 for x in cur) + len(satz) > 450:
+        if cur and (sum(len(x) + 1 for x in cur) + len(satz) > 450 or (EINZELN and len(teile) == 0 and len(cur) == 1)):
             teile.append("\n".join(cur)); cur = []
         cur.append(satz)
     teile.append("\n".join(cur))
@@ -67,7 +69,7 @@ if __name__ == "__main__":
             daten["pronunciation_dictionary_locators"] = [AUSSPRACHE]
         if i:
             daten["previous_text"] = teile[i - 1][-300:]
-        if i < len(teile) - 1:
+        if i < len(teile) - 1 and not (EINZELN and i == 0):  # Satz 1 ohne Folgetext: stärkere Betonung (Nutzer 06.12.)
             daten["next_text"] = teile[i + 1][:300]
         r = urllib.request.Request(f"{API}/text-to-speech/{VOICE}?output_format=mp3_44100_128", data=json.dumps(daten).encode(), headers=H, method="POST")
         for versuch in range(3):

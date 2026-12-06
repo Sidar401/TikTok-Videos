@@ -37,3 +37,8 @@ Skript: Hook (Zahl/Akteur) → Worum geht’s → **Hinweis-Satz früh (Satz 3, 
 - **Sätze KURZ: ca. 2–3,5 s pro Satz (6–10 Wörter), 10–12 Sätze auf ~35 s.** Lange Sätze in zwei teilen (z. B. „Heute sind es nur 1,8 Prozent. Ab Januar 2027 doppelt so viel.“).
 - **Pro Satz 2 Bild-Beats** (Element beim Satzanfang + Notiz/Kringel/Stempel bei der 2. Untertitelzeile). Zusammengehörige Sätze teilen sich eine Szene (Karte bleibt stehen, Balken kommen dazu): `videos/demo-viral-steuerzinsen-v2/build.py`, `videos/demo-viral-nvidia-v2/build.py` sind die Vorlage v2 (Kalenderblatt, Stempel, Balken, Zähler, Kringel, Handschrift, Kasten).
 - `sync.py … --tempo 1.1 --pause 0.2` für das schnellere Tempo.
+
+## HOOK-BETONUNG + LOGOS (Nutzer 06.12.)
+- Erster Satz klingt lauter/höher (Betonung kommt aus der Sprachausgabe, KEIN Effekt): Satz 1 einzeln erzeugen mit `ERSTER_EINZELN=1 python3 scripts/stimme.py videos/<name>` (ohne Folgetext), Hook als zwei kurze Ausrufe („Achtung! Die Fed erhöht wohl die Zinsen!“ / „VW verliert fast sieben Prozent! In nur einer Woche!“). Messung (Tonhöhe Satz 1 vs. Rest): Ziel ≥ +35 %; Beste Variante bei Fed: „Achtung! …“ (190 vs. 137 Hz). Bei schwacher Betonung 2–3 Varianten testen und die höchste nehmen.
+- Original-Logos für JEDE genannte Firma (Logo-Karte weiß, bei PNG `.replace(".svg", ".png")`, bei kleinen SVG-Icons `object-fit:contain` auf 100 %). Neu in `brand/logos/`: goldman.svg, mercedes.svg, zalando.svg.
+- Vorlagen v3: `videos/demo-viral-woche/build.py` (Balken + Logos), `videos/demo-viral-fed/build.py` (Regler, Kalender, Logos).
