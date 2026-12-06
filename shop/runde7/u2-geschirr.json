@@ -1,0 +1,45 @@
+{
+ "name": "shop-u2-geschirr",
+ "produkt": {
+  "bild": "shop/produkte/geschirr/gruen.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "3.112× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Abends|*sichtbar*",
+   "hund": "led-rot"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Rot*, Blau|oder Grün",
+   "hund": "led-blau"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*3* Lichtarten",
+   "hund": "led-sitzt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*20 h* Licht",
+   "hund": "shop/produkte/geschirr/knopf-usb"
+  }
+ ],
+ "stimme": true
+}

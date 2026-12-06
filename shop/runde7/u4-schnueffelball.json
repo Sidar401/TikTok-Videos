@@ -1,0 +1,45 @@
+{
+ "name": "shop-u4-schnueffelball",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelball/vorne.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "21.700× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Sein|*Lieblingsball*",
+   "hund": "schnueffelball-maul"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Immer *dabei*",
+   "hund": "schnueffelball-sucht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Leckerli|*rausziehen*",
+   "hund": "schnueffelball-zieht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Danach:|*Schlaf*",
+   "hund": "schnueffelball-schlaeft"
+  }
+ ],
+ "stimme": true
+}

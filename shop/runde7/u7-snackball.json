@@ -1,0 +1,45 @@
+{
+ "name": "shop-u7-snackball",
+ "produkt": {
+  "bild": "shop/produkte/snackball/liegend.png",
+  "preis": "",
+  "sterne": "4,6",
+  "verkauft": "4.642× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Kleiner|*Vielfraß*?",
+   "hund": "snackball-wartet"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Futter|*erarbeiten*",
+   "hund": "shop/produkte/snackball/stehend-futter"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Stück|*für Stück*",
+   "hund": "snackball-rollt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Danach *satt*",
+   "hund": "snackball-satt"
+  }
+ ],
+ "stimme": true
+}

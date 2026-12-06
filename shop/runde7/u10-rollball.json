@@ -1,0 +1,45 @@
+{
+ "name": "shop-u10-rollball",
+ "produkt": {
+  "bild": "shop/produkte/rollball/vorne.png",
+  "preis": "",
+  "sterne": "4,0",
+  "verkauft": "12.800× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Wenn du|*arbeitest*",
+   "hund": "gelangweilt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Rollt|*von allein*",
+   "hund": "ball-stupsen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Zerren|und *jagen*",
+   "hund": "ball-zerren"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Danach *müde*",
+   "hund": "ball-schlafen"
+  }
+ ],
+ "stimme": true
+}

@@ -6,16 +6,16 @@ Regeln: `shop/ANLEITUNG.md` (unten). Pro Tag 2 Codes, Bild 1 = `renders/chatgpt/
 ## Hund + Produkt (am besten!)
 | Produkt | Bilder |
 |---|---|
-| LED-Geschirr | led-sitzt, led-laeuft (5.12.) |
-| Schnüffelteppich | teppich-sucht, teppich-zufrieden (5.12.) |
-| Badebürste | bad-buerste (5.12.) |
-| Pflegeset | pflegeset-liegt (5.12.) |
-| Schnüffelball | schnueffelball-sucht |
-| Leckschale | leckschale-leckt |
-| Snack-Ball | snackball-rollt |
-| Futter-Puzzle | puzzle-pfote |
+| LED-Geschirr | led-sitzt, led-laeuft, led-rot, led-blau |
+| Schnüffelteppich | teppich-sucht, teppich-zufrieden, teppich-wartet |
+| Badebürste | bad-buerste, buerste-nass, buerste-schaumkopf |
+| Pflegeset | pflegeset-liegt, pflegeset-haare |
+| Schnüffelball | schnueffelball-sucht, schnueffelball-zieht, schnueffelball-maul, schnueffelball-schlaeft |
+| Leckschale | leckschale-leckt, leckschale-entspannt, leckschale-schwarz |
+| Snack-Ball | snackball-rollt, snackball-wartet, snackball-satt |
+| Futter-Puzzle | puzzle-pfote, puzzle-ratlos |
 | Rollball | ball-jagen, ball-maul, ball-stupsen, ball-zerren, ball-schlafen, welpe-ball, usb |
-| Mini-Staubsauger | – (kommt mit Code 4) |
+| Mini-Staubsauger | sauger-haare, sauger-staunt · Produkt: staubsauger/groesse, farben, schwarz-/gruen-/blau-ganz |
 
 ## Stimmungen (Hund allein)
 Problem: haare-sofa, schuh, gelangweilt, gewitter, zittert, wartet-napf, regenmantel, schuldig, fenster, sofa
@@ -24,4 +24,5 @@ Menschen (Mann rote Jacke, Frau grüner Pulli): fig-frau-denkt, fig-frau-erschro
 fig-mann-leckerli, fig-paar-lacht, tr-frau-streichelt
 
 ## Offen (nächste Codes)
-- Codes 4, 5, 6 (6.12.): `shop/CODES-6-12.md`
+- Codes 4–6 erledigt (6.12.). Nicht genommen: runder Snack-Ball (falsche Form), falscher Teppich (Code 5 Bild 1).
+- Noch wenige Bilder: Futter-Puzzle (2), Pflegeset (2) → nächste Codes dort ergänzen.
