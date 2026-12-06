@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.46,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.3,
    "bg": "hell",
    "titel": "Abends|*sichtbar*",
    "hund": "led-rot"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.64,
    "bg": "hell",
    "titel": "*Rot*, Blau|oder Grün",
    "hund": "led-blau"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.6,
    "bg": "hell",
    "titel": "*3* Lichtarten",
    "hund": "led-sitzt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.88,
    "bg": "hell",
    "titel": "*20 h* Licht",
    "hund": "shop/produkte/geschirr/knopf-usb"

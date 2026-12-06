@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.22,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.34,
    "bg": "hell",
    "titel": "Kleiner|*Vielfraß*?",
    "hund": "snackball-wartet"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.96,
    "bg": "hell",
    "titel": "Futter|*erarbeiten*",
    "hund": "shop/produkte/snackball/stehend-futter"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.64,
    "bg": "hell",
    "titel": "Stück|*für Stück*",
    "hund": "snackball-rollt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Danach *satt*",
    "hund": "snackball-satt"

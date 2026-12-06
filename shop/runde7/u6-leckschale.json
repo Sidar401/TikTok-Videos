@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.38,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.34,
    "bg": "hell",
    "titel": "Gestresster|*Hund*?",
    "hund": "zittert"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.16,
    "bg": "hell",
    "titel": "Schlecken|*entspannt*",
    "hund": "leckschale-schwarz"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.68,
    "bg": "hell",
    "titel": "Langsam|*schlecken*",
    "hund": "leckschale-entspannt"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.44,
    "bg": "hell",
    "titel": "*Blau*|oder Schwarz",
    "hund": "shop/produkte/leckschale/schwarz-vorne"
