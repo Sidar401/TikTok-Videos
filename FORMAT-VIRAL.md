@@ -32,3 +32,8 @@ Skript: Hook (Zahl/Akteur) → Worum geht’s → **Hinweis-Satz früh (Satz 3, 
 - **„Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung.“ GANZ AM ENDE** (letzter Satz, Klebezettel + INFO-Stempel) – nicht mehr früh (das ersetzt Satz 3 oben).
 - Teilen-Aufruf („Schick das jemandem, der …“) bleibt mitten im Video.
 - Das digitale-Euro-Video wird vorerst nicht neu gebaut; erst Demo-Videos (2 × ca. 30 s mit ElevenLabs-Stimme) zur Freigabe: `videos/demo-viral-steuerzinsen`, `videos/demo-viral-nvidia`.
+
+## TAKT v2 (Nutzer 06.12.: „4,5 s pro Satz ist immer noch zu viel“)
+- **Sätze KURZ: ca. 2–3,5 s pro Satz (6–10 Wörter), 10–12 Sätze auf ~35 s.** Lange Sätze in zwei teilen (z. B. „Heute sind es nur 1,8 Prozent. Ab Januar 2027 doppelt so viel.“).
+- **Pro Satz 2 Bild-Beats** (Element beim Satzanfang + Notiz/Kringel/Stempel bei der 2. Untertitelzeile). Zusammengehörige Sätze teilen sich eine Szene (Karte bleibt stehen, Balken kommen dazu): `videos/demo-viral-steuerzinsen-v2/build.py`, `videos/demo-viral-nvidia-v2/build.py` sind die Vorlage v2 (Kalenderblatt, Stempel, Balken, Zähler, Kringel, Handschrift, Kasten).
+- `sync.py … --tempo 1.1 --pause 0.2` für das schnellere Tempo.
