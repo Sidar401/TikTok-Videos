@@ -20,7 +20,7 @@ def lpng(id_, name, x, y, w, h, **k):
 
 
 # 1 Hook
-S1 = (KIT_CSS + logo_karte("h-bt", "bitcoin", 340, 450, 400, 190, pad=0.12) + t("h1", "&lt; 50.000 $", 700, 190, "glow-r") + hand("h-h", "Angst wie nie!", 540, 960, 84, GELB, -3, True)
+S1 = (KIT_CSS + logo_karte("h-bt", "bitcoin", 390, 430, 300, 300, pad=0.06).replace("max-width:100%;max-height:100%", "width:100%;height:100%;object-fit:contain") + t("h1", "&lt; 50.000 $", 770, 150, "glow-r") + hand("h-h", "Angst wie nie!", 540, 980, 84, GELB, -3, True)
       + partikel("h-p", 540, 800, 26, (ROT, GELB, "#fff"), 560))
 
 
@@ -41,7 +41,7 @@ def j2(a, d):
 
 
 # 3 Angst-Index
-S3 = (karte("a-k", 90, 440, 900, 800, "Angst-Index Krypto", "0 = extreme Angst · 100 = extreme Gier") + spanne("a-s", 170, 740, 740, 0.0, 0.06, "0", "100", ROT)
+S3 = (karte("a-k", 90, 440, 900, 800, "Angst-Index Krypto", "0 = extreme Angst · 100 = extreme Gier") + spanne("a-s", 170, 740, 740, 0.0, 0.06, "", "", ROT) + '<div class="mono" style="position:absolute;left:170px;top:810px;font-size:44px;color:#fff;z-index:4">0 = Angst</div><div class="mono" style="position:absolute;left:560px;top:810px;width:350px;text-align:right;font-size:44px;color:#fff;z-index:4">100 = Gier</div>'
       + t("a-z", "unter 10", 900, 130, "glow-r") + hand("a-h", "Rekordtief!", 540, 1090, 76, GELB, -3, True))
 
 
@@ -70,7 +70,7 @@ def j7(a, d):
 
 
 # 8 Liquidationen
-S8 = (t("l-z", "3,65", 470, 300, "glow-r") + t("l-u", "Mrd. $ zwangsgeschlossen", 800, 66) + kreis("l-k", 540, 640, 360, 230, GELB, 8) + hand("l-h", "Wetten auf Kredit", 540, 1000, 70, GELB, -3, True))
+S8 = (t("l-z", "3,65", 470, 300, "glow-r") + t("l-u", "Mrd. $ zwangsgeschlossen", 800, 66) + kreis("l-k", 540, 600, 360, 190, GELB, 8) + hand("l-h", "Wetten auf Kredit", 540, 1000, 70, GELB, -3, True))
 
 
 def j8(a, d):
