@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 51,
+ "hook": "Die Sonne ist<br /><span class=\"y\">eigentlich WEISS!</span>",
+ "hook_end": 1.9,
+ "karte": [4.4, 4.6],
+ "kommentar": [[41.0, 9.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 104px; } #word { top: 1180px; font-size: 84px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
