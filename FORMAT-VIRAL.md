@@ -25,3 +25,10 @@ Der Nutzer hat das Video als Handy-Aufnahme geschickt (IMG_6647, 5 Teile). Bild-
 
 ## Für jedes neue Video
 Skript: Hook (Zahl/Akteur) → Worum geht’s → **Hinweis-Satz früh (Satz 3, Klebezettel)** → Daten Satz für Satz, je EINE Grafik → **„Schick das jemandem, der …“ ab ca. 40 %** → „Jetzt wird es spannend:“ → Wendung/Zahl → Schluss mit Frage/Teaser. Bau mit `analyse_kit` + `glow_short` (Vorbild `videos/anthropic-boersengang/build.py`).
+
+## ENTSCHEIDUNGEN des Nutzers (06.12.)
+- **Logo-Intro NUR bei Longform-Videos**, bei Shorts im Viral-Format NICHT.
+- **KEIN „Folge uns“-Block** mehr am Ende (kein Beagle + „+ Folgen“-Endbild).
+- **„Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung.“ GANZ AM ENDE** (letzter Satz, Klebezettel + INFO-Stempel) – nicht mehr früh (das ersetzt Satz 3 oben).
+- Teilen-Aufruf („Schick das jemandem, der …“) bleibt mitten im Video.
+- Das digitale-Euro-Video wird vorerst nicht neu gebaut; erst Demo-Videos (2 × ca. 30 s mit ElevenLabs-Stimme) zur Freigabe: `videos/demo-viral-steuerzinsen`, `videos/demo-viral-nvidia`.

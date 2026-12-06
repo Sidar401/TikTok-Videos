@@ -1,0 +1,159 @@
+{
+  "dauer": 33.39,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 4.869,
+      "captions": [
+        {
+          "text": "Das Finanzamt zahlt dir bald",
+          "start": 0.0,
+          "end": 2.031
+        },
+        {
+          "text": "3,6 % Zinsen – und verlangt",
+          "start": 2.031,
+          "end": 3.885
+        },
+        {
+          "text": "sie auch von dir",
+          "start": 3.885,
+          "end": 4.869
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 4.869,
+      "end": 10.47,
+      "captions": [
+        {
+          "text": "Heute sind es 1,8 % im Jahr.",
+          "start": 4.869,
+          "end": 7.283
+        },
+        {
+          "text": "Ab Januar 2027 soll",
+          "start": 7.283,
+          "end": 8.892
+        },
+        {
+          "text": "sich das verdoppeln",
+          "start": 8.892,
+          "end": 10.47
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 10.47,
+      "end": 13.384,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 10.47,
+          "end": 11.446
+        },
+        {
+          "text": "der gerade seine",
+          "start": 11.446,
+          "end": 12.325
+        },
+        {
+          "text": "Steuererklärung macht",
+          "start": 12.325,
+          "end": 13.384
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 13.384,
+      "end": 20.458,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend:",
+          "start": 13.384,
+          "end": 15.148
+        },
+        {
+          "text": "Bei 1.000 € Nachzahlung",
+          "start": 15.148,
+          "end": 17.008
+        },
+        {
+          "text": "sind das künftig 36 statt",
+          "start": 17.008,
+          "end": 19.029
+        },
+        {
+          "text": "18 € Zinsen im Jahr",
+          "start": 19.029,
+          "end": 20.458
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 20.458,
+      "end": 25.068,
+      "captions": [
+        {
+          "text": "Aber die Zinsen laufen",
+          "start": 20.458,
+          "end": 21.925
+        },
+        {
+          "text": "erst 15 Monate nach Ende",
+          "start": 21.925,
+          "end": 23.642
+        },
+        {
+          "text": "des Steuerjahres los",
+          "start": 23.642,
+          "end": 25.068
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 25.068,
+      "end": 28.277,
+      "captions": [
+        {
+          "text": "Und der Bundesrat muss",
+          "start": 25.068,
+          "end": 26.448
+        },
+        {
+          "text": "am 18. Dezember noch zustimmen",
+          "start": 26.448,
+          "end": 28.277
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 28.277,
+      "end": 32.772,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 28.277,
+          "end": 29.86
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 29.86,
+          "end": 31.426
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 31.426,
+          "end": 32.772
+        }
+      ]
+    }
+  ]
+}
