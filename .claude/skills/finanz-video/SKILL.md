@@ -368,3 +368,7 @@ A = normal; B = Kurzsatz in zwei Ausrufe-Sätzen („Dein Börsenverlust! Könnt
 
 ## Cover-Anzahl (Nutzer 25.11.)
 Nur noch 2 Cover pro Video (A, B), nicht 3.
+
+
+## FORMAT-VIRAL (Nutzer 06.12.) – GILT VOR ALLEM ANDEREN
+Jedes neue Video 1:1 nach `FORMAT-VIRAL.md` (Vorbild `videos/anthropic-boersengang/build.py`, Analyse-Look mit `scripts/analyse_kit.py`): pro Satz eine eigene animierte Grafik, früher Hinweis-Klebezettel, Teilen-Aufruf mitten im Video, „Jetzt wird es spannend“, Schluss-Teaser. NICHT mehr der News-Look (Pillen/Karten).
