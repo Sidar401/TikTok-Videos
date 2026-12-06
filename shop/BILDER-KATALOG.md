@@ -24,4 +24,4 @@ Menschen (Mann rote Jacke, Frau grüner Pulli): fig-frau-denkt, fig-frau-erschro
 fig-mann-leckerli, fig-paar-lacht, tr-frau-streichelt
 
 ## Offen (nächste Codes)
-- Code 4 (`shop/RUNDE5.md`): sauger-haare, sauger-staunt, leckschale-entspannt, snackball-wartet, schnueffelball-maul, schnueffelball-schlaeft
+- Codes 4, 5, 6 (6.12.): `shop/CODES-6-12.md`
