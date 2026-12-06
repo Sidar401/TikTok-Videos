@@ -1,0 +1,195 @@
+{
+  "dauer": 33.57,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 2.33,
+      "captions": [
+        {
+          "text": "Achtung! Die Fed",
+          "start": 0.0,
+          "end": 0.911
+        },
+        {
+          "text": "erhöht wohl die Zinsen!",
+          "start": 0.911,
+          "end": 2.33
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 2.33,
+      "end": 4.72,
+      "captions": [
+        {
+          "text": "Am Mittwoch um 20 Uhr",
+          "start": 2.33,
+          "end": 3.533
+        },
+        {
+          "text": "fällt die Entscheidung",
+          "start": 3.533,
+          "end": 4.72
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 4.72,
+      "end": 8.894,
+      "captions": [
+        {
+          "text": "Alle 93 befragten",
+          "start": 4.72,
+          "end": 6.399
+        },
+        {
+          "text": "Ökonomen erwarten + 0,25",
+          "start": 6.399,
+          "end": 8.894
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 8.894,
+      "end": 12.427,
+      "captions": [
+        {
+          "text": "Dann läge der Zins",
+          "start": 8.894,
+          "end": 10.776
+        },
+        {
+          "text": "bei 4 bis 4,25 %",
+          "start": 10.776,
+          "end": 12.427
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 12.427,
+      "end": 15.084,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 12.427,
+          "end": 13.461
+        },
+        {
+          "text": "der Aktien",
+          "start": 13.461,
+          "end": 14.006
+        },
+        {
+          "text": "oder einen Kredit hat",
+          "start": 14.006,
+          "end": 15.084
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 15.084,
+      "end": 18.514,
+      "captions": [
+        {
+          "text": "Jetzt wird es",
+          "start": 15.084,
+          "end": 15.87
+        },
+        {
+          "text": "spannend: Donnerstag",
+          "start": 15.87,
+          "end": 17.177
+        },
+        {
+          "text": "kommt die US‑Inflation",
+          "start": 17.177,
+          "end": 18.514
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 18.514,
+      "end": 22.286,
+      "captions": [
+        {
+          "text": "Am selben Tag muss",
+          "start": 18.514,
+          "end": 19.502
+        },
+        {
+          "text": "Nvidia‑Chef Huang vor",
+          "start": 19.502,
+          "end": 20.78
+        },
+        {
+          "text": "den Geheimdienstausschuss",
+          "start": 20.78,
+          "end": 22.286
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 22.286,
+      "end": 24.617,
+      "captions": [
+        {
+          "text": "Der Nvidia‑Bericht soll",
+          "start": 22.286,
+          "end": 23.465
+        },
+        {
+          "text": "bis etwa Mittwoch kommen",
+          "start": 23.465,
+          "end": 24.617
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 24.617,
+      "end": 28.733,
+      "captions": [
+        {
+          "text": "Der Dax schloss am Freitag",
+          "start": 24.617,
+          "end": 27.089
+        },
+        {
+          "text": "bei 25.917 Punkten",
+          "start": 27.089,
+          "end": 28.733
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 28.733,
+      "end": 32.953,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 28.733,
+          "end": 30.216
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 30.216,
+          "end": 31.689
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 31.689,
+          "end": 32.953
+        }
+      ]
+    }
+  ]
+}
