@@ -36,3 +36,4 @@ Beschreibung: Schon der Schleim kann reichen – und was im Garten noch gefährl
 Titel: So schützt du deinen Hund vor Schnecken 🐌🛡️ (Teil 2/2)
 Beschreibung: 5 einfache Tipps – Tipp 5 ist der wichtigste 👀 Wie viele Schnecken hast du im Garten? Kaum, ein paar oder ganz viele? 👇
 #hundewissen #hundegesundheit #lungenwurm #schneckenkorn #hundetipps #garten #tierarzt #hund #fyp
+Cover gewählt: Teil 1 v1, Teil 2 v2.

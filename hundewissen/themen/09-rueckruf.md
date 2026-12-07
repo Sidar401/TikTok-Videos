@@ -51,3 +51,4 @@ Beschreibung: Schritt 3 ist das Geheimnis 🎉 Welchen Schritt übst du gerade? 
 Titel: 3 Übungen für einen starken Rückruf 💪🐶 (Teil 3/3)
 Beschreibung: Übung 3 kennen die wenigsten 👀 Welche probierst du zuerst? 1, 2 oder 3? Schreib deine Zahl 👇
 #hundewissen #rückruf #hundeerziehung #hundetraining #hundetipps #hundebesitzer #hundeliebe #hund #fyp
+Cover gewählt: Teil 1 v2, Teil 2 v2, Teil 3 v1.
