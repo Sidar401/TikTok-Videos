@@ -118,3 +118,9 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 ## KEIN Datum oben im Bild – für ALLE Videos (Nutzer 05.12., AB SOFORT NIE WIEDER)
 - Oben im Bild steht nie ein Datum. In szene.json immer `"tag": ""`.
 - Der Veröffentlichungstag steht nur in der Planung, nicht im Video.
+
+## Volle Länge mit Inhalt (Nutzer 07.12., AB SOFORT IMMER)
+- Ein 50-Sekunden-Video muss über die volle Länge mit Inhalt gefüllt sein: Stimme, Bilder und Einblendungen.
+- Keine stillen Schlusssekunden. Die Kommentar-Karte ersetzt keinen Inhalt.
+- Ist die Stimme zu kurz, vor dem Rendern mehr Fakten sprechen lassen oder mehr Einblendungen setzen.
+- Die bereits gerenderten Videos vom 07.12. (Im All kann dich niemand schreien, Teelöffel Neutronenstern) werden NICHT neu gemacht.
