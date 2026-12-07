@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="49.25" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="2.162" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="h1" class="t glow-r" style="top:600px;font-size:130px">COLA TEURER</div><div id="h-h" class="hand" style="position:absolute;left:540px;top:840px;font-size:84px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Zuckersteuer kommt!</div><div id="h-p" style="position:absolute;inset:0;z-index:4;pointer-events:none"><div class="p" data-dx="308" data-dy="0" style="left:527px;top:687px;width:26px;height:26px;background:#ff4d4d;box-shadow:0 0 26px #ff4d4d;opacity:0"></div><div class="p" data-dx="441" data-dy="286" style="left:534px;top:694px;width:12px;height:12px;background:#ffd54a;box-shadow:0 0 12px #ffd54a;opacity:0"></div><div class="p" data-dx="346" data-dy="398" style="left:527px;top:687px;width:25px;height:25px;background:#fff;box-shadow:0 0 25px #fff;opacity:0"></div><div class="p" data-dx="213" data-dy="228" style="left:532px;top:692px;width:16px;height:16px;background:#ff4d4d;box-shadow:0 0 16px #ff4d4d;opacity:0"></div><div class="p" data-dx="382" data-dy="357" style="left:528px;top:688px;width:24px;height:24px;background:#ffd54a;box-shadow:0 0 24px #ffd54a;opacity:0"></div><div class="p" data-dx="302" data-dy="435" style="left:530px;top:690px;width:20px;height:20px;background:#fff;box-shadow:0 0 20px #fff;opacity:0"></div><div class="p" data-dx="21" data-dy="316" style="left:529px;top:689px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="-266" data-dy="448" style="left:529px;top:689px;width:23px;height:23px;background:#ffd54a;box-shadow:0 0 23px #ffd54a;opacity:0"></div><div class="p" data-dx="-409" data-dy="339" style="left:531px;top:691px;width:18px;height:18px;background:#fff;box-shadow:0 0 18px #fff;opacity:0"></div><div class="p" data-dx="-248" data-dy="203" style="left:528px;top:688px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-371" data-dy="363" style="left:533px;top:693px;width:14px;height:14px;background:#ffd54a;box-shadow:0 0 14px #ffd54a;opacity:0"></div><div class="p" data-dx="-433" data-dy="312" style="left:527px;top:687px;width:26px;height:26px;background:#fff;box-shadow:0 0 26px #fff;opacity:0"></div><div class="p" data-dx="-322" data-dy="43" style="left:535px;top:695px;width:10px;height:10px;background:#ff4d4d;box-shadow:0 0 10px #ff4d4d;opacity:0"></div><div class="p" data-dx="-457" data-dy="-241" style="left:527px;top:687px;width:26px;height:26px;background:#ffd54a;box-shadow:0 0 26px #ffd54a;opacity:0"></div><div class="p" data-dx="-336" data-dy="-417" style="left:533px;top:693px;width:14px;height:14px;background:#fff;box-shadow:0 0 14px #fff;opacity:0"></div><div class="p" data-dx="-192" data-dy="-267" style="left:528px;top:688px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-339" data-dy="-386" style="left:531px;top:691px;width:18px;height:18px;background:#ffd54a;box-shadow:0 0 18px #ffd54a;opacity:0"></div><div class="p" data-dx="-317" data-dy="-434" style="left:529px;top:689px;width:23px;height:23px;background:#fff;box-shadow:0 0 23px #fff;opacity:0"></div><div class="p" data-dx="-64" data-dy="-327" style="left:530px;top:690px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="213" data-dy="-465" style="left:530px;top:690px;width:20px;height:20px;background:#ffd54a;box-shadow:0 0 20px #ffd54a;opacity:0"></div><div class="p" data-dx="420" data-dy="-338" style="left:528px;top:688px;width:24px;height:24px;background:#fff;box-shadow:0 0 24px #fff;opacity:0"></div><div class="p" data-dx="285" data-dy="-181" style="left:532px;top:692px;width:17px;height:17px;background:#ff4d4d;box-shadow:0 0 17px #ff4d4d;opacity:0"></div><div class="p" data-dx="402" data-dy="-312" style="left:527px;top:687px;width:25px;height:25px;background:#ffd54a;box-shadow:0 0 25px #ffd54a;opacity:0"></div><div class="p" data-dx="438" data-dy="-317" style="left:534px;top:694px;width:13px;height:13px;background:#fff;box-shadow:0 0 13px #fff;opacity:0"></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="2.162" data-duration="4.003" data-track-index="1"><div id="z1-i" class="inner"><div id="b-k" style="position:absolute;left:340px;top:470px;width:400px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 0 60px #ff4d4d66, 0 30px 50px #000;z-index:3;text-align:center"><div style="background:#ff4d4d;color:#fff;font-weight:900;font-size:68px;padding:12px 0">NOV</div><div style="font-weight:900;font-size:200px;color:#111;line-height:1.1;padding:0px 0 14px">27<div class="mono" style="font-size:36px;color:#555;margin-top:4px">Freitag</div></div></div><div id="b-s" style="position:absolute;left:220px;top:920px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:84px;letter-spacing:4px;white-space:nowrap;transform:rotate(-7deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">BESCHLOSSEN</div><div id="b-h" class="hand" style="position:absolute;left:540px;top:1100px;font-size:76px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Bundestag</div></div></div>
+      <div id="z2" class="scene clip" data-start="6.165" data-duration="5.53" data-track-index="1"><div id="z2-i" class="inner"><div id="s-k" style="position:absolute;left:340px;top:470px;width:400px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 0 60px #2fd27a66, 0 30px 50px #000;z-index:3;text-align:center"><div style="background:#2fd27a;color:#fff;font-weight:900;font-size:68px;padding:12px 0">JAN</div><div style="font-weight:900;font-size:200px;color:#111;line-height:1.1;padding:0px 0 14px">1<div class="mono" style="font-size:36px;color:#555;margin-top:4px">2028</div></div></div><div id="s-h" class="hand" style="position:absolute;left:540px;top:960px;font-size:72px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">ein halbes Jahr später</div><div id="s-h2" class="hand" style="position:absolute;left:540px;top:1070px;font-size:60px;color:#8a949c;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #8a949c88, 0 4px 0 #000;z-index:6">als geplant (Juli 2027)</div></div></div>
+      <div id="z3" class="scene clip" data-start="11.695" data-duration="2.624" data-track-index="1"><div id="z3-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der jeden Tag<br/>Cola trinkt!</div></div></div>
+      <div id="z4" class="scene clip" data-start="14.319" data-duration="12.426" data-track-index="1"><div id="z4-i" class="inner"><div id="t-h" class="hand" style="position:absolute;left:540px;top:440px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Mehr Zucker = mehr Steuer</div><div id="t-a" style="position:absolute;left:100px;top:540px;width:880px;height:150px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">ab 5 g Zucker</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">25 Cent pro Liter</div></div><div id="t-b" style="position:absolute;left:100px;top:760px;width:880px;height:150px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">ab 7 g Zucker</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">30 Cent pro Liter</div></div><div id="t-c" style="position:absolute;left:100px;top:980px;width:880px;height:150px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">ab 9 g Zucker</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">35 Cent pro Liter</div></div><div id="t-u" class="hand" style="position:absolute;left:540px;top:1160px;font-size:50px;color:#8a949c;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #8a949c88, 0 4px 0 #000;z-index:6">pro 100 ml</div></div></div>
+      <div id="z5" class="scene clip" data-start="26.745" data-duration="8.163" data-track-index="1"><div id="z5-i" class="inner"><div id="c-k" style="position:absolute;left:150px;top:470px;width:780px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:62px;color:#fff;line-height:1.05">1,5-Liter-Cola</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">oberste Stufe</div></div><div id="c-z" class="t glow-r" style="top:880px;font-size:150px">+ 53 Cent</div><div id="c-h" class="hand" style="position:absolute;left:540px;top:1060px;font-size:54px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">wenn der Hersteller alles weitergibt</div></div></div>
+      <div id="z6" class="scene clip" data-start="34.908" data-duration="4.317" data-track-index="1"><div id="z6-i" class="inner"><div id="a-k" style="position:absolute;left:150px;top:470px;width:780px;height:170px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:66px;color:#fff;line-height:1.05">Ausgenommen</div></div><div id="a-1" class="hand" style="position:absolute;left:540px;top:760px;font-size:70px;color:#2fd27a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #2fd27a88, 0 4px 0 #000;z-index:6">✓ Zero &amp; Light</div><div id="a-2" class="hand" style="position:absolute;left:540px;top:900px;font-size:70px;color:#2fd27a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #2fd27a88, 0 4px 0 #000;z-index:6">✓ reine Säfte</div><div id="a-3" class="hand" style="position:absolute;left:540px;top:1040px;font-size:70px;color:#2fd27a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #2fd27a88, 0 4px 0 #000;z-index:6">✓ Milchgetränke</div></div></div>
+      <div id="z7" class="scene clip" data-start="39.225" data-duration="5.272" data-track-index="1"><div id="z7-i" class="inner"><div id="e-z" class="t glow-o" style="top:560px;font-size:120px">1,1 Mrd. €</div><div id="e-h" class="hand" style="position:absolute;left:540px;top:790px;font-size:84px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Einnahmen 2028</div><svg id="e-kr" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:5;pointer-events:none"><path id="e-kr-p" d="M274 559 L318 552 L364 547 L412 543 L461 540 L511 538 L562 538 L612 539 L661 542 L706 547 L747 553 L784 560 L818 568 L850 576 L881 584 L911 592 L941 601 L967 611 L988 623 L1001 634 L1004 647 L996 659 L979 670 L955 681 L926 691 L893 699 L859 707 L822 715 L784 722 L743 727 L700 732 L653 735 L606 737 L557 738 L509 737 L460 736 L411 734 L362 731 L314 727 L267 722 L224 715 L187 707 L158 697 L137 686 L126 675 L121 664 L121 653 L123 643 L126 632 L131 622 L137 611 L147 601 L163 590 L185 580 L215 571 L251 563 L292 556 L337 550 L384 545 L432 542 L482 539" fill="none" stroke="#ffd54a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg></div></div>
+      <div id="z8" class="scene clip" data-start="44.497" data-duration="4.753" data-track-index="1"><div id="z8-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:560px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:86px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Anlage&shy;beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:940px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="z9" class="scene clip" data-start="0.0" data-duration="49.25" data-track-index="9"><div id="z9-i" class="inner"><div id="lb" style="position:absolute;left:0;top:1190px;width:1080px;height:90px;background:#0b0d0ef2;border-top:4px solid #ff4d4d77;border-bottom:4px solid #ff4d4d77;overflow:hidden;z-index:8"><div id="lb-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:48px"><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">ZUCKERSTEUER AB 1.1.2028</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">25–35 CENT PRO LITER</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">ZERO &amp; LIGHT AUSGENOMMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">≈ 1,1 MRD. € EINNAHMEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">BUNDESTAG 27.11.</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="1.177" data-track-index="2"><span id="w1-0">Der</span> <span id="w1-1">Bundestag</span> <span id="w1-2">macht</span> </div>
+        <div id="c2" class="cap clip" data-start="1.177" data-duration="0.985" data-track-index="2"><span id="w2-0">deine</span> <span id="w2-1">Cola</span> <span id="w2-2">teurer</span> </div>
+        <div id="c3" class="cap clip" data-start="2.162" data-duration="0.925" data-track-index="2"><span id="w3-0">Am</span> <span id="w3-1">27.</span> <span id="w3-2">November</span> </div>
+        <div id="c4" class="cap clip" data-start="3.087" data-duration="1.525" data-track-index="2"><span id="w4-0">hat</span> <span id="w4-1">er</span> <span id="w4-2">die</span> <span id="w4-3">Zuckersteuer</span> </div>
+        <div id="c5" class="cap clip" data-start="4.612" data-duration="1.553" data-track-index="2"><span id="w5-0">auf</span> <span id="w5-1">Getränke</span> <span id="w5-2">beschlossen</span> </div>
+        <div id="c6" class="cap clip" data-start="6.165" data-duration="1.752" data-track-index="2"><span id="w6-0">Sie</span> <span id="w6-1">soll</span> <span id="w6-2">am</span> <span id="w6-3">1.</span> <span id="w6-4">Januar</span> </div>
+        <div id="c7" class="cap clip" data-start="7.917" data-duration="1.108" data-track-index="2"><span id="w7-0">2028</span> <span id="w7-1">starten,</span> </div>
+        <div id="c8" class="cap clip" data-start="9.025" data-duration="1.226" data-track-index="2"><span id="w8-0">ein</span> <span id="w8-1">halbes</span> <span id="w8-2">Jahr</span> </div>
+        <div id="c9" class="cap clip" data-start="10.251" data-duration="1.444" data-track-index="2"><span id="w9-0">später</span> <span id="w9-1">als</span> <span id="w9-2">geplant</span> </div>
+        <div id="c10" class="cap clip" data-start="11.695" data-duration="1.147" data-track-index="2"><span id="w10-0">Schick</span> <span id="w10-1">das</span> <span id="w10-2">jemandem,</span> </div>
+        <div id="c11" class="cap clip" data-start="12.842" data-duration="1.477" data-track-index="2"><span id="w11-0">der</span> <span id="w11-1">jeden</span> <span id="w11-2">Tag</span> <span id="w11-3">Cola</span> <span id="w11-4">trinkt</span> </div>
+        <div id="c12" class="cap clip" data-start="14.319" data-duration="1.385" data-track-index="2"><span id="w12-0">Jetzt</span> <span id="w12-1">wird</span> <span id="w12-2">es</span> <span id="w12-3">spannend:</span> </div>
+        <div id="c13" class="cap clip" data-start="15.704" data-duration="0.948" data-track-index="2"><span id="w13-0">Je</span> <span id="w13-1">mehr</span> <span id="w13-2">Zucker,</span> </div>
+        <div id="c14" class="cap clip" data-start="16.652" data-duration="1.307" data-track-index="2"><span id="w14-0">desto</span> <span id="w14-1">höher</span> <span id="w14-2">die</span> <span id="w14-3">Steuer</span> </div>
+        <div id="c15" class="cap clip" data-start="17.959" data-duration="1.433" data-track-index="2"><span id="w15-0">Ab</span> <span id="w15-1">5</span> <span id="w15-2">g</span> <span id="w15-3">Zucker</span> </div>
+        <div id="c16" class="cap clip" data-start="19.392" data-duration="2.102" data-track-index="2"><span id="w16-0">pro</span> <span id="w16-1">100</span> <span id="w16-2">ml</span> <span id="w16-3">sind</span> <span id="w16-4">es</span> </div>
+        <div id="c17" class="cap clip" data-start="21.494" data-duration="1.995" data-track-index="2"><span id="w17-0">25</span> <span id="w17-1">Cent</span> <span id="w17-2">pro</span> <span id="w17-3">Liter,</span> </div>
+        <div id="c18" class="cap clip" data-start="23.489" data-duration="1.723" data-track-index="2"><span id="w18-0">ab</span> <span id="w18-1">7</span> <span id="w18-2">g</span> <span id="w18-3">30</span> <span id="w18-4">Cent,</span> </div>
+        <div id="c19" class="cap clip" data-start="25.212" data-duration="1.533" data-track-index="2"><span id="w19-0">ab</span> <span id="w19-1">9</span> <span id="w19-2">g</span> <span id="w19-3">35</span> <span id="w19-4">Cent</span> </div>
+        <div id="c20" class="cap clip" data-start="26.745" data-duration="0.58" data-track-index="2"><span id="w20-0">Cola</span> <span id="w20-1">liegt</span> </div>
+        <div id="c21" class="cap clip" data-start="27.325" data-duration="1.72" data-track-index="2"><span id="w21-0">meist</span> <span id="w21-1">in</span> <span id="w21-2">der</span> <span id="w21-3">obersten</span> <span id="w21-4">Stufe.</span> </div>
+        <div id="c22" class="cap clip" data-start="29.045" data-duration="1.966" data-track-index="2"><span id="w22-0">Eine</span> <span id="w22-1">1,5‑Liter‑Flasche</span> <span id="w22-2">kostet</span> </div>
+        <div id="c23" class="cap clip" data-start="31.011" data-duration="1.569" data-track-index="2"><span id="w23-0">dann</span> <span id="w23-1">rund</span> <span id="w23-2">53</span> <span id="w23-3">Cent</span> <span id="w23-4">mehr,</span> </div>
+        <div id="c24" class="cap clip" data-start="32.58" data-duration="1.297" data-track-index="2"><span id="w24-0">wenn</span> <span id="w24-1">der</span> <span id="w24-2">Hersteller</span> </div>
+        <div id="c25" class="cap clip" data-start="33.877" data-duration="1.031" data-track-index="2"><span id="w25-0">alles</span> <span id="w25-1">weitergibt</span> </div>
+        <div id="c26" class="cap clip" data-start="34.908" data-duration="1.343" data-track-index="2"><span id="w26-0">Ausgenommen</span> <span id="w26-1">sind</span> <span id="w26-2">Zero‑</span> </div>
+        <div id="c27" class="cap clip" data-start="36.251" data-duration="1.211" data-track-index="2"><span id="w27-0">und</span> <span id="w27-1">Light‑Getränke,</span> </div>
+        <div id="c28" class="cap clip" data-start="37.462" data-duration="1.763" data-track-index="2"><span id="w28-0">reine</span> <span id="w28-1">Säfte</span> <span id="w28-2">und</span> <span id="w28-3">Milchgetränke</span> </div>
+        <div id="c29" class="cap clip" data-start="39.225" data-duration="2.738" data-track-index="2"><span id="w29-0">Der</span> <span id="w29-1">Bund</span> <span id="w29-2">rechnet</span> <span id="w29-3">2028</span> <span id="w29-4">mit</span> <span id="w29-5">rund</span> </div>
+        <div id="c30" class="cap clip" data-start="41.963" data-duration="2.534" data-track-index="2"><span id="w30-0">1,1</span> <span id="w30-1">Milliarden</span> <span id="w30-2">Euro</span> <span id="w30-3">Einnahmen</span> </div>
+        <div id="c31" class="cap clip" data-start="44.497" data-duration="1.472" data-track-index="2"><span id="w31-0">Kurzer</span> <span id="w31-1">Hinweis:</span> <span id="w31-2">Das</span> <span id="w31-3">ist</span> </div>
+        <div id="c32" class="cap clip" data-start="45.969" data-duration="1.536" data-track-index="2"><span id="w32-0">keine</span> <span id="w32-1">Anlageberatung,</span> </div>
+        <div id="c33" class="cap clip" data-start="47.505" data-duration="1.141" data-track-index="2"><span id="w33-0">nur</span> <span id="w33-1">eine</span> <span id="w33-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="49.25" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 2.162, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); slam("#h1", 0.0 + 0.25); flash(0.0 + 0.25, 0.4); burst("#h-p", 0.0 + 0.35); pop("#h-h", 1.177);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 4.003, ease: "none" }, 2.162);
+      pop("#b-k", 2.162); stempeln("#b-s", 4.612); pop("#b-h", 4.612 + 0.6);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 5.53, ease: "none" }, 6.165);
+      pop("#s-k", 6.165); pop("#s-h", 9.025); pop("#s-h2", 10.251);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 2.624, ease: "none" }, 11.695);
+      pop("#te-r", 11.695); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 11.695 + 0.4); pop("#te-t", 11.695 + 0.6);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 12.426, ease: "none" }, 14.319);
+      pop("#t-h", 14.319); pop("#t-a", 19.392); pop("#t-b", 23.489); pop("#t-c", 25.212); pop("#t-u", 19.392 + 0.3);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 8.163, ease: "none" }, 26.745);
+      pop("#c-k", 26.745); slam("#c-z", 31.011); pop("#c-h", 32.58);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 4.317, ease: "none" }, 34.908);
+      pop("#a-k", 34.908); pop("#a-1", 34.908 + 0.5); pop("#a-2", 36.251 + 0.4); pop("#a-3", 37.462);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 5.272, ease: "none" }, 39.225);
+      slam("#e-z", 41.963 - 0.2); draw("#e-kr-p", 41.963 + 0.4, 0.5); pop("#e-h", 41.963 + 0.8);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 4.753, ease: "none" }, 44.497);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 44.497); stempeln("#hw-s", 45.969);
+      tl.fromTo("#z9-i", { scale: 1.0 }, { scale: 1.06, duration: 49.25, ease: "none" }, 0.0);
+      tl.fromTo("#lb-s", { x: 0 }, { x: -4432, duration: 49.25, ease: "none" }, 0);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.to("#w1-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.235);
+      tl.fromTo("#w1-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.235);
+      tl.to("#w1-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.824);
+      tl.fromTo("#w1-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.824);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.177);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.505);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.505);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.779);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.779);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.162);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.335);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.335);
+      tl.to("#w3-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.567);
+      tl.fromTo("#w3-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.567);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.087);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.341);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.341);
+      tl.to("#w4-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.532);
+      tl.fromTo("#w4-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.532);
+      tl.to("#w4-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.786);
+      tl.fromTo("#w4-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.786);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.612);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.86);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.86);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.42);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.42);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.165);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.484);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.484);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.882);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.882);
+      tl.to("#w6-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.121);
+      tl.fromTo("#w6-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.121);
+      tl.to("#w6-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.36);
+      tl.fromTo("#w6-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.36);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.917);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.313);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.313);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.025);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.332);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.332);
+      tl.to("#w8-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.868);
+      tl.fromTo("#w8-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.868);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.251);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.783);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.783);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.087);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.087);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.695);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.077);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.077);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.296);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.296);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.842);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.069);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.069);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.41);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.41);
+      tl.to("#w11-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.637);
+      tl.fromTo("#w11-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.637);
+      tl.to("#w11-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.921);
+      tl.fromTo("#w11-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.921);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.319);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.665);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.665);
+      tl.to("#w12-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.954);
+      tl.fromTo("#w12-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.954);
+      tl.to("#w12-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.127);
+      tl.fromTo("#w12-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.127);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.704);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.882);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.882);
+      tl.to("#w13-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.178);
+      tl.fromTo("#w13-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.178);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.652);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.993);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.993);
+      tl.to("#w14-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.334);
+      tl.fromTo("#w14-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.334);
+      tl.to("#w14-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.561);
+      tl.fromTo("#w14-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.561);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.959);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.266);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.266);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.471);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.471);
+      tl.to("#w15-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.675);
+      tl.fromTo("#w15-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.675);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.392);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.835);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.835);
+      tl.to("#w16-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.277);
+      tl.fromTo("#w16-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.277);
+      tl.to("#w16-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.609);
+      tl.fromTo("#w16-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.609);
+      tl.to("#w16-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.162);
+      tl.fromTo("#w16-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.162);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.494);
+      tl.to("#w17-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.809);
+      tl.fromTo("#w17-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.809);
+      tl.to("#w17-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.334);
+      tl.fromTo("#w17-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.334);
+      tl.to("#w17-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.754);
+      tl.fromTo("#w17-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.754);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.489);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.812);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.812);
+      tl.to("#w18-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.027);
+      tl.fromTo("#w18-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.027);
+      tl.to("#w18-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.243);
+      tl.fromTo("#w18-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.243);
+      tl.to("#w18-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.566);
+      tl.fromTo("#w18-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.566);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.212);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.519);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.519);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.723);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.723);
+      tl.to("#w19-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.927);
+      tl.fromTo("#w19-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.927);
+      tl.to("#w19-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.234);
+      tl.fromTo("#w19-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.234);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.745);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.009);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.009);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.325);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.681);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.681);
+      tl.to("#w21-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.859);
+      tl.fromTo("#w21-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.859);
+      tl.to("#w21-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.096);
+      tl.fromTo("#w21-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.096);
+      tl.to("#w21-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.63);
+      tl.fromTo("#w21-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.63);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.045);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.373);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.373);
+      tl.to("#w22-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.552);
+      tl.fromTo("#w22-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.552);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.011);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.338);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.338);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.665);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.665);
+      tl.to("#w23-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.861);
+      tl.fromTo("#w23-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.861);
+      tl.to("#w23-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.188);
+      tl.fromTo("#w23-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.188);
+      tl.fromTo("#w24-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.58);
+      tl.to("#w24-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.904);
+      tl.fromTo("#w24-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.904);
+      tl.to("#w24-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.164);
+      tl.fromTo("#w24-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.164);
+      tl.fromTo("#w25-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.877);
+      tl.to("#w25-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.241);
+      tl.fromTo("#w25-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.241);
+      tl.fromTo("#w26-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.908);
+      tl.to("#w26-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.609);
+      tl.fromTo("#w26-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.609);
+      tl.to("#w26-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.901);
+      tl.fromTo("#w26-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.901);
+      tl.fromTo("#w27-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.251);
+      tl.to("#w27-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.493);
+      tl.fromTo("#w27-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.493);
+      tl.fromTo("#w28-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.462);
+      tl.to("#w28-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.815);
+      tl.fromTo("#w28-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.815);
+      tl.to("#w28-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.167);
+      tl.fromTo("#w28-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.167);
+      tl.to("#w28-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.402);
+      tl.fromTo("#w28-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.402);
+      tl.fromTo("#w29-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.225);
+      tl.to("#w29-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.578);
+      tl.fromTo("#w29-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.578);
+      tl.to("#w29-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.02);
+      tl.fromTo("#w29-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.02);
+      tl.to("#w29-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.726);
+      tl.fromTo("#w29-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.726);
+      tl.to("#w29-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 41.168);
+      tl.fromTo("#w29-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 41.168);
+      tl.to("#w29-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 41.521);
+      tl.fromTo("#w29-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 41.521);
+      tl.fromTo("#w30-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 41.963);
+      tl.to("#w30-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 42.301);
+      tl.fromTo("#w30-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.301);
+      tl.to("#w30-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 43.23);
+      tl.fromTo("#w30-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 43.23);
+      tl.to("#w30-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 43.652);
+      tl.fromTo("#w30-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 43.652);
+      tl.fromTo("#w31-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 44.497);
+      tl.to("#w31-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 44.926);
+      tl.fromTo("#w31-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 44.926);
+      tl.to("#w31-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 45.478);
+      tl.fromTo("#w31-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 45.478);
+      tl.to("#w31-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 45.724);
+      tl.fromTo("#w31-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 45.724);
+      tl.fromTo("#w32-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 45.969);
+      tl.to("#w32-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 46.388);
+      tl.fromTo("#w32-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 46.388);
+      tl.fromTo("#w33-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 47.505);
+      tl.to("#w33-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 47.745);
+      tl.fromTo("#w33-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 47.745);
+      tl.to("#w33-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 48.045);
+      tl.fromTo("#w33-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 48.045);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
