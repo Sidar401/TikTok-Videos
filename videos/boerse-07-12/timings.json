@@ -1,0 +1,240 @@
+{
+  "dauer": 50.88,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 3.45,
+      "captions": [
+        {
+          "text": "Alles,",
+          "start": 0.0,
+          "end": 0.37
+        },
+        {
+          "text": "was heute an der Börse",
+          "start": 0.37,
+          "end": 1.727
+        },
+        {
+          "text": "passiert ist – in 60 Sekunden",
+          "start": 1.727,
+          "end": 3.45
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 3.45,
+      "end": 9.511,
+      "captions": [
+        {
+          "text": "Der Dax verliert",
+          "start": 3.45,
+          "end": 5.288
+        },
+        {
+          "text": "0,45 % und schließt",
+          "start": 5.288,
+          "end": 7.494
+        },
+        {
+          "text": "bei 25.799 Punkten",
+          "start": 7.494,
+          "end": 9.511
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 9.511,
+      "end": 13.44,
+      "captions": [
+        {
+          "text": "Vorige Woche scheiterte",
+          "start": 9.511,
+          "end": 11.333
+        },
+        {
+          "text": "er an der Marke von 26.000",
+          "start": 11.333,
+          "end": 13.44
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 13.44,
+      "end": 18.501,
+      "captions": [
+        {
+          "text": "Schuld ist wieder die Sorge",
+          "start": 13.44,
+          "end": 15.175
+        },
+        {
+          "text": "um Nvidia. Die Aktie stand",
+          "start": 15.175,
+          "end": 16.772
+        },
+        {
+          "text": "in den USA erneut unter Druck",
+          "start": 16.772,
+          "end": 18.501
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 18.501,
+      "end": 26.159,
+      "captions": [
+        {
+          "text": "Der Nasdaq 100 verlor",
+          "start": 18.501,
+          "end": 20.353
+        },
+        {
+          "text": "zu Handelsende",
+          "start": 20.353,
+          "end": 21.677
+        },
+        {
+          "text": "in Europa 1,7 %. Der Dow",
+          "start": 21.677,
+          "end": 23.889
+        },
+        {
+          "text": "Jones lag 0,6 % im Minus",
+          "start": 23.889,
+          "end": 26.159
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 26.159,
+      "end": 32.282,
+      "captions": [
+        {
+          "text": "Auch die Chip‑Werte",
+          "start": 26.159,
+          "end": 27.528
+        },
+        {
+          "text": "in Deutschland gaben nach.",
+          "start": 27.528,
+          "end": 29.342
+        },
+        {
+          "text": "Infineon war mit −3,5 %",
+          "start": 29.342,
+          "end": 30.999
+        },
+        {
+          "text": "Schlusslicht im Dax",
+          "start": 30.999,
+          "end": 32.282
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 32.282,
+      "end": 34.902,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 32.282,
+          "end": 33.377
+        },
+        {
+          "text": "der sein Geld",
+          "start": 33.377,
+          "end": 34.145
+        },
+        {
+          "text": "an der Börse hat",
+          "start": 34.145,
+          "end": 34.902
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 34.902,
+      "end": 40.48,
+      "captions": [
+        {
+          "text": "Jetzt wird es",
+          "start": 34.902,
+          "end": 35.624
+        },
+        {
+          "text": "spannend: Am Mittwochabend",
+          "start": 35.624,
+          "end": 37.288
+        },
+        {
+          "text": "entscheidet die US‑Notenbank",
+          "start": 37.288,
+          "end": 39.246
+        },
+        {
+          "text": "Fed über die Zinsen",
+          "start": 39.246,
+          "end": 40.48
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 40.48,
+      "end": 46.175,
+      "captions": [
+        {
+          "text": "Fast alle erwarten eine kleine",
+          "start": 40.48,
+          "end": 42.452
+        },
+        {
+          "text": "Zinserhöhung. Wichtiger ist,",
+          "start": 42.452,
+          "end": 44.113
+        },
+        {
+          "text": "was die Fed",
+          "start": 44.113,
+          "end": 44.836
+        },
+        {
+          "text": "für nächstes Jahr sagt",
+          "start": 44.836,
+          "end": 46.175
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 46.175,
+      "end": 50.273,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 46.175,
+          "end": 47.643
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 47.643,
+          "end": 49.067
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 49.067,
+          "end": 50.273
+        }
+      ]
+    }
+  ]
+}
