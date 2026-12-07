@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 50,
+ "hook": "Im All kann dich<br /><span class=\"y\">niemand SCHREIEN hören!</span>",
+ "hook_end": 2.4,
+ "karte": [5.6, 4.6],
+ "kommentar": [[37.2, 9.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 100px; } #word { top: 1180px; font-size: 84px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
