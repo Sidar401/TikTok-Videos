@@ -98,7 +98,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      macht `ohne_punkt()` in bau_einfach.py automatisch (? und ! bleiben). Gilt auch für Cover-Titel.
    - **Gratis-Guide (Nutzer 05.12.):** Nutzer hat kostenlose E-Books/Guides in der Bio (z. B. Bellen). Gibt es einen zum
      Thema: in Teil 1 + 2 am Ende Satz „…kostenlosen Guide… Link in unserer Bio“ + Szene mit `guide="…"` (Karte oben). Vorher fragen, ob es einen Guide gibt.
-   - **Nutzer 05.12. (3):** Kommentar-Fenster jetzt **oben/mittig** (y 760, Banner 1030) – unten war es auf TikTok kaum
+   - **Nutzer 05.12. (3):** Kommentar-Fenster jetzt **oben/mittig** (y 760, Banner 1030; Teilen-Banner seit 07.12. auch oben y 780) – unten war es auf TikTok kaum
      zu sehen (Bedienleiste). Bild rückt währenddessen automatisch kleiner nach unten (`.pw` in magazin.js).
      **Gesperrte Bilder** in `brand/aussie/gesperrt/` (alter flacher Zeichenstil: aengstlich, bellend, liegend, neugierig,
      sitzend, springend; nur Hand sichtbar: gekrault, gebuerstet, krallen, ohren-putzen, pfotenbalsam, spritze, zecke) – nie mehr nehmen.

@@ -1,4 +1,4 @@
-# Video 9: „So kommt dein Hund immer zurück“ – 3 Teile (Skript-Entwurf 07.12., wartet auf OK)
+# Video 9: „So kommt dein Hund immer zurück“ – 3 Teile (Skript OK 07.12.)
 Bilder: brand/aussie/rr-*. Teil 1 Fehler, Teil 2 Aufbau, Teil 3 Übungen.
 ## Teil 1
 Dein Hund kommt nicht, wenn du rufst? Dann machst du vielleicht einen dieser Fehler.
@@ -37,3 +37,17 @@ So merkt dein Hund: Die Leine ist nicht das Ende vom Spaß.
 Und kommt dein Hund mal nicht: Bleib ruhig und schimpf nie.
 Welche Übung probierst du zuerst? Eins, zwei oder drei? Schreib deine Zahl in die Kommentare.
 Folg uns für mehr Hundewissen.
+Fertig 07.12.: renders/hw-rueckruf-teil{1,2,3}.mp4, Cover v1–v3 (Nutzer wählt).
+## Posting
+### Teil 1
+Titel: Dein Hund kommt nicht, wenn du rufst? 5 Fehler 🙉🐶 (Teil 1/3)
+Beschreibung: Fehler 4 machen fast alle 😬 Wie oft kommt dein Hund beim ersten Rufen? Nie, manchmal oder fast immer? 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #rückruf #hundeerziehung #hundetraining #hundetipps #hundebesitzer #hundeliebe #hund #fyp
+### Teil 2
+Titel: So kommt dein Hund immer zurück – in 5 Schritten 🏃‍♀️🐶 (Teil 2/3)
+Beschreibung: Schritt 3 ist das Geheimnis 🎉 Welchen Schritt übst du gerade? 1, 2, 3, 4 oder 5? Schreib deine Zahl 👇 Teil 3 kommt gleich! 🐾
+#hundewissen #rückruf #hundeerziehung #hundetraining #hundetipps #hundebesitzer #hundeliebe #hund #fyp
+### Teil 3
+Titel: 3 Übungen für einen starken Rückruf 💪🐶 (Teil 3/3)
+Beschreibung: Übung 3 kennen die wenigsten 👀 Welche probierst du zuerst? 1, 2 oder 3? Schreib deine Zahl 👇
+#hundewissen #rückruf #hundeerziehung #hundetraining #hundetipps #hundebesitzer #hundeliebe #hund #fyp

@@ -1,4 +1,4 @@
-# Video 8: „Deshalb sind Schnecken gefährlich für Hunde“ – 2 Teile (Skript-Entwurf 07.12., wartet auf OK)
+# Video 8: „Deshalb sind Schnecken gefährlich für Hunde“ – 2 Teile (Skript OK 07.12.)
 Bilder: brand/aussie/sn-*. Fakten: Schnecken = Zwischenwirt Lungenwurm (Angiostrongylus vasorum), Ansteckung auch über Schleim
 (Napf, Spielzeug); Symptome Husten, Atemnot, Müdigkeit; Schneckenkorn (Metaldehyd) sehr giftig; nicht jede Wurmkur wirkt.
 ## Teil 1
@@ -26,3 +26,13 @@ Tipp fünf: Frag deinen Tierarzt nach einem Schutz gegen Lungenwurm. Denn nicht 
 Hustet dein Hund oder wirkt schlapp, geh bitte zum Tierarzt.
 Wie viele Schnecken hast du im Garten? Kaum, ein paar oder ganz viele? Schreib es in die Kommentare.
 Folg uns für mehr Hundewissen.
+Fertig 07.12.: renders/hw-schnecken-teil{1,2}.mp4, Cover v1–v3 (Nutzer wählt).
+## Posting
+### Teil 1
+Titel: Deshalb sind Schnecken gefährlich für Hunde 🐌⚠️ (Teil 1/2)
+Beschreibung: Schon der Schleim kann reichen – und was im Garten noch gefährlicher ist 😳 Hat dein Hund schon mal eine Schnecke gefressen oder abgeleckt? Ja, nein oder weiß nicht? 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #hundegesundheit #lungenwurm #schnecken #hundetipps #garten #hundebesitzer #hund #fyp
+### Teil 2
+Titel: So schützt du deinen Hund vor Schnecken 🐌🛡️ (Teil 2/2)
+Beschreibung: 5 einfache Tipps – Tipp 5 ist der wichtigste 👀 Wie viele Schnecken hast du im Garten? Kaum, ein paar oder ganz viele? 👇
+#hundewissen #hundegesundheit #lungenwurm #schneckenkorn #hundetipps #garten #tierarzt #hund #fyp

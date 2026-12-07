@@ -6,6 +6,7 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 - Schnellfresser Teil 1–3, Napf umwerfen Teil 1–2, Emotionen Teil 1–2 (renders/ + renders/thumbnails/).
 
 ## Offen
+- Fertig 07.12.: Schnecken Teil 1+2, Rückruf Teil 1–3 (renders/), Cover v1–v3 – Nutzer wählt.
 - Fertig 04.12.: Mundgeruch Teil 1+2 (renders/hw-mundgeruch-teil{1,2}.mp4), Cover gewählt: Teil 1 = v1, Teil 2 = v2 (…-cover.jpg). Neu gemacht 04.12. (Merriweather, konkrete Kommentar-Fragen).
 - Fertig 03.12.: Trinken Teil 1+2 (renders/hw-trinken-teil{1,2}.mp4, Cover gewählt).
 - Emotionen: 3 Bilder hatten abgeschnittene Personen (emo-gesicht, emo-schnueffeln, emo-wut). Nutzer lässt bei ChatGPT
