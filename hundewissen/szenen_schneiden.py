@@ -12,10 +12,16 @@ fg = ~np.isin(lab, list(rand))
 l, n = nd.label(fg); s = nd.sum(fg, l, range(1, n + 1)); com = nd.center_of_mass(fg, l, range(1, n + 1))
 xs = [int(v) for v in os.environ.get('XS', f'{W//3},{2*W//3}').split(',')]; ys = int(os.environ.get('YS', H // 2))
 for k in range(6):
-    r, c = divmod(k, 3); keep = np.zeros_like(fg)
+    r, c = divmod(k, 3); keep = np.zeros_like(fg); klein = []
     for i in range(n):
-        if s[i] < 300: continue
+        if s[i] < 25: continue
         cy, cx = com[i]; cc = sum(cx > x for x in xs); rr = int(cy > ys)
-        if (rr, cc) == (r, c): keep |= (l == i + 1)
+        if (rr, cc) != (r, c): continue
+        if s[i] >= 1500: keep |= (l == i + 1)
+        else: klein.append(i)
+    ys_, xs_ = np.nonzero(keep); y0, y1, x0, x1 = ys_.min() - 40, ys_.max() + 40, xs_.min() - 40, xs_.max() + 40
+    for i in klein:  # Kleinteile (Körner, Gras) nur, wenn sie beim Motiv liegen – keine Reste der Nachbarszene
+        cy, cx = com[i]
+        if y0 <= cy <= y1 and x0 <= cx <= x1: keep |= (l == i + 1)
     al = Image.fromarray((keep * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     t = im.copy(); t.putalpha(al); t = t.crop(t.getbbox()); t.save(f'brand/aussie/{names[k]}.png'); print(names[k], t.size)
