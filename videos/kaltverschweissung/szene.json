@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 56,
+ "hook": "Zwei Metallstücke<br /><span class=\"y\">verschmelzen im All!</span>",
+ "hook_end": 3.7,
+ "karte": [6.0, 4.6],
+ "kommentar": [[46.6, 9.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 98px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
