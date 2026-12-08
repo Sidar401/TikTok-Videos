@@ -124,3 +124,7 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - Keine stillen Schlusssekunden. Die Kommentar-Karte ersetzt keinen Inhalt.
 - Ist die Stimme zu kurz, vor dem Rendern mehr Fakten sprechen lassen oder mehr Einblendungen setzen.
 - Die bereits gerenderten Videos vom 07.12. (Im All kann dich niemand schreien, Teelöffel Neutronenstern) werden NICHT neu gemacht.
+
+## Folgen-Karte (Nutzer 08.12., AB SOFORT)
+- Karte oben-mitte (nicht mehr über der Schrift). Untertext: „Täglich neue Videos“.
+- Klick-Ton beim Tipp auf den Folgen-Knopf: `klick-doppel` (Maus-Doppelklick). Im cues.json bei Karten-Start + 1,9 s eintragen, Lautstärke 0.3.

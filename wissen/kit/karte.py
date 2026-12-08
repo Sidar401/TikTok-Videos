@@ -20,7 +20,7 @@ CSS = """
 """
 def html(s, d):
     return (f'<div id="fk-box" class="clip" data-start="{s}" data-duration="{d}" data-track-index="5"><div id="fk-wrap"><div class="fk-av"><div class="fk-ring"></div></div>'
-            f'<div id="fk"><div class="n">Novaro</div><div class="d">Weltraum, einfach erklärt</div><div class="btn" id="fk-btn"><span class="a">Folgen</span><span class="b">{CHECK}Gefolgt</span></div><div id="fk-shine"></div></div></div>'
+            f'<div id="fk"><div class="n">Novaro</div><div class="d">Täglich neue Videos</div><div class="btn" id="fk-btn"><span class="a">Folgen</span><span class="b">{CHECK}Gefolgt</span></div><div id="fk-shine"></div></div></div>'
             f'<div id="fk-rip"></div><div id="fk-touch"></div></div>')
 def js(s, d):
     T = s + 1.9
