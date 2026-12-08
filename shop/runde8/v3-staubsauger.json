@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 3.9,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.54,
    "bg": "hell",
    "titel": "Sogar der *Hund*|will ihn",
    "hund": "sauger-maul"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.2,
    "bg": "hell",
    "titel": "Passt in jede|*Schublade*",
    "hund": "shop/produkte/staubsauger/groesse"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.52,
    "bg": "hell",
    "titel": "In *Sekunden*|sauber",
    "hund": "sauger-sauber"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.6,
    "bg": "hell",
    "titel": "*3 Farben*",
    "hund": "shop/produkte/staubsauger/farben"

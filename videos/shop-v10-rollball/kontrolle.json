@@ -1,0 +1,15 @@
+{
+ "gehoert": "Das Weihnachtsgeschenk, über das sich dein Hund am meisten freut. Ein Stups und der Ball rollt los. Er zwitschert und hat Seile zum Zerren. Über 12.000 Mal verkauft, unter 20 Euro. Tipp unten links auf den Button. Das Christkind macht den Rest.",
+ "abweichungen": [
+  [
+   "replace",
+   "zwölftausend",
+   "12 000"
+  ],
+  [
+   "replace",
+   "zwanzig",
+   "20"
+  ]
+ ]
+}

@@ -9,33 +9,33 @@
   "badge": "Bestseller",
   "endfarbe": "orange"
  },
- "ende": 3,
+ "ende": 4.14,
  "endkarte": "pfeil",
  "szenen": [
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.26,
    "bg": "hell",
    "titel": "Drinnen|*auspowern*",
    "hund": "teppich-wartet"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 3.36,
    "bg": "hell",
    "titel": "Die *Nase*|legt los",
    "hund": "teppich-sucht"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.56,
    "bg": "hell",
    "titel": "Langsam|*fressen*",
    "hund": "teppich-zufrieden"
   },
   {
    "typ": "titel",
-   "dur": 3,
+   "dur": 2.8,
    "bg": "hell",
    "titel": "Danach:|*Tiefschlaf*",
    "hund": "teppich-schlaeft"
