@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="43.86" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="3.118" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="h1" class="t glow-r" style="top:600px;font-size:118px">31. DEZEMBER</div><div id="h-h" class="hand" style="position:absolute;left:540px;top:840px;font-size:84px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Schulden verjähren?</div><div id="h-p" style="position:absolute;inset:0;z-index:4;pointer-events:none"><div class="p" data-dx="308" data-dy="0" style="left:527px;top:687px;width:26px;height:26px;background:#ff4d4d;box-shadow:0 0 26px #ff4d4d;opacity:0"></div><div class="p" data-dx="441" data-dy="286" style="left:534px;top:694px;width:12px;height:12px;background:#ffd54a;box-shadow:0 0 12px #ffd54a;opacity:0"></div><div class="p" data-dx="346" data-dy="398" style="left:527px;top:687px;width:25px;height:25px;background:#fff;box-shadow:0 0 25px #fff;opacity:0"></div><div class="p" data-dx="213" data-dy="228" style="left:532px;top:692px;width:16px;height:16px;background:#ff4d4d;box-shadow:0 0 16px #ff4d4d;opacity:0"></div><div class="p" data-dx="382" data-dy="357" style="left:528px;top:688px;width:24px;height:24px;background:#ffd54a;box-shadow:0 0 24px #ffd54a;opacity:0"></div><div class="p" data-dx="302" data-dy="435" style="left:530px;top:690px;width:20px;height:20px;background:#fff;box-shadow:0 0 20px #fff;opacity:0"></div><div class="p" data-dx="21" data-dy="316" style="left:529px;top:689px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="-266" data-dy="448" style="left:529px;top:689px;width:23px;height:23px;background:#ffd54a;box-shadow:0 0 23px #ffd54a;opacity:0"></div><div class="p" data-dx="-409" data-dy="339" style="left:531px;top:691px;width:18px;height:18px;background:#fff;box-shadow:0 0 18px #fff;opacity:0"></div><div class="p" data-dx="-248" data-dy="203" style="left:528px;top:688px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-371" data-dy="363" style="left:533px;top:693px;width:14px;height:14px;background:#ffd54a;box-shadow:0 0 14px #ffd54a;opacity:0"></div><div class="p" data-dx="-433" data-dy="312" style="left:527px;top:687px;width:26px;height:26px;background:#fff;box-shadow:0 0 26px #fff;opacity:0"></div><div class="p" data-dx="-322" data-dy="43" style="left:535px;top:695px;width:10px;height:10px;background:#ff4d4d;box-shadow:0 0 10px #ff4d4d;opacity:0"></div><div class="p" data-dx="-457" data-dy="-241" style="left:527px;top:687px;width:26px;height:26px;background:#ffd54a;box-shadow:0 0 26px #ffd54a;opacity:0"></div><div class="p" data-dx="-336" data-dy="-417" style="left:533px;top:693px;width:14px;height:14px;background:#fff;box-shadow:0 0 14px #fff;opacity:0"></div><div class="p" data-dx="-192" data-dy="-267" style="left:528px;top:688px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-339" data-dy="-386" style="left:531px;top:691px;width:18px;height:18px;background:#ffd54a;box-shadow:0 0 18px #ffd54a;opacity:0"></div><div class="p" data-dx="-317" data-dy="-434" style="left:529px;top:689px;width:23px;height:23px;background:#fff;box-shadow:0 0 23px #fff;opacity:0"></div><div class="p" data-dx="-64" data-dy="-327" style="left:530px;top:690px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="213" data-dy="-465" style="left:530px;top:690px;width:20px;height:20px;background:#ffd54a;box-shadow:0 0 20px #ffd54a;opacity:0"></div><div class="p" data-dx="420" data-dy="-338" style="left:528px;top:688px;width:24px;height:24px;background:#fff;box-shadow:0 0 24px #fff;opacity:0"></div><div class="p" data-dx="285" data-dy="-181" style="left:532px;top:692px;width:17px;height:17px;background:#ff4d4d;box-shadow:0 0 17px #ff4d4d;opacity:0"></div><div class="p" data-dx="402" data-dy="-312" style="left:527px;top:687px;width:25px;height:25px;background:#ffd54a;box-shadow:0 0 25px #ffd54a;opacity:0"></div><div class="p" data-dx="438" data-dy="-317" style="left:534px;top:694px;width:13px;height:13px;background:#fff;box-shadow:0 0 13px #fff;opacity:0"></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="3.118" data-duration="4.132" data-track-index="1"><div id="z1-i" class="inner"><div id="r-z" class="t glow-o" style="top:520px;font-size:160px">3 JAHRE</div><div id="r-k" style="position:absolute;left:80px;top:800px;width:920px;height:190px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:46px;color:#fff;line-height:1.05">Gläubiger kann Geld nicht mehr durchsetzen</div></div><svg id="r-kr" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:5;pointer-events:none"><path id="r-kr-p" d="M341 559 L373 552 L408 547 L444 543 L481 540 L518 538 L557 538 L594 539 L631 542 L664 547 L695 553 L723 560 L749 568 L772 576 L796 584 L819 592 L841 601 L861 611 L876 623 L886 634 L888 647 L882 659 L869 670 L851 681 L829 691 L805 699 L779 707 L752 715 L723 722 L692 727 L660 732 L625 735 L589 737 L553 738 L516 737 L480 736 L443 734 L407 731 L371 727 L336 722 L303 715 L275 707 L253 697 L238 686 L229 675 L225 664 L225 653 L227 643 L230 632 L233 622 L238 611 L245 601 L257 590 L274 580 L296 571 L323 563 L354 556 L388 550 L423 545 L459 542 L497 539" fill="none" stroke="#ffd54a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg></div></div>
+      <div id="z2" class="scene clip" data-start="7.25" data-duration="8.493" data-track-index="1"><div id="z2-i" class="inner"><div id="f-a" style="position:absolute;left:150px;top:460px;width:780px;height:160px;border-radius:26px;border:6px solid #8a949c;background:#14181b;box-shadow:0 0 50px #8a949c55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:62px;color:#fff;line-height:1.05">Rechnung aus 2023</div></div><svg id="f-pf" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:4;pointer-events:none"><path id="f-pf-p" d="M540 650 Q540 735 540 820" fill="none" stroke="#ffd54a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/><path id="f-pf-k" d="M524 790 L540 820 L556 790" fill="none" stroke="#ffd54a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg><div id="f-b" style="position:absolute;left:150px;top:850px;width:780px;height:160px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:62px;color:#fff;line-height:1.05">läuft ab: 31.12.2026</div></div><div id="f-h" class="hand" style="position:absolute;left:540px;top:1090px;font-size:56px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Frist startet zum Jahresende</div></div></div>
+      <div id="z3" class="scene clip" data-start="15.743" data-duration="2.524" data-track-index="1"><div id="z3-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der noch alte<br/>Rechnungen offen hat!</div></div></div>
+      <div id="z4" class="scene clip" data-start="18.267" data-duration="7.576" data-track-index="1"><div id="z4-i" class="inner"><div id="n-h" class="hand" style="position:absolute;left:540px;top:440px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Achtung: Neustart der 3 Jahre!</div><div id="n-a" style="position:absolute;left:100px;top:540px;width:880px;height:170px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:58px;color:#fff;line-height:1.05">Kleine Teilzahlung</div></div><div id="n-b" style="position:absolute;left:100px;top:760px;width:880px;height:170px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:52px;color:#fff;line-height:1.05">Schriftliches Anerkenntnis</div></div><div id="n-s" style="position:absolute;left:270px;top:990px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:84px;letter-spacing:4px;white-space:nowrap;transform:rotate(-7deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">NEUSTART</div></div></div>
+      <div id="z5" class="scene clip" data-start="25.843" data-duration="4.264" data-track-index="1"><div id="z5-i" class="inner"><div id="m-a" style="position:absolute;left:100px;top:500px;width:880px;height:190px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:56px;color:#fff;line-height:1.05">Einfache Mahnung</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">stoppt die Frist NICHT</div></div><div id="m-b" style="position:absolute;left:100px;top:800px;width:880px;height:190px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:50px;color:#fff;line-height:1.05">Gerichtlicher Mahnbescheid</div><div class="mono" style="font-size:26px;color:#8a949c;margin-top:8px">stoppt die Frist</div></div></div></div>
+      <div id="z6" class="scene clip" data-start="30.107" data-duration="4.077" data-track-index="1"><div id="z6-i" class="inner"><div id="e-k" style="position:absolute;left:100px;top:480px;width:880px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">Einrede der Verjährung</div></div><div id="e-1" class="hand" style="position:absolute;left:540px;top:780px;font-size:76px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Schuld erlischt nicht!</div><div id="e-2" class="hand" style="position:absolute;left:540px;top:930px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Du musst dich darauf berufen</div></div></div>
+      <div id="z7" class="scene clip" data-start="34.184" data-duration="4.52" data-track-index="1"><div id="z7-i" class="inner"><div id="z-z" class="t glow-r" style="top:560px;font-size:150px">30 JAHRE</div><div id="z-h" class="hand" style="position:absolute;left:540px;top:860px;font-size:54px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">bei Urteil oder Vollstreckungsbescheid</div></div></div>
+      <div id="z8" class="scene clip" data-start="38.704" data-duration="5.156" data-track-index="1"><div id="z8-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:540px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:80px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Rechts-<br/>beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:960px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="z9" class="scene clip" data-start="0.0" data-duration="43.86" data-track-index="9"><div id="z9-i" class="inner"><div id="lb" style="position:absolute;left:0;top:1190px;width:1080px;height:90px;background:#0b0d0ef2;border-top:4px solid #ff4d4d77;border-bottom:4px solid #ff4d4d77;overflow:hidden;z-index:8"><div id="lb-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:48px"><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SCHULDEN VERJÄHREN 31.12.</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">3 JAHRE FRIST</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">TEILZAHLUNG = NEUSTART</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MAHNBESCHEID STOPPT</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ffd54a">MIT URTEIL: 30 JAHRE</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="1.719" data-track-index="2"><span id="w1-0">Manche</span> <span id="w1-1">Schulden</span> <span id="w1-2">verjähren</span> </div>
+        <div id="c2" class="cap clip" data-start="1.719" data-duration="1.399" data-track-index="2"><span id="w2-0">schon</span> <span id="w2-1">am</span> <span id="w2-2">31.</span> <span id="w2-3">Dezember</span> </div>
+        <div id="c3" class="cap clip" data-start="3.118" data-duration="1.281" data-track-index="2"><span id="w3-0">Die</span> <span id="w3-1">Regel:</span> <span id="w3-2">Nach</span> <span id="w3-3">drei</span> <span id="w3-4">Jahren</span> </div>
+        <div id="c4" class="cap clip" data-start="4.399" data-duration="1.347" data-track-index="2"><span id="w4-0">kann</span> <span id="w4-1">der</span> <span id="w4-2">Gläubiger</span> <span id="w4-3">sein</span> </div>
+        <div id="c5" class="cap clip" data-start="5.746" data-duration="1.504" data-track-index="2"><span id="w5-0">Geld</span> <span id="w5-1">nicht</span> <span id="w5-2">mehr</span> <span id="w5-3">durchsetzen</span> </div>
+        <div id="c6" class="cap clip" data-start="7.25" data-duration="2.294" data-track-index="2"><span id="w6-0">Die</span> <span id="w6-1">Frist</span> <span id="w6-2">startet</span> <span id="w6-3">am</span> <span id="w6-4">Ende</span> </div>
+        <div id="c7" class="cap clip" data-start="9.544" data-duration="2.108" data-track-index="2"><span id="w7-0">des</span> <span id="w7-1">Jahres.</span> <span id="w7-2">Rechnungen</span> </div>
+        <div id="c8" class="cap clip" data-start="11.652" data-duration="1.917" data-track-index="2"><span id="w8-0">aus</span> <span id="w8-1">2023</span> <span id="w8-2">laufen</span> <span id="w8-3">also</span> </div>
+        <div id="c9" class="cap clip" data-start="13.569" data-duration="2.174" data-track-index="2"><span id="w9-0">am</span> <span id="w9-1">31.</span> <span id="w9-2">Dezember</span> <span id="w9-3">2026</span> <span id="w9-4">ab</span> </div>
+        <div id="c10" class="cap clip" data-start="15.743" data-duration="0.954" data-track-index="2"><span id="w10-0">Schick</span> <span id="w10-1">das</span> <span id="w10-2">jemandem,</span> </div>
+        <div id="c11" class="cap clip" data-start="16.697" data-duration="0.639" data-track-index="2"><span id="w11-0">der</span> <span id="w11-1">noch</span> <span id="w11-2">alte</span> </div>
+        <div id="c12" class="cap clip" data-start="17.336" data-duration="0.931" data-track-index="2"><span id="w12-0">Rechnungen</span> <span id="w12-1">offen</span> <span id="w12-2">hat</span> </div>
+        <div id="c13" class="cap clip" data-start="18.267" data-duration="1.368" data-track-index="2"><span id="w13-0">Jetzt</span> <span id="w13-1">wird</span> <span id="w13-2">es</span> <span id="w13-3">spannend:</span> </div>
+        <div id="c14" class="cap clip" data-start="19.635" data-duration="1.801" data-track-index="2"><span id="w14-0">Schon</span> <span id="w14-1">eine</span> <span id="w14-2">kleine</span> <span id="w14-3">Teilzahlung</span> </div>
+        <div id="c15" class="cap clip" data-start="21.436" data-duration="1.553" data-track-index="2"><span id="w15-0">startet</span> <span id="w15-1">die</span> <span id="w15-2">drei</span> <span id="w15-3">Jahre</span> <span id="w15-4">neu</span> </div>
+        <div id="c16" class="cap clip" data-start="22.989" data-duration="1.129" data-track-index="2"><span id="w16-0">Auch</span> <span id="w16-1">ein</span> <span id="w16-2">schriftliches</span> </div>
+        <div id="c17" class="cap clip" data-start="24.118" data-duration="0.665" data-track-index="2"><span id="w17-0">Anerkenntnis</span> </div>
+        <div id="c18" class="cap clip" data-start="24.783" data-duration="1.06" data-track-index="2"><span id="w18-0">startet</span> <span id="w18-1">die</span> <span id="w18-2">Frist</span> <span id="w18-3">neu</span> </div>
+        <div id="c19" class="cap clip" data-start="25.843" data-duration="1.143" data-track-index="2"><span id="w19-0">Eine</span> <span id="w19-1">einfache</span> <span id="w19-2">Mahnung</span> </div>
+        <div id="c20" class="cap clip" data-start="26.986" data-duration="1.313" data-track-index="2"><span id="w20-0">stoppt</span> <span id="w20-1">die</span> <span id="w20-2">Frist</span> <span id="w20-3">nicht.</span> </div>
+        <div id="c21" class="cap clip" data-start="28.299" data-duration="0.878" data-track-index="2"><span id="w21-0">Ein</span> <span id="w21-1">gerichtlicher</span> </div>
+        <div id="c22" class="cap clip" data-start="29.177" data-duration="0.93" data-track-index="2"><span id="w22-0">Mahnbescheid</span> <span id="w22-1">schon</span> </div>
+        <div id="c23" class="cap clip" data-start="30.107" data-duration="0.61" data-track-index="2"><span id="w23-0">Und</span> <span id="w23-1">die</span> <span id="w23-2">Schuld</span> </div>
+        <div id="c24" class="cap clip" data-start="30.717" data-duration="0.961" data-track-index="2"><span id="w24-0">verschwindet</span> <span id="w24-1">nicht</span> </div>
+        <div id="c25" class="cap clip" data-start="31.678" data-duration="1.229" data-track-index="2"><span id="w25-0">von</span> <span id="w25-1">allein:</span> <span id="w25-2">Du</span> <span id="w25-3">musst</span> <span id="w25-4">dich</span> </div>
+        <div id="c26" class="cap clip" data-start="32.907" data-duration="1.277" data-track-index="2"><span id="w26-0">auf</span> <span id="w26-1">die</span> <span id="w26-2">Verjährung</span> <span id="w26-3">berufen</span> </div>
+        <div id="c27" class="cap clip" data-start="34.184" data-duration="0.272" data-track-index="2"><span id="w27-0">Gibt</span> <span id="w27-1">es</span> </div>
+        <div id="c28" class="cap clip" data-start="34.456" data-duration="0.319" data-track-index="2"><span id="w28-0">schon</span> </div>
+        <div id="c29" class="cap clip" data-start="34.775" data-duration="1.084" data-track-index="2"><span id="w29-0">ein</span> <span id="w29-1">Gerichtsurteil</span> </div>
+        <div id="c30" class="cap clip" data-start="35.859" data-duration="0.255" data-track-index="2"><span id="w30-0">oder</span> </div>
+        <div id="c31" class="cap clip" data-start="36.114" data-duration="0.319" data-track-index="2"><span id="w31-0">einen</span> </div>
+        <div id="c32" class="cap clip" data-start="36.433" data-duration="1.467" data-track-index="2"><span id="w32-0" style="font-size:63px">Vollstreckungsbescheid,</span> </div>
+        <div id="c33" class="cap clip" data-start="37.9" data-duration="0.804" data-track-index="2"><span id="w33-0">gelten</span> <span id="w33-1">30</span> <span id="w33-2">Jahre</span> </div>
+        <div id="c34" class="cap clip" data-start="38.704" data-duration="1.724" data-track-index="2"><span id="w34-0">Kurzer</span> <span id="w34-1">Hinweis:</span> <span id="w34-2">Das</span> <span id="w34-3">ist</span> <span id="w34-4">keine</span> </div>
+        <div id="c35" class="cap clip" data-start="40.428" data-duration="1.792" data-track-index="2"><span id="w35-0">Anlage‑</span> <span id="w35-1">oder</span> <span id="w35-2">Rechtsberatung,</span> </div>
+        <div id="c36" class="cap clip" data-start="42.22" data-duration="1.032" data-track-index="2"><span id="w36-0">nur</span> <span id="w36-1">eine</span> <span id="w36-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="43.86" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 3.118, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); slam("#h1", 0.0 + 0.25); flash(0.0 + 0.25, 0.4); burst("#h-p", 0.0 + 0.35); pop("#h-h", 1.719);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 4.132, ease: "none" }, 3.118);
+      slam("#r-z", 3.118 + 0.1); draw("#r-kr-p", 3.118 + 1.0, 0.45); pop("#r-k", 4.399);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 8.493, ease: "none" }, 7.25);
+      pop("#f-a", 11.652 - 0.6); draw("#f-pf-p", 11.652, 0.45); pop("#f-pf-k", 11.652 + 0.4); pop("#f-b", 13.569); pop("#f-h", 7.25 + 0.4);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 2.524, ease: "none" }, 15.743);
+      pop("#te-r", 15.743); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 15.743 + 0.4); pop("#te-t", 15.743 + 0.6);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 7.576, ease: "none" }, 18.267);
+      pop("#n-h", 18.267); pop("#n-a", 19.635); pop("#n-b", 22.989); stempeln("#n-s", 24.783);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 4.264, ease: "none" }, 25.843);
+      pop("#m-a", 25.843); pop("#m-b", 28.299);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 4.077, ease: "none" }, 30.107);
+      pop("#e-k", 30.107); pop("#e-1", 30.717); pop("#e-2", 31.678);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 4.52, ease: "none" }, 34.184);
+      slam("#z-z", 34.775 - 0.3); pop("#z-h", 34.775 + 0.7);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 5.156, ease: "none" }, 38.704);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 38.704); stempeln("#hw-s", 40.428);
+      tl.fromTo("#z9-i", { scale: 1.0 }, { scale: 1.06, duration: 43.86, ease: "none" }, 0.0);
+      tl.fromTo("#lb-s", { x: 0 }, { x: -3947, duration: 43.86, ease: "none" }, 0);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.to("#w1-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.463);
+      tl.fromTo("#w1-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.463);
+      tl.to("#w1-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.058);
+      tl.fromTo("#w1-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.058);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.719);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.101);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.101);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.291);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.291);
+      tl.to("#w2-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.546);
+      tl.fromTo("#w2-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.546);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.118);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.301);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.301);
+      tl.to("#w3-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.621);
+      tl.fromTo("#w3-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.621);
+      tl.to("#w3-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.85);
+      tl.fromTo("#w3-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.85);
+      tl.to("#w3-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.079);
+      tl.fromTo("#w3-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.079);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.399);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.68);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.68);
+      tl.to("#w4-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.904);
+      tl.fromTo("#w4-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.904);
+      tl.to("#w4-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.465);
+      tl.fromTo("#w4-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.465);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.746);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.015);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.015);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.337);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.337);
+      tl.to("#w5-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.605);
+      tl.fromTo("#w5-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.605);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.25);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.603);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.603);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.132);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.132);
+      tl.to("#w6-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.838);
+      tl.fromTo("#w6-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.838);
+      tl.to("#w6-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.103);
+      tl.fromTo("#w6-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.103);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.544);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.911);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.911);
+      tl.to("#w7-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.644);
+      tl.fromTo("#w7-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.644);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.652);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.017);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.017);
+      tl.to("#w8-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.474);
+      tl.fromTo("#w8-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.474);
+      tl.to("#w8-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.113);
+      tl.fromTo("#w8-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.113);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.569);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.841);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.841);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.203);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.203);
+      tl.to("#w9-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.018);
+      tl.fromTo("#w9-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.018);
+      tl.to("#w9-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.471);
+      tl.fromTo("#w9-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.471);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.743);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.061);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.061);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.243);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.243);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.697);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.88);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.88);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.108);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.108);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.336);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.824);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.824);
+      tl.to("#w12-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.09);
+      tl.fromTo("#w12-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.09);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.267);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.609);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.609);
+      tl.to("#w13-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.894);
+      tl.fromTo("#w13-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.894);
+      tl.to("#w13-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.065);
+      tl.fromTo("#w13-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.065);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.635);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.995);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.995);
+      tl.to("#w14-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.295);
+      tl.fromTo("#w14-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.295);
+      tl.to("#w14-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.716);
+      tl.fromTo("#w14-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.716);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.436);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.896);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.896);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.126);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.126);
+      tl.to("#w15-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.414);
+      tl.fromTo("#w15-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.414);
+      tl.to("#w15-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.759);
+      tl.fromTo("#w15-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.759);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.989);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.234);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.234);
+      tl.to("#w16-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.431);
+      tl.fromTo("#w16-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.431);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.118);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.783);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.168);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.168);
+      tl.to("#w18-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.361);
+      tl.fromTo("#w18-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.361);
+      tl.to("#w18-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.65);
+      tl.fromTo("#w18-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.65);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.843);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.103);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.103);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.57);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.57);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.986);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.369);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.369);
+      tl.to("#w20-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.588);
+      tl.fromTo("#w20-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.588);
+      tl.to("#w20-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.916);
+      tl.fromTo("#w20-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.916);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.299);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.494);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.494);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.177);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.813);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.813);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.107);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.27);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.27);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.432);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.432);
+      tl.fromTo("#w24-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.717);
+      tl.to("#w24-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.375);
+      tl.fromTo("#w24-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.375);
+      tl.fromTo("#w25-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.678);
+      tl.to("#w25-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.867);
+      tl.fromTo("#w25-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.867);
+      tl.to("#w25-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.245);
+      tl.fromTo("#w25-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.245);
+      tl.to("#w25-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.387);
+      tl.fromTo("#w25-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.387);
+      tl.to("#w25-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.671);
+      tl.fromTo("#w25-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.671);
+      tl.fromTo("#w26-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.907);
+      tl.to("#w26-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.096);
+      tl.fromTo("#w26-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.096);
+      tl.to("#w26-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.285);
+      tl.fromTo("#w26-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.285);
+      tl.to("#w26-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.806);
+      tl.fromTo("#w26-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.806);
+      tl.fromTo("#w27-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.184);
+      tl.to("#w27-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.354);
+      tl.fromTo("#w27-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.354);
+      tl.fromTo("#w28-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.456);
+      tl.fromTo("#w29-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.775);
+      tl.to("#w29-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.003);
+      tl.fromTo("#w29-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.003);
+      tl.fromTo("#w30-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.859);
+      tl.fromTo("#w31-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.114);
+      tl.fromTo("#w32-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.433);
+      tl.fromTo("#w33-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.9);
+      tl.to("#w33-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.252);
+      tl.fromTo("#w33-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.252);
+      tl.to("#w33-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.403);
+      tl.fromTo("#w33-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.403);
+      tl.fromTo("#w34-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.704);
+      tl.to("#w34-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.106);
+      tl.fromTo("#w34-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.106);
+      tl.to("#w34-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.623);
+      tl.fromTo("#w34-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.623);
+      tl.to("#w34-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.853);
+      tl.fromTo("#w34-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.853);
+      tl.to("#w34-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.083);
+      tl.fromTo("#w34-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.083);
+      tl.fromTo("#w35-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.428);
+      tl.to("#w35-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.922);
+      tl.fromTo("#w35-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.922);
+      tl.to("#w35-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 41.231);
+      tl.fromTo("#w35-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 41.231);
+      tl.fromTo("#w36-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.22);
+      tl.to("#w36-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 42.437);
+      tl.fromTo("#w36-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.437);
+      tl.to("#w36-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 42.709);
+      tl.fromTo("#w36-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.709);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
