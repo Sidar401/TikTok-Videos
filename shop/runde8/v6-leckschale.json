@@ -1,0 +1,45 @@
+{
+ "name": "shop-v6-leckschale",
+ "produkt": {
+  "bild": "shop/produkte/leckschale/blau-vorne.png",
+  "preis": "",
+  "sterne": "4,3",
+  "verkauft": "2.677× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Silvester|*ohne Panik*",
+   "hund": "gewitter"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Schlecken|*beruhigt*",
+   "hund": "leckschale-leckt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Lange*|beschäftigt",
+   "hund": "leckschale-schwarz"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Blau*|oder Schwarz",
+   "hund": "leckschale-entspannt"
+  }
+ ],
+ "stimme": true
+}

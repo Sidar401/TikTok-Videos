@@ -1,0 +1,45 @@
+{
+ "name": "shop-v5-schnueffelteppich",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelteppich/oben.png",
+  "preis": "",
+  "sterne": "4,7",
+  "verkauft": "826× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Drinnen|*auspowern*",
+   "hund": "teppich-wartet"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Die *Nase*|legt los",
+   "hund": "teppich-sucht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Langsam|*fressen*",
+   "hund": "teppich-zufrieden"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Danach:|*Tiefschlaf*",
+   "hund": "teppich-schlaeft"
+  }
+ ],
+ "stimme": true
+}

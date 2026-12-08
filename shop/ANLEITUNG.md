@@ -87,3 +87,5 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 - ChatGPT: max. **2 Bilder pro Code**, max. **3 Codes pro Tag** → Produkte als Collage (`renders/chatgpt/`).
 - 4.12.: 28 vom Nutzer markierte Aussie-Bilder gelöscht (u. a. satt, medaille, tafel, tisch, waelzen, zahnbuerste, schwimmen). Nur Bilder in `brand/aussie/` nutzen.
 - Neue Motive Schritt für Schritt: 2 Codes pro Tag, zuerst Hund + Produkt zusammen (wie puzzle-pfote, ball-stupsen).
+- 8.12. vidIQ-Einstiege (TikTok, Nov./Dez.): Weihnachtsgeschenk („Das perfekte Weihnachtsgeschenk für …“), „Wenn dein Hund nie müde wird, brauchst du das“,
+  „Macht aus dem Badetag ein Wellness-Programm“, Rätsel/Test („Teste mal, ob dein Hund …“). Einstiege jede Runde wechseln, nie gleich wiederholen.

@@ -1,0 +1,45 @@
+{
+ "name": "shop-v1-pflegeset",
+ "produkt": {
+  "bild": "shop/produkte/pflegeset/geraet.png",
+  "preis": "",
+  "sterne": "4,8",
+  "verkauft": "7.488× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 5.14,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.7,
+   "bg": "hell",
+   "titel": "Haart *schneller*|als du saugst?",
+   "hund": "pflegeset-staunt"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.48,
+   "bg": "hell",
+   "titel": "Bürsten|*und* saugen",
+   "hund": "pflegeset-ruecken"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.8,
+   "bg": "hell",
+   "titel": "Auch für|die *Krallen*",
+   "hund": "krallen-pfote"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.12,
+   "bg": "hell",
+   "titel": "*7.488×*|verkauft",
+   "hund": "pflegeset-gepflegt"
+  }
+ ],
+ "stimme": true
+}

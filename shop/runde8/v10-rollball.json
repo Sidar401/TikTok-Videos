@@ -1,0 +1,45 @@
+{
+ "name": "shop-v10-rollball",
+ "produkt": {
+  "bild": "shop/produkte/rollball/vorne.png",
+  "preis": "",
+  "sterne": "4,0",
+  "verkauft": "12.800× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Das beste|*Geschenk*",
+   "hund": "weihnachtsbaum"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "Ein *Stups*,|und los",
+   "hund": "ball-stupsen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*Zwitschert*|wie ein Vogel",
+   "hund": "ball-zerren"
+  },
+  {
+   "typ": "titel",
+   "dur": 3,
+   "bg": "hell",
+   "titel": "*12.800×*|verkauft",
+   "hund": "ball-maul"
+  }
+ ],
+ "stimme": true
+}
