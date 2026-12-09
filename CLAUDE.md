@@ -94,6 +94,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
    - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
      Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
+   - **Länge NEU (Nutzer 09.12.): ca. 2 Minuten** pro Video (ca. 270–300 Wörter). Zu jedem Grund/Tipp/Schritt **Mehrwert**:
+     warum es so ist, wie es wirkt, worauf man achten muss (2–4 Sätze statt 1). Lange Szenen mit Info-Kästchen beleben.
    - **Kein Punkt am Ende der Überschrift (Nutzer 05.12.):** „Grund 3: Aufmerksamkeit“ statt „…Aufmerksamkeit.“ –
      macht `ohne_punkt()` in bau_einfach.py automatisch (? und ! bleiben). Gilt auch für Cover-Titel.
    - **Gratis-Guide (Nutzer 05.12.):** Nutzer hat kostenlose E-Books/Guides in der Bio (z. B. Bellen). Gibt es einen zum
