@@ -25,3 +25,13 @@ Spiel fünf: Einfach mitmachen. Vorne tief, Po hoch heißt bei Hunden: Lass uns 
 Schon zehn bis fünfzehn Minuten am Tag machen einen großen Unterschied. Teile die Zeit ruhig auf, zum Beispiel morgens und abends. Und hör auf, solange es noch Spaß macht.
 Welches Spiel liebt dein Hund am meisten? Tauziehen, Verstecken, Ball oder Suchen? Schreib es in die Kommentare.
 Folg uns für mehr Hundewissen.
+Fertig 10.12.: renders/hw-spielen-teil{1,2}.mp4 (ca. 2 Min.), Cover v1–v3 (Nutzer wählt).
+## Posting
+### Teil 1
+Titel: Deshalb musst du mit deinem Hund spielen 🐶🎾 (Teil 1/2)
+Beschreibung: Gassi reicht nicht – 4 Gründe, warum Spielen so wichtig ist, und was es mit eurer Bindung macht 💛 Wie oft spielst du am Tag mit deinem Hund? Gar nicht, einmal oder mehrmals? 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #hundetraining #spielen #auslastung #hundebindung #hundetipps #hundebesitzer #hund #fyp
+### Teil 2
+Titel: 5 Spiele, die fast jeder Hund liebt 🎾🐶 (Teil 2/2)
+Beschreibung: Tauziehen, Verstecken, Leckerli suchen … Spiel 5 ist das einfachste 😄 Welches Spiel liebt dein Hund am meisten? 👇
+#hundewissen #hundetraining #spielen #auslastung #hundespiele #hundetipps #hundebesitzer #hund #fyp

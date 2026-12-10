@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/magazin.css" />
+    <style>
+      .h { text-align: center; }
+      .pose { position: absolute; filter: drop-shadow(0 26px 30px #00000030); }
+      .shadow { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(#0000002a, transparent 70%); }
+      .chip { position: absolute; left: 80px; padding: 16px 34px 20px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 44px; }
+      .call { position: absolute; padding: 14px 30px 18px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 40px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="115.0" data-width="1080" data-height="1920">
+      <div id="s1" class="scene">
+        <div id="h1" class="h" style="top: 470px; font-size: 100px">5 Spiele, <i>die jeder Hund liebt</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:317px;top:1378px;width:446px"></div>
+        <img id="p1" class="pose" src="assets/aussie/sp2-toben.png" style="left:274px;top:940px;width:531px" alt="" />
+        <div id="x1"></div></div>
+      </div>
+      <div id="s2" class="scene">
+        <div id="h2" class="h" style="top: 470px; font-size: 100px">Teil 2: <i>Spiel 5 ist das einfachste</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:347px;top:1378px;width:386px"></div>
+        <img id="p2" class="pose" src="assets/aussie/zeigend.png" style="left:310px;top:860px;width:460px" alt="" />
+        <div id="x2"></div></div>
+      </div>
+      <div id="s3" class="scene">
+        <div id="h3" class="h" style="top: 470px; font-size: 100px">Schick das Video <i>weiter!</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:370px;top:1378px;width:339px"></div>
+        <img id="p3" class="pose" src="assets/aussie/fig-paar-lacht.png" style="left:338px;top:780px;width:404px" alt="" />
+        <div id="x3"></div></div>
+      </div>
+      <div id="s4" class="scene">
+        <div id="h4" class="h" style="top: 470px; font-size: 100px">Spiel 1: <i>Tauziehen</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:275px;top:1378px;width:529px"></div>
+        <img id="p4" class="pose" src="assets/aussie/sp-tauziehen.png" style="left:225px;top:900px;width:630px" alt="" />
+        <div id="x4"></div></div>
+      </div>
+      <div id="s5" class="scene">
+        <div id="h5" class="h" style="top: 470px; font-size: 100px">Klare Regeln: <i>Aus!</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:286px;top:1378px;width:508px"></div>
+        <img id="p5" class="pose" src="assets/aussie/sp3-aus.png" style="left:238px;top:920px;width:605px" alt="" />
+        <div id="x5"></div></div>
+      </div>
+      <div id="s6" class="scene">
+        <div id="h6" class="h" style="top: 470px; font-size: 100px">Ruhig mal <i>gewinnen lassen</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:332px;top:1378px;width:416px"></div>
+        <img id="p6" class="pose" src="assets/aussie/tauziehen.png" style="left:292px;top:1000px;width:495px" alt="" />
+        <div id="x6"></div></div>
+      </div>
+      <div id="s7" class="scene">
+        <div id="h7" class="h" style="top: 470px; font-size: 100px">Spiel 2: <i>Verstecken</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:302px;top:1378px;width:476px"></div>
+        <img id="p7" class="pose" src="assets/aussie/sp3-tuer.png" style="left:256px;top:840px;width:567px" alt="" />
+        <div id="x7"></div></div>
+      </div>
+      <div id="s8" class="scene">
+        <div id="h8" class="h" style="top: 470px; font-size: 100px">Trainiert <i>Nase & Rückruf</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:302px;top:1378px;width:476px"></div>
+        <img id="p8" class="pose" src="assets/aussie/sp-verstecken.png" style="left:256px;top:960px;width:567px" alt="" />
+        <div id="x8"></div></div>
+      </div>
+      <div id="s9" class="scene">
+        <div id="h9" class="h" style="top: 470px; font-size: 100px">Spiel 3: <i>Frisbee & Ball</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:311px;top:1378px;width:458px"></div>
+        <img id="p9" class="pose" src="assets/aussie/sp-frisbee.png" style="left:268px;top:860px;width:545px" alt="" />
+        <div id="x9"></div></div>
+      </div>
+      <div id="s10" class="scene">
+        <div id="h10" class="h" style="top: 470px; font-size: 100px">Lieber mit <i>Pausen</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:308px;top:1378px;width:465px"></div>
+        <img id="p10" class="pose" src="assets/aussie/sp3-pause.png" style="left:264px;top:960px;width:553px" alt="" />
+        <div id="x10"></div></div>
+      </div>
+      <div id="s11" class="scene">
+        <div id="h11" class="h" style="top: 470px; font-size: 100px">Spiel 4: <i>Leckerli suchen</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:291px;top:1378px;width:498px"></div>
+        <img id="p11" class="pose" src="assets/aussie/sp3-kissen.png" style="left:244px;top:900px;width:593px" alt="" />
+        <div id="x11"></div></div>
+      </div>
+      <div id="s12" class="scene">
+        <div id="h12" class="h" style="top: 470px; font-size: 100px">Perfekt für <i>Regentage</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:314px;top:1378px;width:452px"></div>
+        <img id="p12" class="pose" src="assets/aussie/schnueffelnd.png" style="left:271px;top:920px;width:538px" alt="" />
+        <div id="x12"></div></div>
+      </div>
+      <div id="s13" class="scene">
+        <div id="h13" class="h" style="top: 470px; font-size: 100px">Spiel 5: <i>Einfach mitmachen</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:293px;top:1378px;width:495px"></div>
+        <img id="p13" class="pose" src="assets/aussie/sp-aufforderung.png" style="left:246px;top:880px;width:589px" alt="" />
+        <div id="x13"></div></div>
+      </div>
+      <div id="s14" class="scene">
+        <div id="h14" class="h" style="top: 470px; font-size: 100px">Hüpfen <i>reicht schon</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:333px;top:1378px;width:413px"></div>
+        <img id="p14" class="pose" src="assets/aussie/sp3-huepfen.png" style="left:294px;top:840px;width:492px" alt="" />
+        <div id="x14"></div></div>
+      </div>
+      <div id="s15" class="scene">
+        <div id="h15" class="h" style="top: 470px; font-size: 100px">10–15 Minuten <i>am Tag</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:327px;top:1378px;width:427px"></div>
+        <img id="p15" class="pose" src="assets/aussie/sp3-uhr.png" style="left:286px;top:800px;width:508px" alt="" />
+        <div id="x15"></div></div>
+      </div>
+      <div id="s16" class="scene">
+        <div id="h16" class="h" style="top: 470px; font-size: 100px">Welches Spiel <i>liebt dein Hund?</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:293px;top:1378px;width:495px"></div>
+        <img id="p16" class="pose" src="assets/aussie/sp2-stirn.png" style="left:246px;top:840px;width:589px" alt="" />
+        <div id="x16"></div></div>
+      </div>
+
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="name">HundeWissenTv</div>
+      <div id="cta"><div class="ring"><img src="assets/beagle.png" alt="" /></div><div class="n">HundeWissenTv</div><div class="pill"><span>+ Folgen</span></div></div>
+      <div id="co"><div class="t1">Kommentare</div><div class="row"><div class="av"><img src="assets/beagle.png" alt="" /></div><div class="in"><span class="tz">M</span><span class="tz">e</span><span class="tz">i</span><span class="tz">n</span><span class="tz">e</span><span class="tz">r</span><span class="tz">&nbsp;</span><span class="tz">l</span><span class="tz">i</span><span class="tz">e</span><span class="tz">b</span><span class="tz">t</span><span class="tz">&nbsp;</span><span class="tz">V</span><span class="tz">e</span><span class="tz">r</span><span class="tz">s</span><span class="tz">t</span><span class="tz">e</span><span class="tz">c</span><span class="tz">k</span><span class="tz">e</span><span class="tz">n</span><span class="tz">!</span><span id="co-cur"></span></div></div><div class="bt"><span class="ab">Abbrechen</span><span id="co-btn">Kommentieren</span></div></div><div id="co-z"><svg viewBox="0 0 24 24" style="width:100%;height:100%;filter:drop-shadow(0 4px 6px #0006)"><path d="M4 2 L4 20 L9 15.5 L12.5 23 L15.5 21.6 L12 14.3 L19 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id="co-bn"><span>WELCHES SPIEL? <b>KOMMENTIER!</b></span></div>
+      <audio id="ctasnd" src="assets/cta.wav" data-start="0" data-duration="115.0" data-track-index="5" data-volume="0.7"></audio>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="115.0" data-track-index="4"></audio>
+      <div id="teil">TEIL 2 VON 2</div>
+      <div id="teilen"><span>📤 Teile das Video mit Freunden!</span></div>
+      <div id="ls-bg"></div><div id="ls-ring"></div><div id="ls-logo"><img src="assets/beagle.png" alt="" /></div><div id="ls-txt"><div id="ls-name">HundeWissen<b>Tv</b></div><div id="ls-tag">GESUNDHEIT <i>|</i> VERHALTEN <i>|</i> ERZIEHUNG</div></div>
+      <audio id="jingle" src="assets/logo-jingle.mp3" data-start="14.49" data-duration="2.5" data-track-index="6"></audio>
+      <div id="grain"></div>
+      <div id="frame"></div>
+    </div>
+    <script>
+      const DUR = 115.0;
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script src="assets/magazin.js"></script>
+    <script>
+      kopf2();
+      scenes([["#s1", 0.0, 5.33], ["#s2", 5.33, 9.61], ["#s3", 9.61, 14.44], ["#s4", 17.33, 23.85], ["#s5", 23.85, 31.29], ["#s6", 31.29, 35.89], ["#s7", 35.89, 44.53], ["#s8", 44.53, 51.33], ["#s9", 51.33, 58.37], ["#s10", 58.37, 67.97], ["#s11", 67.97, 75.81], ["#s12", 75.81, 81.17], ["#s13", 81.17, 88.05], ["#s14", 88.05, 93.73], ["#s15", 93.73, 104.61], ["#s16", 104.61, 111.94]]);
+      up("#h1", 0.25, 0.6);
+      tl.fromTo("#p1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 0.5);
+      tl.fromTo("#x1 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 1.4);
+      up("#h2", 5.58, 0.6);
+      tl.fromTo("#p2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 5.83);
+      tl.fromTo("#x2 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 6.73);
+      up("#h3", 9.86, 0.6);
+      tl.fromTo("#p3", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 10.11);
+      tl.fromTo("#x3 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 11.01);
+      up("#h4", 17.58, 0.6);
+      tl.fromTo("#p4", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 17.83);
+      tl.fromTo("#x4 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 18.729999999999997);
+      up("#h5", 24.1, 0.6);
+      tl.fromTo("#p5", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 24.35);
+      tl.fromTo("#x5 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 25.25);
+      up("#h6", 31.54, 0.6);
+      tl.fromTo("#p6", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 31.79);
+      tl.fromTo("#x6 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 32.69);
+      up("#h7", 36.14, 0.6);
+      tl.fromTo("#p7", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 36.39);
+      tl.fromTo("#x7 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 37.29);
+      up("#h8", 44.78, 0.6);
+      tl.fromTo("#p8", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 45.03);
+      tl.fromTo("#x8 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 45.93);
+      up("#h9", 51.58, 0.6);
+      tl.fromTo("#p9", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 51.83);
+      tl.fromTo("#x9 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 52.73);
+      up("#h10", 58.62, 0.6);
+      tl.fromTo("#p10", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 58.87);
+      tl.fromTo("#x10 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 59.769999999999996);
+      up("#h11", 68.22, 0.6);
+      tl.fromTo("#p11", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 68.47);
+      tl.fromTo("#x11 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 69.37);
+      up("#h12", 76.06, 0.6);
+      tl.fromTo("#p12", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 76.31);
+      tl.fromTo("#x12 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 77.21000000000001);
+      up("#h13", 81.42, 0.6);
+      tl.fromTo("#p13", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 81.67);
+      tl.fromTo("#x13 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 82.57000000000001);
+      up("#h14", 88.3, 0.6);
+      tl.fromTo("#p14", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 88.55);
+      tl.fromTo("#x14 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 89.45);
+      up("#h15", 93.98, 0.6);
+      tl.fromTo("#p15", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 94.23);
+      tl.fromTo("#x15 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 95.13000000000001);
+      up("#h16", 104.86, 0.6);
+      tl.fromTo("#p16", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 105.11);
+      tl.fromTo("#x16 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 106.01);
+      logoIntro(14.44, 3.0);
+      kommentar(104.66, 24);
+      teilen(9.76);
+      schluss(111.74);
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+    </script>
+  </body>
+</html>

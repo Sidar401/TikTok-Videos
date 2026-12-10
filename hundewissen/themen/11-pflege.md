@@ -25,3 +25,13 @@ Tipp drei: Baden. Nur wenn es nötig ist, zum Beispiel nach einem Bad im Schlamm
 Tipp vier: Zu oft baden schadet. Die Haut deines Hundes hat einen natürlichen Schutzfilm. Wird der ständig weggewaschen, wird die Haut trocken und kann jucken. Für die meisten Hunde reicht Bürsten, gebadet wird nur bei Bedarf.
 Welche Pflege mag dein Hund am liebsten? Bürsten, Baden oder Ohren putzen? Schreib es in die Kommentare.
 Folg uns für mehr Hundewissen.
+Fertig 10.12.: renders/hw-pflege-teil{1,2}.mp4 (ca. 2 Min.), Cover v1–v3 (Nutzer wählt). Mann-Bogen: brand/aussie/pf2-*.
+## Posting
+### Teil 1
+Titel: Dein Hund verdient die beste Pflege 🐶✨ (Teil 1/2)
+Beschreibung: Fell, Pfoten, Krallen – und was die meisten bei der Pflege vergessen 😳 Wie oft bürstest du deinen Hund? Täglich, einmal pro Woche oder fast nie? 👇 Teil 2 kommt gleich – folg uns! 🐾
+#hundewissen #hundepflege #fellpflege #pfotenpflege #hundegesundheit #hundetipps #hundebesitzer #hund #fyp
+### Teil 2
+Titel: Ohren, Zähne, Baden – so pflegst du deinen Hund richtig 🛁🐶 (Teil 2/2)
+Beschreibung: Niemals Wattestäbchen, niemals Menschen-Zahnpasta – und Tipp 4 überrascht viele 👀 Welche Pflege mag dein Hund am liebsten? 👇
+#hundewissen #hundepflege #zahnpflege #ohrenpflege #hundegesundheit #hundetipps #hundebesitzer #hund #fyp
