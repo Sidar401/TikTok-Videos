@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.14" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="2.846" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="h1" class="t glow-r" style="top:600px;font-size:190px">HAFT?</div><div id="h-h" class="hand" style="position:absolute;left:540px;top:880px;font-size:78px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">fürs Gebrauchtverkaufen</div><div id="h-p" style="position:absolute;inset:0;z-index:4;pointer-events:none"><div class="p" data-dx="308" data-dy="0" style="left:527px;top:707px;width:26px;height:26px;background:#ff4d4d;box-shadow:0 0 26px #ff4d4d;opacity:0"></div><div class="p" data-dx="441" data-dy="286" style="left:534px;top:714px;width:12px;height:12px;background:#ffd54a;box-shadow:0 0 12px #ffd54a;opacity:0"></div><div class="p" data-dx="346" data-dy="398" style="left:527px;top:707px;width:25px;height:25px;background:#fff;box-shadow:0 0 25px #fff;opacity:0"></div><div class="p" data-dx="213" data-dy="228" style="left:532px;top:712px;width:16px;height:16px;background:#ff4d4d;box-shadow:0 0 16px #ff4d4d;opacity:0"></div><div class="p" data-dx="382" data-dy="357" style="left:528px;top:708px;width:24px;height:24px;background:#ffd54a;box-shadow:0 0 24px #ffd54a;opacity:0"></div><div class="p" data-dx="302" data-dy="435" style="left:530px;top:710px;width:20px;height:20px;background:#fff;box-shadow:0 0 20px #fff;opacity:0"></div><div class="p" data-dx="21" data-dy="316" style="left:529px;top:709px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="-266" data-dy="448" style="left:529px;top:709px;width:23px;height:23px;background:#ffd54a;box-shadow:0 0 23px #ffd54a;opacity:0"></div><div class="p" data-dx="-409" data-dy="339" style="left:531px;top:711px;width:18px;height:18px;background:#fff;box-shadow:0 0 18px #fff;opacity:0"></div><div class="p" data-dx="-248" data-dy="203" style="left:528px;top:708px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-371" data-dy="363" style="left:533px;top:713px;width:14px;height:14px;background:#ffd54a;box-shadow:0 0 14px #ffd54a;opacity:0"></div><div class="p" data-dx="-433" data-dy="312" style="left:527px;top:707px;width:26px;height:26px;background:#fff;box-shadow:0 0 26px #fff;opacity:0"></div><div class="p" data-dx="-322" data-dy="43" style="left:535px;top:715px;width:10px;height:10px;background:#ff4d4d;box-shadow:0 0 10px #ff4d4d;opacity:0"></div><div class="p" data-dx="-457" data-dy="-241" style="left:527px;top:707px;width:26px;height:26px;background:#ffd54a;box-shadow:0 0 26px #ffd54a;opacity:0"></div><div class="p" data-dx="-336" data-dy="-417" style="left:533px;top:713px;width:14px;height:14px;background:#fff;box-shadow:0 0 14px #fff;opacity:0"></div><div class="p" data-dx="-192" data-dy="-267" style="left:528px;top:708px;width:25px;height:25px;background:#ff4d4d;box-shadow:0 0 25px #ff4d4d;opacity:0"></div><div class="p" data-dx="-339" data-dy="-386" style="left:531px;top:711px;width:18px;height:18px;background:#ffd54a;box-shadow:0 0 18px #ffd54a;opacity:0"></div><div class="p" data-dx="-317" data-dy="-434" style="left:529px;top:709px;width:23px;height:23px;background:#fff;box-shadow:0 0 23px #fff;opacity:0"></div><div class="p" data-dx="-64" data-dy="-327" style="left:530px;top:710px;width:21px;height:21px;background:#ff4d4d;box-shadow:0 0 21px #ff4d4d;opacity:0"></div><div class="p" data-dx="213" data-dy="-465" style="left:530px;top:710px;width:20px;height:20px;background:#ffd54a;box-shadow:0 0 20px #ffd54a;opacity:0"></div><div class="p" data-dx="420" data-dy="-338" style="left:528px;top:708px;width:24px;height:24px;background:#fff;box-shadow:0 0 24px #fff;opacity:0"></div><div class="p" data-dx="285" data-dy="-181" style="left:532px;top:712px;width:17px;height:17px;background:#ff4d4d;box-shadow:0 0 17px #ff4d4d;opacity:0"></div><div class="p" data-dx="402" data-dy="-312" style="left:527px;top:707px;width:25px;height:25px;background:#ffd54a;box-shadow:0 0 25px #ffd54a;opacity:0"></div><div class="p" data-dx="438" data-dy="-317" style="left:534px;top:714px;width:13px;height:13px;background:#fff;box-shadow:0 0 13px #fff;opacity:0"></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="2.846" data-duration="4.261" data-track-index="1"><div id="z1-i" class="inner"><div id="g-t" class="hand" style="position:absolute;left:540px;top:470px;font-size:70px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Gerücht im Netz:</div><div id="g-k" style="position:absolute;left:80px;top:580px;width:920px;height:200px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:46px;color:#fff;line-height:1.05">Ab dem 4. Verkauf im Monat strafbar?</div></div><div id="g-b" style="position:absolute;left:250px;top:850px;width:580px;height:150px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">Ab 11. Dezember</div></div></div></div>
+      <div id="z2" class="scene clip" data-start="7.107" data-duration="4.155" data-track-index="1"><div id="z2-i" class="inner"><div id="f-s" style="position:absolute;left:190px;top:540px;padding:12px 34px;border:9px solid #ff4d4d;border-radius:18px;color:#ff4d4d;font-weight:900;font-size:120px;letter-spacing:4px;white-space:nowrap;transform:rotate(-7deg);text-shadow:0 0 20px #ff4d4d88;box-shadow:0 0 30px #ff4d4d55, inset 0 0 30px #ff4d4d33;background:#0e1012cc;z-index:6">FALSCH!</div><div id="f-h" class="hand" style="position:absolute;left:540px;top:900px;font-size:76px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Correctiv &amp; Mimikama</div><div id="f-h2" class="hand" style="position:absolute;left:540px;top:1010px;font-size:64px;color:#ffd54a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">haben es geprüft</div></div></div>
+      <div id="z3" class="scene clip" data-start="11.262" data-duration="2.473" data-track-index="1"><div id="z3-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der Gebrauchtes<br/>online verkauft!</div></div></div>
+      <div id="z4" class="scene clip" data-start="13.735" data-duration="3.333" data-track-index="1"><div id="z4-i" class="inner"><div id="e-k" style="position:absolute;left:150px;top:480px;width:780px;height:160px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:60px;color:#fff;line-height:1.05">Echt ist nur:</div></div><div id="e-b" style="position:absolute;left:80px;top:720px;width:920px;height:190px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:50px;color:#fff;line-height:1.05">Meldepflicht der Plattformen</div></div><div id="e-h" class="hand" style="position:absolute;left:540px;top:1010px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">kein Gefängnis</div></div></div>
+      <div id="z5" class="scene clip" data-start="17.068" data-duration="4.904" data-track-index="1"><div id="z5-i" class="inner"><div id="z-a" style="position:absolute;left:100px;top:480px;width:880px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:64px;color:#fff;line-height:1.05">30 Verkäufe</div></div><div id="z-o" class="hand" style="position:absolute;left:540px;top:700px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">oder</div><div id="z-b" style="position:absolute;left:100px;top:770px;width:880px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:64px;color:#fff;line-height:1.05">2.000 € Umsatz</div></div><div id="z-h" class="hand" style="position:absolute;left:540px;top:1040px;font-size:52px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">pro Jahr → Meldung ans Finanzamt</div></div></div>
+      <div id="z6" class="scene clip" data-start="21.972" data-duration="3.937" data-track-index="1"><div id="z6-i" class="inner"><div id="d-k" style="position:absolute;left:290px;top:480px;width:500px;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 0 60px #2fd27a66, 0 30px 50px #000;z-index:3;text-align:center"><div style="background:#2fd27a;color:#fff;font-weight:900;font-size:85px;padding:12px 0">SEIT</div><div style="font-weight:900;font-size:150px;color:#111;line-height:1.1;padding:40px 0 14px">2023<div class="mono" style="font-size:45px;color:#555;margin-top:4px">schon lange</div></div></div><div id="d-h" class="hand" style="position:absolute;left:540px;top:1060px;font-size:58px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">nicht erst ab 11. Dezember</div></div></div>
+      <div id="z7" class="scene clip" data-start="25.909" data-duration="3.704" data-track-index="1"><div id="z7-i" class="inner"><div id="m-k" style="position:absolute;left:100px;top:480px;width:880px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:56px;color:#fff;line-height:1.05">Meldung = Information</div></div><div id="m-b" style="position:absolute;left:100px;top:740px;width:880px;height:170px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:60px;color:#fff;line-height:1.05">Meldung ≠ Steuer</div></div><div id="m-h" class="hand" style="position:absolute;left:540px;top:1020px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">erst mal nur Info</div></div></div>
+      <div id="z8" class="scene clip" data-start="29.613" data-duration="3.411" data-track-index="1"><div id="z8-i" class="inner"><div id="p-s" style="position:absolute;left:200px;top:520px;padding:12px 34px;border:9px solid #2fd27a;border-radius:18px;color:#2fd27a;font-weight:900;font-size:100px;letter-spacing:4px;white-space:nowrap;transform:rotate(-6deg);text-shadow:0 0 20px #2fd27a88;box-shadow:0 0 30px #2fd27a55, inset 0 0 30px #2fd27a33;background:#0e1012cc;z-index:6">STEUERFREI</div><div id="p-h" class="hand" style="position:absolute;left:540px;top:900px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">privat verkauftes Gebrauchtes</div><div id="p-h2" class="hand" style="position:absolute;left:540px;top:1010px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">in der Regel</div></div></div>
+      <div id="z9" class="scene clip" data-start="33.024" data-duration="4.315" data-track-index="1"><div id="z9-i" class="inner"><div id="w-k" style="position:absolute;left:150px;top:480px;width:780px;height:170px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:66px;color:#fff;line-height:1.05">Gewerblich</div></div><div id="w-h" class="hand" style="position:absolute;left:540px;top:760px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">regelmäßig einkaufen</div><div id="w-h2" class="hand" style="position:absolute;left:540px;top:880px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-2deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">und mit Gewinn verkaufen</div></div></div>
+      <div id="z10" class="scene clip" data-start="37.339" data-duration="4.801" data-track-index="1"><div id="z10-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:540px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:80px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Rechts-<br/>beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:960px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="z11" class="scene clip" data-start="0.0" data-duration="42.14" data-track-index="9"><div id="z11-i" class="inner"><div id="lb" style="position:absolute;left:0;top:1190px;width:1080px;height:90px;background:#0b0d0ef2;border-top:4px solid #ff4d4d77;border-bottom:4px solid #ff4d4d77;overflow:hidden;z-index:8"><div id="lb-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:48px"><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">FALSCHMELDUNG: HAFT FÜRS GEBRAUCHTVERKAUFEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">30 VERKÄUFE ODER 2.000 €</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">MELDEPFLICHT SEIT 2023</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">PRIVAT: IN DER REGEL STEUERFREI</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="1.067" data-track-index="2"><span id="w1-0">Angeblich</span> <span id="w1-1">droht</span> <span id="w1-2">Haft,</span> </div>
+        <div id="c2" class="cap clip" data-start="1.067" data-duration="0.966" data-track-index="2"><span id="w2-0">wenn</span> <span id="w2-1">du</span> <span id="w2-2">Gebrauchtes</span> </div>
+        <div id="c3" class="cap clip" data-start="2.033" data-duration="0.813" data-track-index="2"><span id="w3-0">online</span> <span id="w3-1">verkaufst</span> </div>
+        <div id="c4" class="cap clip" data-start="2.846" data-duration="1.498" data-track-index="2"><span id="w4-0">Die</span> <span id="w4-1">Meldung</span> <span id="w4-2">geht</span> <span id="w4-3">gerade</span> <span id="w4-4">viral:</span> </div>
+        <div id="c5" class="cap clip" data-start="4.344" data-duration="1.34" data-track-index="2"><span id="w5-0">Schon</span> <span id="w5-1">ab</span> <span id="w5-2">dem</span> <span id="w5-3">vierten</span> <span id="w5-4">Verkauf</span> </div>
+        <div id="c6" class="cap clip" data-start="5.684" data-duration="1.423" data-track-index="2"><span id="w6-0">im</span> <span id="w6-1">Monat</span> <span id="w6-2">soll</span> <span id="w6-3">es</span> <span id="w6-4">strafbar</span> <span id="w6-5">sein</span> </div>
+        <div id="c7" class="cap clip" data-start="7.107" data-duration="0.468" data-track-index="2"><span id="w7-0">Das</span> <span id="w7-1">stimmt</span> </div>
+        <div id="c8" class="cap clip" data-start="7.575" data-duration="1.342" data-track-index="2"><span id="w8-0">nicht.</span> <span id="w8-1">Die</span> <span id="w8-2">Faktenchecker</span> </div>
+        <div id="c9" class="cap clip" data-start="8.917" data-duration="1.453" data-track-index="2"><span id="w9-0">von</span> <span id="w9-1">Correctiv</span> <span id="w9-2">und</span> <span id="w9-3">Mimikama</span> </div>
+        <div id="c10" class="cap clip" data-start="10.37" data-duration="0.892" data-track-index="2"><span id="w10-0">haben</span> <span id="w10-1">es</span> <span id="w10-2">geprüft</span> </div>
+        <div id="c11" class="cap clip" data-start="11.262" data-duration="1.032" data-track-index="2"><span id="w11-0">Schick</span> <span id="w11-1">das</span> <span id="w11-2">jemandem,</span> </div>
+        <div id="c12" class="cap clip" data-start="12.294" data-duration="0.775" data-track-index="2"><span id="w12-0">der</span> <span id="w12-1">Gebrauchtes</span> </div>
+        <div id="c13" class="cap clip" data-start="13.069" data-duration="0.666" data-track-index="2"><span id="w13-0">online</span> <span id="w13-1">verkauft</span> </div>
+        <div id="c14" class="cap clip" data-start="13.735" data-duration="1.306" data-track-index="2"><span id="w14-0">Jetzt</span> <span id="w14-1">wird</span> <span id="w14-2">es</span> <span id="w14-3">spannend:</span> <span id="w14-4">Echt</span> </div>
+        <div id="c15" class="cap clip" data-start="15.041" data-duration="1.272" data-track-index="2"><span id="w15-0">ist</span> <span id="w15-1">nur</span> <span id="w15-2">die</span> <span id="w15-3">Meldepflicht</span> </div>
+        <div id="c16" class="cap clip" data-start="16.313" data-duration="0.755" data-track-index="2"><span id="w16-0">der</span> <span id="w16-1">Plattformen</span> </div>
+        <div id="c17" class="cap clip" data-start="17.068" data-duration="1.223" data-track-index="2"><span id="w17-0">Sie</span> <span id="w17-1">melden</span> <span id="w17-2">Verkäufer</span> </div>
+        <div id="c18" class="cap clip" data-start="18.291" data-duration="0.884" data-track-index="2"><span id="w18-0">ans</span> <span id="w18-1">Finanzamt,</span> </div>
+        <div id="c19" class="cap clip" data-start="19.175" data-duration="0.947" data-track-index="2"><span id="w19-0">ab</span> <span id="w19-1">30</span> <span id="w19-2">Verkäufen</span> </div>
+        <div id="c20" class="cap clip" data-start="20.122" data-duration="1.85" data-track-index="2"><span id="w20-0">oder</span> <span id="w20-1">2.000</span> <span id="w20-2">Euro</span> <span id="w20-3">Umsatz</span> <span id="w20-4">im</span> <span id="w20-5">Jahr</span> </div>
+        <div id="c21" class="cap clip" data-start="21.972" data-duration="1.006" data-track-index="2"><span id="w21-0">Diese</span> <span id="w21-1">Regel</span> <span id="w21-2">gilt</span> </div>
+        <div id="c22" class="cap clip" data-start="22.978" data-duration="1.051" data-track-index="2"><span id="w22-0">schon</span> <span id="w22-1">seit</span> <span id="w22-2">2023,</span> </div>
+        <div id="c23" class="cap clip" data-start="24.029" data-duration="1.88" data-track-index="2"><span id="w23-0">nicht</span> <span id="w23-1">erst</span> <span id="w23-2">ab</span> <span id="w23-3">dem</span> <span id="w23-4">11.</span> <span id="w23-5">Dezember</span> </div>
+        <div id="c24" class="cap clip" data-start="25.909" data-duration="0.751" data-track-index="2"><span id="w24-0">Die</span> <span id="w24-1">Meldung</span> <span id="w24-2">ist</span> </div>
+        <div id="c25" class="cap clip" data-start="26.66" data-duration="1.011" data-track-index="2"><span id="w25-0">noch</span> <span id="w25-1">keine</span> <span id="w25-2">Steuer,</span> </div>
+        <div id="c26" class="cap clip" data-start="27.671" data-duration="0.898" data-track-index="2"><span id="w26-0">sondern</span> <span id="w26-1">erst</span> <span id="w26-2">mal</span> </div>
+        <div id="c27" class="cap clip" data-start="28.569" data-duration="1.044" data-track-index="2"><span id="w27-0">nur</span> <span id="w27-1">eine</span> <span id="w27-2">Information</span> </div>
+        <div id="c28" class="cap clip" data-start="29.613" data-duration="0.507" data-track-index="2"><span id="w28-0">Wer</span> <span id="w28-1">privat</span> </div>
+        <div id="c29" class="cap clip" data-start="30.12" data-duration="1.231" data-track-index="2"><span id="w29-0">Gebrauchtes</span> <span id="w29-1">verkauft,</span> </div>
+        <div id="c30" class="cap clip" data-start="31.351" data-duration="1.055" data-track-index="2"><span id="w30-0">zahlt</span> <span id="w30-1">in</span> <span id="w30-2">der</span> <span id="w30-3">Regel</span> </div>
+        <div id="c31" class="cap clip" data-start="32.406" data-duration="0.618" data-track-index="2"><span id="w31-0">keine</span> <span id="w31-1">Steuern</span> </div>
+        <div id="c32" class="cap clip" data-start="33.024" data-duration="1.034" data-track-index="2"><span id="w32-0">Gewerblich</span> <span id="w32-1">wird</span> <span id="w32-2">es,</span> </div>
+        <div id="c33" class="cap clip" data-start="34.058" data-duration="1.252" data-track-index="2"><span id="w33-0">wenn</span> <span id="w33-1">du</span> <span id="w33-2">regelmäßig</span> <span id="w33-3">Ware</span> </div>
+        <div id="c34" class="cap clip" data-start="35.31" data-duration="1.306" data-track-index="2"><span id="w34-0">einkaufst</span> <span id="w34-1">und</span> <span id="w34-2">mit</span> <span id="w34-3">Gewinn</span> </div>
+        <div id="c35" class="cap clip" data-start="36.616" data-duration="0.723" data-track-index="2"><span id="w35-0">weiterverkaufst</span> </div>
+        <div id="c36" class="cap clip" data-start="37.339" data-duration="1.585" data-track-index="2"><span id="w36-0">Kurzer</span> <span id="w36-1">Hinweis:</span> <span id="w36-2">Das</span> <span id="w36-3">ist</span> <span id="w36-4">keine</span> </div>
+        <div id="c37" class="cap clip" data-start="38.924" data-duration="1.584" data-track-index="2"><span id="w37-0">Anlage‑</span> <span id="w37-1">oder</span> <span id="w37-2">Rechtsberatung,</span> </div>
+        <div id="c38" class="cap clip" data-start="40.508" data-duration="1.01" data-track-index="2"><span id="w38-0">nur</span> <span id="w38-1">eine</span> <span id="w38-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="42.14" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 2.846, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); slam("#h1", 0.0 + 0.2); flash(0.0 + 0.2, 0.4); burst("#h-p", 0.0 + 0.3); pop("#h-h", 1.067);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 4.261, ease: "none" }, 2.846);
+      pop("#g-t", 2.846); pop("#g-k", 4.344); pop("#g-b", 5.684);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 4.155, ease: "none" }, 7.107);
+      stempeln("#f-s", 7.575 - 0.2); pop("#f-h", 8.917); pop("#f-h2", 10.37);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 2.473, ease: "none" }, 11.262);
+      pop("#te-r", 11.262); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 11.262 + 0.4); pop("#te-t", 11.262 + 0.6);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 3.333, ease: "none" }, 13.735);
+      pop("#e-k", 13.735); pop("#e-b", 15.041); pop("#e-h", 16.313);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 4.904, ease: "none" }, 17.068);
+      pop("#z-a", 19.175); pop("#z-o", 19.175 + 0.4); pop("#z-b", 20.122); pop("#z-h", 20.122 + 0.9);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 3.937, ease: "none" }, 21.972);
+      pop("#d-k", 21.972); pop("#d-h", 24.029);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 3.704, ease: "none" }, 25.909);
+      pop("#m-k", 25.909); pop("#m-b", 26.66); pop("#m-h", 28.569);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 3.411, ease: "none" }, 29.613);
+      pop("#p-h", 30.12); stempeln("#p-s", 31.351); pop("#p-h2", 32.406);
+      tl.fromTo("#z9-i", { scale: 1.0 }, { scale: 1.06, duration: 4.315, ease: "none" }, 33.024);
+      pop("#w-k", 33.024); pop("#w-h", 34.058); pop("#w-h2", 35.31);
+      tl.fromTo("#z10-i", { scale: 1.0 }, { scale: 1.06, duration: 4.801, ease: "none" }, 37.339);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 37.339); stempeln("#hw-s", 38.924);
+      tl.fromTo("#z11-i", { scale: 1.0 }, { scale: 1.06, duration: 42.14, ease: "none" }, 0.0);
+      tl.fromTo("#lb-s", { x: 0 }, { x: -3792, duration: 42.14, ease: "none" }, 0);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.to("#w1-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.485);
+      tl.fromTo("#w1-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.485);
+      tl.to("#w1-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.776);
+      tl.fromTo("#w1-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.776);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.067);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.308);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.308);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.453);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.453);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.033);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.368);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.368);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.846);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.039);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.039);
+      tl.to("#w4-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.426);
+      tl.fromTo("#w4-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.426);
+      tl.to("#w4-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.667);
+      tl.fromTo("#w4-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.667);
+      tl.to("#w4-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.006);
+      tl.fromTo("#w4-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.006);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.344);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.621);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.621);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.76);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.76);
+      tl.to("#w5-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.945);
+      tl.fromTo("#w5-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.945);
+      tl.to("#w5-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.314);
+      tl.fromTo("#w5-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.314);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.684);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.822);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.822);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.097);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.097);
+      tl.to("#w6-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.327);
+      tl.fromTo("#w6-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.327);
+      tl.to("#w6-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.464);
+      tl.fromTo("#w6-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.464);
+      tl.to("#w6-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.877);
+      tl.fromTo("#w6-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.877);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.107);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.277);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.277);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.575);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.951);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.951);
+      tl.to("#w8-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.165);
+      tl.fromTo("#w8-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.165);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.917);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.132);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.132);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.67);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.67);
+      tl.to("#w9-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.886);
+      tl.fromTo("#w9-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.886);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.37);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.685);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.685);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.842);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.842);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.262);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.606);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.606);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.803);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.803);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.294);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.488);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.488);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.069);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.36);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.36);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.735);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.005);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.005);
+      tl.to("#w14-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.23);
+      tl.fromTo("#w14-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.23);
+      tl.to("#w14-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.365);
+      tl.fromTo("#w14-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.365);
+      tl.to("#w14-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.816);
+      tl.fromTo("#w14-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.816);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.041);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.245);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.245);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.448);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.448);
+      tl.to("#w15-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.652);
+      tl.fromTo("#w15-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.652);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.313);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.502);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.502);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.068);
+      tl.to("#w17-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.301);
+      tl.fromTo("#w17-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.301);
+      tl.to("#w17-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.709);
+      tl.fromTo("#w17-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.709);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.291);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.527);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.527);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.175);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.353);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.353);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.53);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.53);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.122);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.42);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.42);
+      tl.to("#w20-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.778);
+      tl.fromTo("#w20-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.778);
+      tl.to("#w20-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.077);
+      tl.fromTo("#w20-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.077);
+      tl.to("#w20-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.495);
+      tl.fromTo("#w20-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.495);
+      tl.to("#w20-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.674);
+      tl.fromTo("#w20-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.674);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.972);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.327);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.327);
+      tl.to("#w21-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.682);
+      tl.fromTo("#w21-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.682);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.978);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.349);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.349);
+      tl.to("#w22-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.658);
+      tl.fromTo("#w22-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.658);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.029);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.393);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.393);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.696);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.696);
+      tl.to("#w23-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.878);
+      tl.fromTo("#w23-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.878);
+      tl.to("#w23-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.121);
+      tl.fromTo("#w23-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.121);
+      tl.to("#w23-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.363);
+      tl.fromTo("#w23-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.363);
+      tl.fromTo("#w24-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.909);
+      tl.to("#w24-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.097);
+      tl.fromTo("#w24-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.097);
+      tl.to("#w24-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.472);
+      tl.fromTo("#w24-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.472);
+      tl.fromTo("#w25-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.66);
+      tl.to("#w25-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.926);
+      tl.fromTo("#w25-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.926);
+      tl.to("#w25-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.245);
+      tl.fromTo("#w25-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.245);
+      tl.fromTo("#w26-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.671);
+      tl.to("#w26-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.094);
+      tl.fromTo("#w26-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.094);
+      tl.to("#w26-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.358);
+      tl.fromTo("#w26-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.358);
+      tl.fromTo("#w27-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.569);
+      tl.to("#w27-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.768);
+      tl.fromTo("#w27-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.768);
+      tl.to("#w27-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.016);
+      tl.fromTo("#w27-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.016);
+      tl.fromTo("#w28-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.613);
+      tl.to("#w28-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.797);
+      tl.fromTo("#w28-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.797);
+      tl.fromTo("#w29-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.12);
+      tl.to("#w29-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.791);
+      tl.fromTo("#w29-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.791);
+      tl.fromTo("#w30-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.351);
+      tl.to("#w30-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.684);
+      tl.fromTo("#w30-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.684);
+      tl.to("#w30-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.851);
+      tl.fromTo("#w30-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.851);
+      tl.to("#w30-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.073);
+      tl.fromTo("#w30-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.073);
+      tl.fromTo("#w31-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.406);
+      tl.to("#w31-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.671);
+      tl.fromTo("#w31-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.671);
+      tl.fromTo("#w32-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.024);
+      tl.to("#w32-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.593);
+      tl.fromTo("#w32-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.593);
+      tl.to("#w32-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.851);
+      tl.fromTo("#w32-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.851);
+      tl.fromTo("#w33-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.058);
+      tl.to("#w33-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.319);
+      tl.fromTo("#w33-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.319);
+      tl.to("#w33-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.475);
+      tl.fromTo("#w33-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.475);
+      tl.to("#w33-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.049);
+      tl.fromTo("#w33-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.049);
+      tl.fromTo("#w34-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.31);
+      tl.to("#w34-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.832);
+      tl.fromTo("#w34-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.832);
+      tl.to("#w34-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.041);
+      tl.fromTo("#w34-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.041);
+      tl.to("#w34-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.25);
+      tl.fromTo("#w34-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.25);
+      tl.fromTo("#w35-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.616);
+      tl.fromTo("#w36-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.339);
+      tl.to("#w36-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.709);
+      tl.fromTo("#w36-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.709);
+      tl.to("#w36-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.184);
+      tl.fromTo("#w36-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.184);
+      tl.to("#w36-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.396);
+      tl.fromTo("#w36-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.396);
+      tl.to("#w36-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.607);
+      tl.fromTo("#w36-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.607);
+      tl.fromTo("#w37-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.924);
+      tl.to("#w37-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.361);
+      tl.fromTo("#w37-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.361);
+      tl.to("#w37-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.634);
+      tl.fromTo("#w37-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.634);
+      tl.fromTo("#w38-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.508);
+      tl.to("#w38-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.721);
+      tl.fromTo("#w38-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.721);
+      tl.to("#w38-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.986);
+      tl.fromTo("#w38-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.986);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
