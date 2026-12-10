@@ -128,3 +128,8 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 ## Folgen-Karte (Nutzer 08.12., AB SOFORT)
 - Karte oben-mitte (nicht mehr über der Schrift). Untertext: „Täglich neue Videos“.
 - Klick-Ton beim Tipp auf den Folgen-Knopf: `klick-doppel` (Maus-Doppelklick). Im cues.json bei Karten-Start + 1,9 s eintragen, Lautstärke 0.3.
+
+## Keine stillen Schluss-Sekunden (Nutzer 10.12., AB SOFORT IMMER – nicht rückwirkend)
+- Die Videos vom 10.12. (Mondfinsternis rot, Die Sonne hat einen Klang) bleiben unverändert, werden nicht neu gemacht.
+- Ab jetzt: Die Dauer des Videos = Länge der Stimme. Die Kommentar-Frage startet im letzten Sprechsatz, nicht danach.
+- Ist die Stimme zu kurz, vorher mehr Fakten sprechen, damit kein Bild ohne Ton und ohne Einblendung läuft.
