@@ -35,3 +35,4 @@ Beschreibung: Gassi reicht nicht – 4 Gründe, warum Spielen so wichtig ist, un
 Titel: 5 Spiele, die fast jeder Hund liebt 🎾🐶 (Teil 2/2)
 Beschreibung: Tauziehen, Verstecken, Leckerli suchen … Spiel 5 ist das einfachste 😄 Welches Spiel liebt dein Hund am meisten? 👇
 #hundewissen #hundetraining #spielen #auslastung #hundespiele #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt: Teil 1 v3, Teil 2 v1.

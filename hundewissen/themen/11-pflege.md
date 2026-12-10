@@ -35,3 +35,4 @@ Beschreibung: Fell, Pfoten, Krallen – und was die meisten bei der Pflege verge
 Titel: Ohren, Zähne, Baden – so pflegst du deinen Hund richtig 🛁🐶 (Teil 2/2)
 Beschreibung: Niemals Wattestäbchen, niemals Menschen-Zahnpasta – und Tipp 4 überrascht viele 👀 Welche Pflege mag dein Hund am liebsten? 👇
 #hundewissen #hundepflege #zahnpflege #ohrenpflege #hundegesundheit #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt: Teil 1 v2, Teil 2 v2.

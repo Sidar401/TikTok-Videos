@@ -94,6 +94,9 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
      Prompts immer als **Code-Blöcke** (zum Kopieren), Kopf „Code 1: …“, Motive nummeriert 1)–6).
    - **Nutzer 03.12.:** Vor jedem Video **zuerst das Skript** (Sprechtext) dem Nutzer zeigen und auf OK warten, erst dann
      Stimme/Video. **„Tipp“ statt „Trick“** (in Stimme, Text, Titeln) – wirkt professioneller.
+   - **Kommentar-Aufruf in die MITTE (Nutzer 10.12., ersetzt „CTAs früh“ vom 25.11.):** Die Kommentar-Frage (Satz + Fenster)
+     kommt nicht mehr am Anfang, sondern **ungefähr in der Mitte** des Videos (in allen Teilen). Am Anfang bleibt nur Hook,
+     „Das ist Teil …“ und ggf. Teilen-Aufruf. In plan_voice `kommentar_zeile` = Zeile der Frage in der Mitte.
    - **Länge NEU (Nutzer 09.12.): ca. 2 Minuten** pro Video (ca. 270–300 Wörter). Zu jedem Grund/Tipp/Schritt **Mehrwert**:
      warum es so ist, wie es wirkt, worauf man achten muss (2–4 Sätze statt 1). Lange Szenen mit Info-Kästchen beleben.
    - **Kein Punkt am Ende der Überschrift (Nutzer 05.12.):** „Grund 3: Aufmerksamkeit“ statt „…Aufmerksamkeit.“ –
