@@ -36,7 +36,7 @@ Skript: Hook (Zahl/Akteur) → Worum geht’s → **Hinweis-Satz früh (Satz 3, 
 ## TAKT v2 (Nutzer 06.12.: „4,5 s pro Satz ist immer noch zu viel“)
 - **Sätze KURZ: ca. 2–3,5 s pro Satz (6–10 Wörter), 10–12 Sätze auf ~35 s.** Lange Sätze in zwei teilen (z. B. „Heute sind es nur 1,8 Prozent. Ab Januar 2027 doppelt so viel.“).
 - **Pro Satz 2 Bild-Beats** (Element beim Satzanfang + Notiz/Kringel/Stempel bei der 2. Untertitelzeile). Zusammengehörige Sätze teilen sich eine Szene (Karte bleibt stehen, Balken kommen dazu): `videos/demo-viral-steuerzinsen-v2/build.py`, `videos/demo-viral-nvidia-v2/build.py` sind die Vorlage v2 (Kalenderblatt, Stempel, Balken, Zähler, Kringel, Handschrift, Kasten).
-- `sync.py … --tempo 1.1 --pause 0.2` für das schnellere Tempo.
+- `sync.py … --tempo 1.25 --pause 0.2` (seit 10.12.: gleiches Tempo wie das virale Anthropic-Video, ~3 Wörter/s).
 
 ## HOOK-BETONUNG + LOGOS (Nutzer 06.12.)
 - Erster Satz klingt lauter/höher (Betonung kommt aus der Sprachausgabe, KEIN Effekt): Satz 1 einzeln erzeugen mit `ERSTER_EINZELN=1 python3 scripts/stimme.py videos/<name>` (ohne Folgetext), Hook als zwei kurze Ausrufe („Achtung! Die Fed erhöht wohl die Zinsen!“ / „VW verliert fast sieben Prozent! In nur einer Woche!“). Messung (Tonhöhe Satz 1 vs. Rest): Ziel ≥ +35 %; Beste Variante bei Fed: „Achtung! …“ (190 vs. 137 Hz). Bei schwacher Betonung 2–3 Varianten testen und die höchste nehmen.
