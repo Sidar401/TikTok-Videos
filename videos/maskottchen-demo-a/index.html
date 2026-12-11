@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: Montserrat; font-weight: 900; src: url(assets/fonts/montserrat-900.woff2) format("woff2"); }
+@font-face { font-family: Montserrat; font-weight: 800; src: url(assets/fonts/montserrat-800.woff2) format("woff2"); }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; background:#0e1012; }
+#root { position:relative; width:100%; height:100%; font-family: Montserrat, sans-serif; overflow:hidden;
+  background: radial-gradient(ellipse at 50% 60%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+#raster { position:absolute; inset:0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size:90px 90px; }
+#logo { position:absolute; left:445px; top:100px; width:190px; height:190px; border-radius:50%; overflow:hidden; border:5px solid #DB8622; box-shadow:0 0 30px #ff8a1f88; z-index:5; }
+#logo img { width:100%; height:100%; object-fit:cover; }
+#brand { position:absolute; left:0; top:300px; width:1080px; text-align:center; font-size:38px; font-weight:800; color:#ffffffdd; z-index:5; }
+#frame { position:absolute; inset:0; border:26px solid #DB8622; z-index:10; }
+#slide { position:absolute; inset:0; z-index:4; }
+#base { position:absolute; left:246px; top:566px; width:560px; height:900px; transform:scale(1.05); transform-origin:0 0; }
+#zoom { position:absolute; inset:0; transform-origin: 50% 40%; }
+#bob { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+#fl { position:absolute; inset:0; transform-origin: 50% 50%; }
+#sq { position:absolute; inset:0; transform-origin: 50% 97.8%; }
+.st { position:absolute; inset:0; width:100%; height:100%; transform-origin: 50% 97.8%; }
+.pop { position:absolute; z-index:6; font-weight:900; white-space:nowrap; }
+.pill { display:inline-block; padding:14px 44px; border-radius:60px; font-size:70px; color:#fff; }
+.cap { position:absolute; left:110px; width:860px; top:1655px; padding:20px 20px; border-radius:26px; background:#000000b8; text-align:center; z-index:7; font-weight:800; font-size:50px; line-height:1.15; color:#fff; }
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30.0" data-width="1080" data-height="1920">
+<div id="raster"></div>
+<div id="logo"><img src="assets/beagle.png" alt=""/></div><div id="brand">HundeFinanzTv</div>
+<div id="pl0" class="pop" style="left:360px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">HALLO!</span></div><div id="pl1" class="pop" style="left:190px;top:640px;opacity:0"><span class="pill" style="background:#ff4d4d;box-shadow:0 0 40px #ff4d4d88">DAX 25.316</span></div><div id="pl2" class="pop" style="left:270px;top:640px;opacity:0"><span class="pill" style="background:#ff4d4d;box-shadow:0 0 40px #ff4d4d88">▼ −1,13 %</span></div><div id="pl3" class="pop" style="left:150px;top:640px;opacity:0"><span class="pill" style="background:#ff4d4d;box-shadow:0 0 40px #ff4d4d88">WOCHE: −2,3 %</span></div><div id="pl4" class="pop" style="left:190px;top:640px;opacity:0"><span class="pill" style="background:#22c55e;box-shadow:0 0 40px #22c55e88">▲ BMW +2,8 %</span></div><div id="pl5" class="pop" style="left:330px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">SPAREN!</span></div><div id="pl6" class="pop" style="left:340px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">TERMIN!</span></div><div id="pl7" class="pop" style="left:300px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">AUSBLICK</span></div><div id="pl8" class="pop" style="left:280px;top:640px;opacity:0"><span class="pill" style="background:#DB8622;box-shadow:0 0 40px #DB862288">FOLGE UNS!</span></div>
+<div id="slide"><div id="base"><div id="zoom"><div id="bob"><div id="fl"><div id="sq"><img id="st_bewegung_winken" class="st" src="assets/m/bewegung_winken.png" style="opacity:0;transform:scale(1.22)"/><img id="st_sprech_zu" class="st" src="assets/m/sprech_zu.png" style="opacity:0;transform:scale(1.05)"/><img id="st_sprech_halb" class="st" src="assets/m/sprech_halb.png" style="opacity:0;transform:scale(1.05)"/><img id="st_sprech_o" class="st" src="assets/m/sprech_o.png" style="opacity:0;transform:scale(1.05)"/><img id="st_sprech_sprech" class="st" src="assets/m/sprech_sprech.png" style="opacity:0;transform:scale(1.05)"/><img id="st_boerse_tablet_runter" class="st" src="assets/m/boerse_tablet_runter.png" style="opacity:0;transform:scale(1.08)"/><img id="st_boerse_rechner" class="st" src="assets/m/boerse_rechner.png" style="opacity:0;transform:scale(1.08)"/><img id="st_boerse_tablet_hoch" class="st" src="assets/m/boerse_tablet_hoch.png" style="opacity:0;transform:scale(1.08)"/><img id="st_boerse_sparschwein" class="st" src="assets/m/boerse_sparschwein.png" style="opacity:0;transform:scale(1.08)"/><img id="st_boerse_kalender" class="st" src="assets/m/boerse_kalender.png" style="opacity:0;transform:scale(1.08)"/><img id="st_boerse_fernglas" class="st" src="assets/m/boerse_fernglas.png" style="opacity:0;transform:scale(1.08)"/><img id="st_posen_daumen" class="st" src="assets/m/posen_daumen.png" style="opacity:0;transform:scale(1.1)"/></div></div></div></div></div></div>
+<div id="cap0" class="cap" style="opacity:0">Hallo, ich bin dein Beagle!</div><div id="cap1" class="cap" style="opacity:0">Heute erkläre ich dir die Börse.</div><div id="cap2" class="cap" style="opacity:0">Der Dax gibt nach …</div><div id="cap3" class="cap" style="opacity:0">Auf die Woche gesehen: minus 2,3 %.</div><div id="cap4" class="cap" style="opacity:0">Aber BMW steigt kräftig!</div><div id="cap5" class="cap" style="opacity:0">Ruhe bewahren und Geld zur Seite legen.</div><div id="cap6" class="cap" style="opacity:0">Wichtige Termine immer im Blick behalten.</div><div id="cap7" class="cap" style="opacity:0">Und immer nach vorne schauen.</div><div id="cap8" class="cap" style="opacity:0">Folge uns für mehr Geld-Wissen!</div>
+<div id="frame"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.set(".st", {opacity: 0}, 0.200); tl.set("#st_bewegung_winken", {opacity: 1}, 0.200);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 0.200);
+tl.set("#fl", {scaleX: 1}, 0.200);
+tl.set(".st", {opacity: 0}, 3.800); tl.set("#st_sprech_zu", {opacity: 1}, 3.800);
+tl.set(".st", {opacity: 0}, 3.900); tl.set("#st_sprech_halb", {opacity: 1}, 3.900);
+tl.set(".st", {opacity: 0}, 4.040); tl.set("#st_sprech_zu", {opacity: 1}, 4.040);
+tl.set(".st", {opacity: 0}, 4.240); tl.set("#st_sprech_halb", {opacity: 1}, 4.240);
+tl.set(".st", {opacity: 0}, 4.400); tl.set("#st_sprech_halb", {opacity: 1}, 4.400);
+tl.set(".st", {opacity: 0}, 4.500); tl.set("#st_sprech_o", {opacity: 1}, 4.500);
+tl.set(".st", {opacity: 0}, 4.600); tl.set("#st_sprech_zu", {opacity: 1}, 4.600);
+tl.set(".st", {opacity: 0}, 4.760); tl.set("#st_sprech_halb", {opacity: 1}, 4.760);
+tl.set(".st", {opacity: 0}, 4.920); tl.set("#st_sprech_sprech", {opacity: 1}, 4.920);
+tl.set(".st", {opacity: 0}, 5.020); tl.set("#st_sprech_halb", {opacity: 1}, 5.020);
+tl.set(".st", {opacity: 0}, 5.140); tl.set("#st_sprech_halb", {opacity: 1}, 5.140);
+tl.set(".st", {opacity: 0}, 5.260); tl.set("#st_sprech_halb", {opacity: 1}, 5.260);
+tl.set(".st", {opacity: 0}, 5.400); tl.set("#st_sprech_o", {opacity: 1}, 5.400);
+tl.set(".st", {opacity: 0}, 5.560); tl.set("#st_sprech_o", {opacity: 1}, 5.560);
+tl.set(".st", {opacity: 0}, 5.660); tl.set("#st_sprech_o", {opacity: 1}, 5.660);
+tl.set(".st", {opacity: 0}, 5.860); tl.set("#st_sprech_halb", {opacity: 1}, 5.860);
+tl.set(".st", {opacity: 0}, 6.020); tl.set("#st_sprech_o", {opacity: 1}, 6.020);
+tl.set(".st", {opacity: 0}, 6.140); tl.set("#st_sprech_halb", {opacity: 1}, 6.140);
+tl.set(".st", {opacity: 0}, 6.240); tl.set("#st_sprech_halb", {opacity: 1}, 6.240);
+tl.set(".st", {opacity: 0}, 6.360); tl.set("#st_sprech_o", {opacity: 1}, 6.360);
+tl.set(".st", {opacity: 0}, 6.480); tl.set("#st_sprech_sprech", {opacity: 1}, 6.480);
+tl.set(".st", {opacity: 0}, 6.620); tl.set("#st_sprech_halb", {opacity: 1}, 6.620);
+tl.set(".st", {opacity: 0}, 6.820); tl.set("#st_sprech_halb", {opacity: 1}, 6.820);
+tl.set(".st", {opacity: 0}, 6.940); tl.set("#st_sprech_halb", {opacity: 1}, 6.940);
+tl.set(".st", {opacity: 0}, 7.100); tl.set("#st_sprech_sprech", {opacity: 1}, 7.100);
+tl.set(".st", {opacity: 0}, 7.200); tl.set("#st_sprech_zu", {opacity: 1}, 7.200);
+tl.set(".st", {opacity: 0}, 7.360); tl.set("#st_sprech_o", {opacity: 1}, 7.360);
+tl.set(".st", {opacity: 0}, 7.480); tl.set("#st_sprech_sprech", {opacity: 1}, 7.480);
+tl.set(".st", {opacity: 0}, 7.580); tl.set("#st_sprech_zu", {opacity: 1}, 7.580);
+tl.set(".st", {opacity: 0}, 7.720); tl.set("#st_sprech_halb", {opacity: 1}, 7.720);
+tl.set(".st", {opacity: 0}, 7.920); tl.set("#st_sprech_halb", {opacity: 1}, 7.920);
+tl.set(".st", {opacity: 0}, 8.200); tl.set("#st_sprech_zu", {opacity: 1}, 8.200);
+tl.set(".st", {opacity: 0}, 8.400); tl.set("#st_boerse_tablet_runter", {opacity: 1}, 8.400);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 8.400);
+tl.set("#fl", {scaleX: 1}, 8.400);
+tl.set(".st", {opacity: 0}, 11.800); tl.set("#st_boerse_rechner", {opacity: 1}, 11.800);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 11.800);
+tl.set("#fl", {scaleX: 1}, 11.800);
+tl.set(".st", {opacity: 0}, 15.000); tl.set("#st_boerse_tablet_hoch", {opacity: 1}, 15.000);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 15.000);
+tl.set("#fl", {scaleX: 1}, 15.000);
+tl.set(".st", {opacity: 0}, 18.200); tl.set("#st_boerse_sparschwein", {opacity: 1}, 18.200);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 18.200);
+tl.set("#fl", {scaleX: 1}, 18.200);
+tl.set(".st", {opacity: 0}, 21.400); tl.set("#st_boerse_kalender", {opacity: 1}, 21.400);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 21.400);
+tl.set("#fl", {scaleX: 1}, 21.400);
+tl.set(".st", {opacity: 0}, 24.600); tl.set("#st_boerse_fernglas", {opacity: 1}, 24.600);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 24.600);
+tl.set("#fl", {scaleX: 1}, 24.600);
+tl.set(".st", {opacity: 0}, 27.600); tl.set("#st_posen_daumen", {opacity: 1}, 27.600);
+tl.fromTo("#sq", {scaleY: 0.86, scaleX: 1.1}, {scaleY: 1, scaleX: 1, duration: 0.35, ease: "back.out(2.4)"}, 27.600);
+tl.set("#fl", {scaleX: 1}, 27.600);
+for (let i = 0; i < 27; i++) { tl.to("#bob", {y: -10, rotation: 0.9, duration: 0.55, ease: "sine.inOut"}, 0.7 + i * 1.1); tl.to("#bob", {y: 0, rotation: -0.9, duration: 0.55, ease: "sine.inOut"}, 1.25 + i * 1.1); }
+tl.fromTo("#base", {y: 200, opacity: 0}, {y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)"}, 0.05);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 0.30000000000000004); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 3.1);
+tl.fromTo("#pl0", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 0.45); tl.to("#pl0", {scale: 0.6, opacity: 0, duration: 0.2}, 3.4);
+tl.fromTo("#cap0", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 0.30000000000000004); tl.to("#cap0", {opacity: 0, duration: 0.15}, 3.5);
+tl.to("#zoom", {scale: 1.6, duration: 0.4, ease: "power3.out"}, 3.9); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 7.699999999999999);
+tl.fromTo("#pl1", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 4.05); tl.to("#pl1", {scale: 0.6, opacity: 0, duration: 0.2}, 7.999999999999999);
+tl.fromTo("#cap1", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 3.9); tl.to("#cap1", {opacity: 0, duration: 0.15}, 8.1);
+tl.to("#zoom", {scale: 1.7, duration: 0.4, ease: "power3.out"}, 8.5); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 11.1);
+tl.fromTo("#pl2", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 8.65); tl.to("#pl2", {scale: 0.6, opacity: 0, duration: 0.2}, 11.4);
+tl.fromTo("#cap2", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 8.5); tl.to("#cap2", {opacity: 0, duration: 0.15}, 11.5);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 11.9); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 14.3);
+tl.fromTo("#pl3", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 12.05); tl.to("#pl3", {scale: 0.6, opacity: 0, duration: 0.2}, 14.600000000000001);
+tl.fromTo("#cap3", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 11.9); tl.to("#cap3", {opacity: 0, duration: 0.15}, 14.700000000000001);
+tl.to("#zoom", {scale: 1.7, duration: 0.4, ease: "power3.out"}, 15.1); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 17.5);
+tl.fromTo("#pl4", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 15.25); tl.to("#pl4", {scale: 0.6, opacity: 0, duration: 0.2}, 17.8);
+tl.fromTo("#cap4", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 15.1); tl.to("#cap4", {opacity: 0, duration: 0.15}, 17.9);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 18.3); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 20.7);
+tl.fromTo("#pl5", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 18.45); tl.to("#pl5", {scale: 0.6, opacity: 0, duration: 0.2}, 21.0);
+tl.fromTo("#cap5", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 18.3); tl.to("#cap5", {opacity: 0, duration: 0.15}, 21.099999999999998);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 21.5); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 23.9);
+tl.fromTo("#pl6", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 21.65); tl.to("#pl6", {scale: 0.6, opacity: 0, duration: 0.2}, 24.2);
+tl.fromTo("#cap6", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 21.5); tl.to("#cap6", {opacity: 0, duration: 0.15}, 24.299999999999997);
+tl.to("#zoom", {scale: 1.6, duration: 0.4, ease: "power3.out"}, 24.700000000000003); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 26.9);
+tl.fromTo("#pl7", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 24.85); tl.to("#pl7", {scale: 0.6, opacity: 0, duration: 0.2}, 27.2);
+tl.fromTo("#cap7", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 24.700000000000003); tl.to("#cap7", {opacity: 0, duration: 0.15}, 27.299999999999997);
+tl.to("#zoom", {scale: 1.5, duration: 0.4, ease: "power3.out"}, 27.700000000000003); tl.to("#zoom", {scale: 1, duration: 0.5, ease: "power2.inOut"}, 29.5);
+tl.fromTo("#pl8", {scale: 0, opacity: 0, rotation: -8}, {scale: 1, opacity: 1, rotation: 0, duration: 0.35, ease: "back.out(2.2)"}, 27.85); tl.to("#pl8", {scale: 0.6, opacity: 0, duration: 0.2}, 29.8);
+tl.fromTo("#cap8", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.2}, 27.700000000000003); tl.to("#cap8", {opacity: 0, duration: 0.15}, 29.9);
+tl.to("#root", {x: 14, duration: 0.05}, 8.45); tl.to("#root", {x: -14, duration: 0.05}, 8.5); tl.to("#root", {x: 9, duration: 0.05}, 8.549999999999999); tl.to("#root", {x: 0, duration: 0.1}, 8.6);
+window.__timelines["main"] = tl;
+</script>
+</body></html>
