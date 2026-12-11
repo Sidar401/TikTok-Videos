@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 43.5,
+ "hook": "Der Mond bremst die Erde:<br /><span class=\"y\">dein Tag wird LÄNGER!</span>",
+ "hook_end": 4.0,
+ "karte": [7.5, 4.6],
+ "kommentar": [[39.4, 4.1, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
