@@ -1,0 +1,213 @@
+{
+  "dauer": 40.37,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 3.03,
+      "captions": [
+        {
+          "text": "Alles,",
+          "start": 0.0,
+          "end": 0.325
+        },
+        {
+          "text": "was heute an der Börse",
+          "start": 0.325,
+          "end": 1.515
+        },
+        {
+          "text": "passiert ist – in 60 Sekunden",
+          "start": 1.515,
+          "end": 3.03
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 3.03,
+      "end": 8.155,
+      "captions": [
+        {
+          "text": "Der Dax verliert",
+          "start": 3.03,
+          "end": 4.579
+        },
+        {
+          "text": "1,13 % und schließt",
+          "start": 4.579,
+          "end": 6.432
+        },
+        {
+          "text": "bei 25.316 Punkten",
+          "start": 6.432,
+          "end": 8.155
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 8.155,
+      "end": 11.142,
+      "captions": [
+        {
+          "text": "Auf die Woche gesehen",
+          "start": 8.155,
+          "end": 9.692
+        },
+        {
+          "text": "sind das minus 2,3 %",
+          "start": 9.692,
+          "end": 11.142
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 11.142,
+      "end": 16.77,
+      "captions": [
+        {
+          "text": "Grund sind Sorgen um",
+          "start": 11.142,
+          "end": 12.254
+        },
+        {
+          "text": "die Finanzierung der KI‑Firmen",
+          "start": 12.254,
+          "end": 13.99
+        },
+        {
+          "text": "und weitere mögliche",
+          "start": 13.99,
+          "end": 15.148
+        },
+        {
+          "text": "Zinserhöhungen von Fed und EZB",
+          "start": 15.148,
+          "end": 16.77
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 16.77,
+      "end": 18.893,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 16.77,
+          "end": 17.6
+        },
+        {
+          "text": "der sein Geld",
+          "start": 17.6,
+          "end": 18.213
+        },
+        {
+          "text": "an der Börse hat",
+          "start": 18.213,
+          "end": 18.893
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 18.893,
+      "end": 23.697,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend:",
+          "start": 18.893,
+          "end": 20.643
+        },
+        {
+          "text": "BMW ist mit +2,8 %",
+          "start": 20.643,
+          "end": 22.071
+        },
+        {
+          "text": "der stärkste Dax‑Wert",
+          "start": 22.071,
+          "end": 23.697
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 23.697,
+      "end": 30.817,
+      "captions": [
+        {
+          "text": "Deutsche Börse verliert 2,8 %,",
+          "start": 23.697,
+          "end": 25.819
+        },
+        {
+          "text": "nachdem eine Kaufempfehlung",
+          "start": 25.819,
+          "end": 27.764
+        },
+        {
+          "text": "zurückgezogen wurde.",
+          "start": 27.764,
+          "end": 29.068
+        },
+        {
+          "text": "Siemens Energy fällt 1,9 %",
+          "start": 29.068,
+          "end": 30.817
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 30.817,
+      "end": 36.343,
+      "captions": [
+        {
+          "text": "In den USA läuft",
+          "start": 30.817,
+          "end": 31.778
+        },
+        {
+          "text": "es besser: Der Nasdaq",
+          "start": 31.778,
+          "end": 33.123
+        },
+        {
+          "text": "100 lag zum Handelsende",
+          "start": 33.123,
+          "end": 34.685
+        },
+        {
+          "text": "in Europa fast 2 % im Plus",
+          "start": 34.685,
+          "end": 36.343
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 36.343,
+      "end": 39.76,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 36.343,
+          "end": 37.578
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 37.578,
+          "end": 38.782
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 38.782,
+          "end": 39.76
+        }
+      ]
+    }
+  ]
+}

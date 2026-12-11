@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.37" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="3.03" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="h1" class="t glow-o" style="top:620px;font-size:124px">BÖRSE HEUTE</div><div id="h-h" class="hand" style="position:absolute;left:540px;top:860px;font-size:90px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">in 60 Sekunden</div><div id="h-p" style="position:absolute;inset:0;z-index:4;pointer-events:none"><div class="p" data-dx="308" data-dy="0" style="left:527px;top:687px;width:26px;height:26px;background:#ff8a1f;box-shadow:0 0 26px #ff8a1f;opacity:0"></div><div class="p" data-dx="434" data-dy="297" style="left:534px;top:694px;width:12px;height:12px;background:#ffd54a;box-shadow:0 0 12px #ffd54a;opacity:0"></div><div class="p" data-dx="327" data-dy="414" style="left:527px;top:687px;width:25px;height:25px;background:#fff;box-shadow:0 0 25px #fff;opacity:0"></div><div class="p" data-dx="196" data-dy="243" style="left:532px;top:692px;width:16px;height:16px;background:#ff8a1f;box-shadow:0 0 16px #ff8a1f;opacity:0"></div><div class="p" data-dx="347" data-dy="392" style="left:528px;top:688px;width:24px;height:24px;background:#ffd54a;box-shadow:0 0 24px #ffd54a;opacity:0"></div><div class="p" data-dx="248" data-dy="468" style="left:530px;top:690px;width:20px;height:20px;background:#fff;box-shadow:0 0 20px #fff;opacity:0"></div><div class="p" data-dx="-24" data-dy="316" style="left:529px;top:689px;width:21px;height:21px;background:#ff8a1f;box-shadow:0 0 21px #ff8a1f;opacity:0"></div><div class="p" data-dx="-337" data-dy="398" style="left:529px;top:689px;width:23px;height:23px;background:#ffd54a;box-shadow:0 0 23px #ffd54a;opacity:0"></div><div class="p" data-dx="-466" data-dy="255" style="left:531px;top:691px;width:18px;height:18px;background:#fff;box-shadow:0 0 18px #fff;opacity:0"></div><div class="p" data-dx="-286" data-dy="146" style="left:528px;top:688px;width:25px;height:25px;background:#ff8a1f;box-shadow:0 0 25px #ff8a1f;opacity:0"></div><div class="p" data-dx="-446" data-dy="265" style="left:533px;top:693px;width:14px;height:14px;background:#ffd54a;box-shadow:0 0 14px #ffd54a;opacity:0"></div><div class="p" data-dx="-499" data-dy="190" style="left:527px;top:687px;width:26px;height:26px;background:#fff;box-shadow:0 0 26px #fff;opacity:0"></div><div class="p" data-dx="-321" data-dy="-50" style="left:535px;top:695px;width:10px;height:10px;background:#ff8a1f;box-shadow:0 0 10px #ff8a1f;opacity:0"></div><div class="p" data-dx="-361" data-dy="-369" style="left:527px;top:687px;width:26px;height:26px;background:#ffd54a;box-shadow:0 0 26px #ffd54a;opacity:0"></div><div class="p" data-dx="-181" data-dy="-504" style="left:533px;top:693px;width:14px;height:14px;background:#fff;box-shadow:0 0 14px #fff;opacity:0"></div><div class="p" data-dx="-86" data-dy="-318" style="left:528px;top:688px;width:25px;height:25px;background:#ff8a1f;box-shadow:0 0 25px #ff8a1f;opacity:0"></div><div class="p" data-dx="-171" data-dy="-485" style="left:531px;top:691px;width:18px;height:18px;background:#ffd54a;box-shadow:0 0 18px #ffd54a;opacity:0"></div><div class="p" data-dx="-121" data-dy="-523" style="left:529px;top:689px;width:23px;height:23px;background:#fff;box-shadow:0 0 23px #fff;opacity:0"></div><div class="p" data-dx="78" data-dy="-324" style="left:530px;top:690px;width:21px;height:21px;background:#ff8a1f;box-shadow:0 0 21px #ff8a1f;opacity:0"></div><div class="p" data-dx="395" data-dy="-325" style="left:530px;top:690px;width:20px;height:20px;background:#ffd54a;box-shadow:0 0 20px #ffd54a;opacity:0"></div><div class="p" data-dx="528" data-dy="-108" style="left:528px;top:688px;width:24px;height:24px;background:#fff;box-shadow:0 0 24px #fff;opacity:0"></div><div class="p" data-dx="337" data-dy="-22" style="left:532px;top:692px;width:17px;height:17px;background:#ff8a1f;box-shadow:0 0 17px #ff8a1f;opacity:0"></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="3.03" data-duration="5.125" data-track-index="1"><div id="z1-i" class="inner"><div id="d-t" class="hand" style="position:absolute;left:540px;top:470px;font-size:76px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Dax-Schlusskurs</div><div id="d-z" class="t glow-r" style="top:640px;font-size:170px">25.316</div><div id="d-p" class="t glow-r" style="top:860px;font-size:130px">−1,13 %</div><svg id="d-kr" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:5;pointer-events:none"><path id="d-kr-p" d="M341 887 L373 881 L408 876 L444 873 L481 870 L518 868 L557 868 L594 869 L631 872 L664 876 L695 882 L723 888 L749 895 L772 902 L796 909 L819 917 L841 925 L861 934 L876 944 L886 955 L888 966 L882 977 L869 987 L851 997 L829 1006 L805 1014 L779 1021 L752 1027 L723 1033 L692 1039 L660 1043 L625 1046 L589 1048 L553 1048 L516 1048 L480 1047 L443 1045 L407 1042 L371 1039 L336 1034 L303 1028 L275 1020 L253 1011 L238 1002 L229 992 L225 982 L225 972 L227 962 L230 953 L233 944 L238 934 L245 925 L257 915 L274 906 L296 898 L323 890 L354 884 L388 879 L423 875 L459 872 L497 869" fill="none" stroke="#ffd54a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg><div id="d-h" class="hand" style="position:absolute;left:540px;top:1060px;font-size:70px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Punkte</div></div></div>
+      <div id="z2" class="scene clip" data-start="8.155" data-duration="2.987" data-track-index="1"><div id="z2-i" class="inner"><div id="w-t" class="hand" style="position:absolute;left:540px;top:480px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Auf die Woche gesehen</div><div id="w-z" class="t glow-r" style="top:640px;font-size:190px">−2,3 %</div><svg id="w-kr" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:5;pointer-events:none"><path id="w-kr-p" d="M311 670 L348 664 L388 658 L429 653 L472 650 L515 648 L559 648 L602 649 L644 652 L683 657 L719 664 L751 672 L780 680 L808 689 L834 698 L861 707 L886 718 L909 729 L927 741 L938 754 L941 767 L934 781 L919 793 L898 805 L873 816 L845 825 L815 834 L784 842 L751 850 L715 856 L678 861 L638 865 L597 867 L555 868 L513 867 L471 866 L429 863 L387 860 L345 856 L305 850 L267 843 L235 834 L210 823 L192 811 L182 799 L178 786 L178 774 L180 763 L183 751 L186 740 L192 729 L201 717 L214 705 L234 694 L260 684 L291 675 L326 667 L365 661 L405 656 L447 652 L490 649" fill="none" stroke="#ffd54a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 0 10px #ffd54a)"/></svg></div></div>
+      <div id="z3" class="scene clip" data-start="11.142" data-duration="5.628" data-track-index="1"><div id="z3-i" class="inner"><div id="g-a" style="position:absolute;left:100px;top:480px;width:880px;height:170px;border-radius:26px;border:6px solid #ff4d4d;background:#14181b;box-shadow:0 0 50px #ff4d4d55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:54px;color:#fff;line-height:1.05">Sorge: KI-Finanzierung</div></div><div id="g-b" style="position:absolute;left:100px;top:740px;width:880px;height:170px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:52px;color:#fff;line-height:1.05">Fed &amp; EZB: Zinserhöhungen?</div></div><div id="g-h" class="hand" style="position:absolute;left:540px;top:1010px;font-size:60px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">mögliche weitere Schritte</div></div></div>
+      <div id="z4" class="scene clip" data-start="16.77" data-duration="2.123" data-track-index="1"><div id="z4-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der sein Geld<br/>an der Börse hat!</div></div></div>
+      <div id="z5" class="scene clip" data-start="18.893" data-duration="4.804" data-track-index="1"><div id="z5-i" class="inner"><div id="b-l" style="position:absolute;left:340px;top:460px;width:400px;height:260px;padding:26px 32px;border-radius:47px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/bmw.svg" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="b-z" class="t glow-g" style="top:880px;font-size:170px">+2,8 %</div><div id="b-h" class="hand" style="position:absolute;left:540px;top:1090px;font-size:70px;color:#2fd27a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #2fd27a88, 0 4px 0 #000;z-index:6">stärkster Dax-Wert</div></div></div>
+      <div id="z6" class="scene clip" data-start="23.697" data-duration="5.071" data-track-index="1"><div id="z6-i" class="inner"><div id="o-l" style="position:absolute;left:130px;top:480px;width:820px;height:200px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:66px;color:#fff;line-height:1.05">Deutsche Börse</div></div><div id="o-z" class="t glow-r" style="top:880px;font-size:170px">−2,8 %</div><div id="o-h" class="hand" style="position:absolute;left:540px;top:1090px;font-size:56px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Kaufempfehlung zurückgezogen</div></div></div>
+      <div id="z7" class="scene clip" data-start="28.768" data-duration="2.049" data-track-index="1"><div id="z7-i" class="inner"><div id="e-l" style="position:absolute;left:290px;top:460px;width:500px;height:260px;padding:26px 40px;border-radius:47px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/siemens-energy.svg" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="e-z" class="t glow-r" style="top:880px;font-size:170px">−1,9 %</div></div></div>
+      <div id="z8" class="scene clip" data-start="30.817" data-duration="5.526" data-track-index="1"><div id="z8-i" class="inner"><div id="n-l" style="position:absolute;left:290px;top:460px;width:500px;height:260px;padding:26px 40px;border-radius:47px;background:#fff;box-shadow:0 0 50px #ff8a1f66, 0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/nasdaq.svg" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="n-z" class="t glow-g" style="top:880px;font-size:150px">fast +2 %</div><div id="n-h" class="hand" style="position:absolute;left:540px;top:1080px;font-size:62px;color:#2fd27a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #2fd27a88, 0 4px 0 #000;z-index:6">USA besser: Nasdaq 100</div></div></div>
+      <div id="z9" class="scene clip" data-start="36.343" data-duration="4.027" data-track-index="1"><div id="z9-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:560px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:86px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Anlage&shy;beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:940px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="z10" class="scene clip" data-start="0.0" data-duration="40.37" data-track-index="9"><div id="z10-i" class="inner"><div id="lb" style="position:absolute;left:0;top:1190px;width:1080px;height:90px;background:#0b0d0ef2;border-top:4px solid #ff4d4d77;border-bottom:4px solid #ff4d4d77;overflow:hidden;z-index:8"><div id="lb-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:48px"><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DAX 25.316 ▼ −1,13 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">WOCHE −2,3 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BMW +2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">DEUTSCHE BÖRSE −2,8 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">SIEMENS ENERGY −1,9 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">EUROSTOXX 50 −0,74 %</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="0.325" data-track-index="2"><span id="w1-0">Alles,</span> </div>
+        <div id="c2" class="cap clip" data-start="0.325" data-duration="1.19" data-track-index="2"><span id="w2-0">was</span> <span id="w2-1">heute</span> <span id="w2-2">an</span> <span id="w2-3">der</span> <span id="w2-4">Börse</span> </div>
+        <div id="c3" class="cap clip" data-start="1.515" data-duration="1.515" data-track-index="2"><span id="w3-0">passiert</span> <span id="w3-1">ist</span> <span id="w3-2">–</span> <span id="w3-3">in</span> <span id="w3-4">60</span> <span id="w3-5">Sekunden</span> </div>
+        <div id="c4" class="cap clip" data-start="3.03" data-duration="1.549" data-track-index="2"><span id="w4-0">Der</span> <span id="w4-1">Dax</span> <span id="w4-2">verliert</span> </div>
+        <div id="c5" class="cap clip" data-start="4.579" data-duration="1.853" data-track-index="2"><span id="w5-0">1,13 %</span> <span id="w5-1">und</span> <span id="w5-2">schließt</span> </div>
+        <div id="c6" class="cap clip" data-start="6.432" data-duration="1.723" data-track-index="2"><span id="w6-0">bei</span> <span id="w6-1">25.316</span> <span id="w6-2">Punkten</span> </div>
+        <div id="c7" class="cap clip" data-start="8.155" data-duration="1.537" data-track-index="2"><span id="w7-0">Auf</span> <span id="w7-1">die</span> <span id="w7-2">Woche</span> <span id="w7-3">gesehen</span> </div>
+        <div id="c8" class="cap clip" data-start="9.692" data-duration="1.45" data-track-index="2"><span id="w8-0">sind</span> <span id="w8-1">das</span> <span id="w8-2">minus</span> <span id="w8-3">2,3 %</span> </div>
+        <div id="c9" class="cap clip" data-start="11.142" data-duration="1.112" data-track-index="2"><span id="w9-0">Grund</span> <span id="w9-1">sind</span> <span id="w9-2">Sorgen</span> <span id="w9-3">um</span> </div>
+        <div id="c10" class="cap clip" data-start="12.254" data-duration="1.736" data-track-index="2"><span id="w10-0">die</span> <span id="w10-1">Finanzierung</span> <span id="w10-2">der</span> <span id="w10-3">KI‑Firmen</span> </div>
+        <div id="c11" class="cap clip" data-start="13.99" data-duration="1.158" data-track-index="2"><span id="w11-0">und</span> <span id="w11-1">weitere</span> <span id="w11-2">mögliche</span> </div>
+        <div id="c12" class="cap clip" data-start="15.148" data-duration="1.622" data-track-index="2"><span id="w12-0">Zinserhöhungen</span> <span id="w12-1">von</span> <span id="w12-2">Fed</span> <span id="w12-3">und</span> <span id="w12-4">EZB</span> </div>
+        <div id="c13" class="cap clip" data-start="16.77" data-duration="0.83" data-track-index="2"><span id="w13-0">Schick</span> <span id="w13-1">das</span> <span id="w13-2">jemandem,</span> </div>
+        <div id="c14" class="cap clip" data-start="17.6" data-duration="0.613" data-track-index="2"><span id="w14-0">der</span> <span id="w14-1">sein</span> <span id="w14-2">Geld</span> </div>
+        <div id="c15" class="cap clip" data-start="18.213" data-duration="0.68" data-track-index="2"><span id="w15-0">an</span> <span id="w15-1">der</span> <span id="w15-2">Börse</span> <span id="w15-3">hat</span> </div>
+        <div id="c16" class="cap clip" data-start="18.893" data-duration="1.75" data-track-index="2"><span id="w16-0">Jetzt</span> <span id="w16-1">wird</span> <span id="w16-2">es</span> <span id="w16-3">spannend:</span> </div>
+        <div id="c17" class="cap clip" data-start="20.643" data-duration="1.428" data-track-index="2"><span id="w17-0">BMW</span> <span id="w17-1">ist</span> <span id="w17-2">mit</span> <span id="w17-3">+2,8 %</span> </div>
+        <div id="c18" class="cap clip" data-start="22.071" data-duration="1.626" data-track-index="2"><span id="w18-0">der</span> <span id="w18-1">stärkste</span> <span id="w18-2">Dax‑Wert</span> </div>
+        <div id="c19" class="cap clip" data-start="23.697" data-duration="2.122" data-track-index="2"><span id="w19-0">Deutsche</span> <span id="w19-1">Börse</span> <span id="w19-2">verliert</span> <span id="w19-3">2,8</span> <span id="w19-4">%,</span> </div>
+        <div id="c20" class="cap clip" data-start="25.819" data-duration="1.945" data-track-index="2"><span id="w20-0">nachdem</span> <span id="w20-1">eine</span> <span id="w20-2">Kaufempfehlung</span> </div>
+        <div id="c21" class="cap clip" data-start="27.764" data-duration="1.304" data-track-index="2"><span id="w21-0">zurückgezogen</span> <span id="w21-1">wurde.</span> </div>
+        <div id="c22" class="cap clip" data-start="29.068" data-duration="1.749" data-track-index="2"><span id="w22-0">Siemens</span> <span id="w22-1">Energy</span> <span id="w22-2">fällt</span> <span id="w22-3">1,9 %</span> </div>
+        <div id="c23" class="cap clip" data-start="30.817" data-duration="0.961" data-track-index="2"><span id="w23-0">In</span> <span id="w23-1">den</span> <span id="w23-2">USA</span> <span id="w23-3">läuft</span> </div>
+        <div id="c24" class="cap clip" data-start="31.778" data-duration="1.345" data-track-index="2"><span id="w24-0">es</span> <span id="w24-1">besser:</span> <span id="w24-2">Der</span> <span id="w24-3">Nasdaq</span> </div>
+        <div id="c25" class="cap clip" data-start="33.123" data-duration="1.562" data-track-index="2"><span id="w25-0">100</span> <span id="w25-1">lag</span> <span id="w25-2">zum</span> <span id="w25-3">Handelsende</span> </div>
+        <div id="c26" class="cap clip" data-start="34.685" data-duration="1.658" data-track-index="2"><span id="w26-0">in</span> <span id="w26-1">Europa</span> <span id="w26-2">fast</span> <span id="w26-3">2 %</span> <span id="w26-4">im</span> <span id="w26-5">Plus</span> </div>
+        <div id="c27" class="cap clip" data-start="36.343" data-duration="1.235" data-track-index="2"><span id="w27-0">Kurzer</span> <span id="w27-1">Hinweis:</span> <span id="w27-2">Das</span> <span id="w27-3">ist</span> </div>
+        <div id="c28" class="cap clip" data-start="37.578" data-duration="1.204" data-track-index="2"><span id="w28-0">keine</span> <span id="w28-1">Anlageberatung,</span> </div>
+        <div id="c29" class="cap clip" data-start="38.782" data-duration="0.978" data-track-index="2"><span id="w29-0">nur</span> <span id="w29-1">eine</span> <span id="w29-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="40.37" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 3.03, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); slam("#h1", 0.0 + 0.3); flash(0.0 + 0.3, 0.4); burst("#h-p", 0.0 + 0.4); pop("#h-h", 1.515);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 5.125, ease: "none" }, 3.03);
+      pop("#d-t", 3.03); slam("#d-z", 3.03 + 0.4); slam("#d-p", 4.579 + 0.5); draw("#d-kr-p", 6.432, 0.45); pop("#d-h", 6.432 + 0.4);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 2.987, ease: "none" }, 8.155);
+      pop("#w-t", 8.155); slam("#w-z", 9.692 - 0.2); draw("#w-kr-p", 9.692 + 0.4, 0.45);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 5.628, ease: "none" }, 11.142);
+      pop("#g-a", 12.254); pop("#g-b", 15.148 - 0.2); pop("#g-h", 15.148 + 0.5);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 2.123, ease: "none" }, 16.77);
+      pop("#te-r", 16.77); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 16.77 + 0.4); pop("#te-t", 16.77 + 0.6);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 4.804, ease: "none" }, 18.893);
+      pop("#b-l", 20.643 - 0.4); slam("#b-z", 20.643 + 0.2); pop("#b-h", 22.071);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 5.071, ease: "none" }, 23.697);
+      pop("#o-l", 23.697); slam("#o-z", 23.697 + 0.3); pop("#o-h", 27.764);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 2.049, ease: "none" }, 28.768);
+      pop("#e-l", 28.768); slam("#e-z", 28.768 + 0.3);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 5.526, ease: "none" }, 30.817);
+      pop("#n-l", 30.817); slam("#n-z", 31.778); pop("#n-h", 33.123);
+      tl.fromTo("#z9-i", { scale: 1.0 }, { scale: 1.06, duration: 4.027, ease: "none" }, 36.343);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 36.343); stempeln("#hw-s", 37.578);
+      tl.fromTo("#z10-i", { scale: 1.0 }, { scale: 1.06, duration: 40.37, ease: "none" }, 0.0);
+      tl.fromTo("#lb-s", { x: 0 }, { x: -3633, duration: 40.37, ease: "none" }, 0);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.325);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.532);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.532);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.842);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.842);
+      tl.to("#w2-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.998);
+      tl.fromTo("#w2-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.998);
+      tl.to("#w2-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.205);
+      tl.fromTo("#w2-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.205);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.515);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.97);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.97);
+      tl.to("#w3-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.171);
+      tl.fromTo("#w3-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.171);
+      tl.to("#w3-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.272);
+      tl.fromTo("#w3-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.272);
+      tl.to("#w3-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.424);
+      tl.fromTo("#w3-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.424);
+      tl.to("#w3-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.575);
+      tl.fromTo("#w3-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.575);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.03);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.394);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.394);
+      tl.to("#w4-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.759);
+      tl.fromTo("#w4-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.759);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.579);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.228);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.228);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.598);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.598);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.432);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.795);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.795);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.43);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.43);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.155);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.434);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.434);
+      tl.to("#w7-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.714);
+      tl.fromTo("#w7-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.714);
+      tl.to("#w7-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.133);
+      tl.fromTo("#w7-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.133);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.692);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.037);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.037);
+      tl.to("#w8-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.313);
+      tl.fromTo("#w8-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.313);
+      tl.to("#w8-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.728);
+      tl.fromTo("#w8-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.728);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.142);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.46);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.46);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.724);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.724);
+      tl.to("#w9-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.095);
+      tl.fromTo("#w9-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.095);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.254);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.478);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.478);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.206);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.206);
+      tl.to("#w10-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.43);
+      tl.fromTo("#w10-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.43);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.99);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.211);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.211);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.652);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.652);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.148);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.933);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.933);
+      tl.to("#w12-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.142);
+      tl.fromTo("#w12-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.142);
+      tl.to("#w12-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.351);
+      tl.fromTo("#w12-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.351);
+      tl.to("#w12-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.561);
+      tl.fromTo("#w12-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.561);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.77);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.047);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.047);
+      tl.to("#w13-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.205);
+      tl.fromTo("#w13-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.205);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.6);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.775);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.775);
+      tl.to("#w14-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.994);
+      tl.fromTo("#w14-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.994);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.213);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.333);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.333);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.493);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.493);
+      tl.to("#w15-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.733);
+      tl.fromTo("#w15-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.733);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.893);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.331);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.331);
+      tl.to("#w16-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.695);
+      tl.fromTo("#w16-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.695);
+      tl.to("#w16-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.914);
+      tl.fromTo("#w16-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.914);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.643);
+      tl.to("#w17-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.944);
+      tl.fromTo("#w17-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.944);
+      tl.to("#w17-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.244);
+      tl.fromTo("#w17-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.244);
+      tl.to("#w17-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.545);
+      tl.fromTo("#w17-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.545);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.071);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.367);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.367);
+      tl.to("#w18-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.032);
+      tl.fromTo("#w18-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.032);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.697);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.313);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.313);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.724);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.724);
+      tl.to("#w19-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.34);
+      tl.fromTo("#w19-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.34);
+      tl.to("#w19-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.614);
+      tl.fromTo("#w19-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.614);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.819);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.375);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.375);
+      tl.to("#w20-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.722);
+      tl.fromTo("#w20-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.722);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.764);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.633);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.633);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.068);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.586);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.586);
+      tl.to("#w22-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.04);
+      tl.fromTo("#w22-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.04);
+      tl.to("#w22-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.428);
+      tl.fromTo("#w22-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.428);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.817);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.987);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.987);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.213);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.213);
+      tl.to("#w23-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.439);
+      tl.fromTo("#w23-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.439);
+      tl.fromTo("#w24-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.778);
+      tl.to("#w24-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.961);
+      tl.fromTo("#w24-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.961);
+      tl.to("#w24-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.45);
+      tl.fromTo("#w24-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.45);
+      tl.to("#w24-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.695);
+      tl.fromTo("#w24-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.695);
+      tl.fromTo("#w25-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.123);
+      tl.to("#w25-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.383);
+      tl.fromTo("#w25-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.383);
+      tl.to("#w25-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.644);
+      tl.fromTo("#w25-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.644);
+      tl.to("#w25-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.904);
+      tl.fromTo("#w25-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.904);
+      tl.fromTo("#w26-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.685);
+      tl.to("#w26-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.869);
+      tl.fromTo("#w26-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.869);
+      tl.to("#w26-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.299);
+      tl.fromTo("#w26-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.299);
+      tl.to("#w26-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.606);
+      tl.fromTo("#w26-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.606);
+      tl.to("#w26-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.852);
+      tl.fromTo("#w26-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.852);
+      tl.to("#w26-4", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.036);
+      tl.fromTo("#w26-5", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.036);
+      tl.fromTo("#w27-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.343);
+      tl.to("#w27-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.703);
+      tl.fromTo("#w27-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.703);
+      tl.to("#w27-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.166);
+      tl.fromTo("#w27-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.166);
+      tl.to("#w27-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.372);
+      tl.fromTo("#w27-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.372);
+      tl.fromTo("#w28-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.578);
+      tl.to("#w28-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.906);
+      tl.fromTo("#w28-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.906);
+      tl.fromTo("#w29-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.782);
+      tl.to("#w29-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.988);
+      tl.fromTo("#w29-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.988);
+      tl.to("#w29-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.245);
+      tl.fromTo("#w29-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.245);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
