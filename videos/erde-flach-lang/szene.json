@@ -1,0 +1,11 @@
+{
+ "tag": "",
+ "dauer": 529,
+ "format": "16:9",
+ "hook": "Ist die Erde<br /><span class=\"y\">wirklich flach?</span>",
+ "hook_end": 3.0,
+ "karte": [15.5, 4.6],
+ "kommentar": [[520.0, 9.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 110px; }"
+}
