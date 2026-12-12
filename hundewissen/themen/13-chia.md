@@ -36,3 +36,4 @@ Beschreibung: Fell, Verdauung, Sättigung – und der Fehler, den die meisten ma
 Titel: Chiasamen für Hunde – so geht's richtig 🥄🐶 (Teil 2/2)
 Beschreibung: Einweichen, richtige Menge, langsam anfangen – Tipp 3 ist der wichtigste 👀 Wie viel wiegt dein Hund? 👇
 #hundewissen #hundeernährung #chiasamen #hundegesundheit #barf #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt: Teil 1 v1, Teil 2 v2.

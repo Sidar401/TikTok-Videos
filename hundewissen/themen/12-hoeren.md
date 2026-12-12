@@ -38,3 +38,4 @@ Beschreibung: Mehr als doppelt so hohe Töne wie wir – und dein Hund erkennt s
 Titel: 5 Tipps: So schützt du deinen Hund vor Lärm 🔇🐶 (Teil 2/2)
 Beschreibung: Leise sprechen, Musik runter – und Tipp 5 hilft an Silvester 🎆 Wovor hat dein Hund am meisten Angst? Gewitter, Feuerwerk oder Staubsauger? 👇
 #hundewissen #silvester #hundeangst #lärm #hundeohren #hundetipps #hundebesitzer #hund #fyp
+Cover gewählt: Teil 1 v3, Teil 2 v3.
