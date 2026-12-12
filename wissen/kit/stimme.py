@@ -18,7 +18,7 @@ body = json.dumps({"text": text, "model_id": MODEL, "output_format": "mp3_44100_
 req = urllib.request.Request(
     f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps",
     data=body, headers={"Content-Type": "application/json", "xi-api-key": "proxy-injected"})
-d = json.load(urllib.request.urlopen(req, timeout=180))
+d = json.load(urllib.request.urlopen(req, timeout=900))
 (proj / "assets").mkdir(parents=True, exist_ok=True)
 (proj / "assets" / "voice-orig.mp3").write_bytes(base64.b64decode(d["audio_base64"]))
 json.dump({"text": text, "alignment": d.get("alignment")}, open(proj / "alignment.json", "w"), ensure_ascii=False)
@@ -31,7 +31,7 @@ bnd = uuid.uuid4().hex; mp3 = (proj / "assets" / "voice-orig.mp3").read_bytes()
 body = (f"--{bnd}\r\nContent-Disposition: form-data; name=\"model_id\"\r\n\r\nscribe_v1\r\n--{bnd}\r\nContent-Disposition: form-data; name=\"language_code\"\r\n\r\ndeu\r\n"
         f"--{bnd}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"v.mp3\"\r\nContent-Type: audio/mpeg\r\n\r\n").encode() + mp3 + f"\r\n--{bnd}--\r\n".encode()
 req = urllib.request.Request("https://api.elevenlabs.io/v1/speech-to-text", data=body, headers={"Content-Type": f"multipart/form-data; boundary={bnd}", "xi-api-key": "proxy-injected"})
-heard = json.load(urllib.request.urlopen(req, timeout=180))["text"]
+heard = json.load(urllib.request.urlopen(req, timeout=900))["text"]
 a, b = norm(text), norm(heard)
 diff = [(op, " ".join(a[i1:i2]), " ".join(b[j1:j2])) for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b).get_opcodes() if op != "equal"]
 json.dump({"gehoert": heard, "abweichungen": diff}, open(proj / "kontrolle.json", "w"), ensure_ascii=False, indent=1)
