@@ -19,7 +19,7 @@ for k in range(6):
         if (rr, cc) != (r, c): continue
         if s[i] >= 1500: keep |= (l == i + 1)
         else: klein.append(i)
-    ys_, xs_ = np.nonzero(keep); y0, y1, x0, x1 = ys_.min() - 40, ys_.max() + 40, xs_.min() - 40, xs_.max() + 40
+    ys_, xs_ = np.nonzero(keep); y0, y1, x0, x1 = ys_.min() - int(os.environ.get("RAND", 40)), ys_.max() + 40, xs_.min() - 40, xs_.max() + 40
     for i in klein:  # Kleinteile (Körner, Gras) nur, wenn sie beim Motiv liegen – keine Reste der Nachbarszene
         cy, cx = com[i]
         if y0 <= cy <= y1 and x0 <= cx <= x1: keep |= (l == i + 1)
