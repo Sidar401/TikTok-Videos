@@ -772,8 +772,11 @@ def bau(name):
         for k, (c, ca, cb) in enumerate(zip(sz["caps"] if UNTERTITEL else [], [a, m], [m, b])):
             caps.append(f'      <div id="k{i}{k}" class="cap">{c}</div>')
             js.append(f'      show("#k{i}{k}", {ca}, {cb});')
-        js.append(f'      up("#h{i}", {a + 0.25}, 0.6);')
-        js.append(f'      tl.fromTo("#p{i}", {{ y: 50, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }}, {a + 0.5});')
+        if i == 1:  # Nutzer 13.12.: Erstes Bild sofort voll sichtbar (sonst wischen alle bei 0:01 weg)
+            js.append(f'      tl.fromTo("#p{i}", {{ scale: 1.08 }}, {{ scale: 1, duration: 0.6, ease: "back.out(2)" }}, 0);')
+        else:
+            js.append(f'      up("#h{i}", {a + 0.25}, 0.6);')
+            js.append(f'      tl.fromTo("#p{i}", {{ y: 50, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }}, {a + 0.5});')
         if sz.get("shop") or sz.get("guide"):
             ts = a + 1.0 if sz.get("guide") else b - 2.6
             js.append(f'      tl.fromTo("#s{i} .shopk", {{ y: 80, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.45, ease: "back.out(2)" }}, {ts});')
