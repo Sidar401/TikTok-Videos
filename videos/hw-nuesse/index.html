@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/magazin.css" />
+    <style>
+      .h { text-align: center; }
+      .pose { position: absolute; filter: drop-shadow(0 26px 30px #00000030); }
+      .shadow { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(#0000002a, transparent 70%); }
+      .chip { position: absolute; left: 80px; padding: 16px 34px 20px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 44px; }
+      .call { position: absolute; padding: 14px 30px 18px; border-radius: 40px; background: #fbf8f2; border: 2px solid #1d1b1922; box-shadow: 0 14px 30px #0000001a; font-weight: 800; font-size: 40px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="102.55" data-width="1080" data-height="1920">
+      <div id="s1" class="scene">
+        <div id="h1" class="h" style="top: 470px; font-size: 100px">Nüsse für Hunde: <i>gut oder gefährlich?</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:328px;top:1378px;width:423px"></div>
+        <img id="p1" class="pose" src="assets/aussie/nu-tisch.png" style="left:288px;top:900px;width:504px" alt="" />
+        <div id="x1"></div></div>
+      </div>
+      <div id="s2" class="scene">
+        <div id="h2" class="h" style="top: 470px; font-size: 100px">Am Ende: <i>diese Nuss ist okay</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:340px;top:1378px;width:401px"></div>
+        <img id="p2" class="pose" src="assets/aussie/zeigend.png" style="left:302px;top:840px;width:477px" alt="" />
+        <div id="x2"></div></div>
+      </div>
+      <div id="s3" class="scene">
+        <div id="h3" class="h" style="top: 470px; font-size: 100px">Schick das Video <i>weiter!</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:370px;top:1378px;width:339px"></div>
+        <img id="p3" class="pose" src="assets/aussie/fig-paar-lacht.png" style="left:338px;top:780px;width:404px" alt="" />
+        <div id="x3"></div></div>
+      </div>
+      <div id="s4" class="scene">
+        <div id="h4" class="h" style="top: 470px; font-size: 100px">Nüsse sind <i>sehr fettig</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:297px;top:1378px;width:486px"></div>
+        <img id="p4" class="pose" src="assets/aussie/ch-bauchweh.png" style="left:251px;top:920px;width:578px" alt="" />
+        <div id="x4"></div></div>
+      </div>
+      <div id="s5" class="scene">
+        <div id="h5" class="h" style="top: 470px; font-size: 100px">Gefahr: <i>Verschlucken</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:323px;top:1378px;width:434px"></div>
+        <img id="p5" class="pose" src="assets/aussie/wuergt.png" style="left:282px;top:920px;width:517px" alt="" />
+        <div id="x5"></div></div>
+      </div>
+      <div id="s6" class="scene">
+        <div id="h6" class="h" style="top: 470px; font-size: 100px">Tabu: <i>Macadamia!</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:329px;top:1378px;width:423px"></div>
+        <img id="p6" class="pose" src="assets/aussie/nu-macadamia.png" style="left:288px;top:1060px;width:503px" alt="" />
+        <div id="x6"></div></div>
+      </div>
+      <div id="s7" class="scene">
+        <div id="h7" class="h" style="top: 470px; font-size: 100px">Zittern? <i>Sofort zum Tierarzt</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:330px;top:1378px;width:421px"></div>
+        <img id="p7" class="pose" src="assets/aussie/nu-zittern.png" style="left:290px;top:880px;width:501px" alt="" />
+        <div id="x7"></div></div>
+      </div>
+      <div id="s8" class="scene">
+        <div id="h8" class="h" style="top: 470px; font-size: 100px">Hast du das <i>gewusst?</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:360px;top:1378px;width:360px"></div>
+        <img id="p8" class="pose" src="assets/aussie/fig-frau-denkt.png" style="left:326px;top:780px;width:429px" alt="" />
+        <div id="x8"></div></div>
+      </div>
+      <div id="s9" class="scene">
+        <div id="h9" class="h" style="top: 470px; font-size: 100px">Gefährlich: <i>Walnüsse</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:336px;top:1378px;width:407px"></div>
+        <img id="p9" class="pose" src="assets/aussie/nu-walnuss.png" style="left:298px;top:1020px;width:485px" alt="" />
+        <div id="x9"></div></div>
+      </div>
+      <div id="s10" class="scene">
+        <div id="h10" class="h" style="top: 470px; font-size: 100px">Auch nicht: <i>Bittermandeln & Co</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:620px;top:1378px;width:280px"></div>
+        <img id="p10" class="pose" src="assets/aussie/stopp.png" style="left:594px;top:880px;width:333px" alt="" />
+        <div id="x10"></div><div class="info info0" style="left:60px;top:950px">❌ <b>Bittermandeln</b></div><div class="info info1" style="left:60px;top:1100px">❌ <b>Pekannüsse</b></div><div class="info info2" style="left:60px;top:1250px">❌ <b>Pistazien</b></div></div>
+      </div>
+      <div id="s11" class="scene">
+        <div id="h11" class="h" style="top: 470px; font-size: 100px">Nie <i>gesalzen oder schokoliert</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:377px;top:1378px;width:327px"></div>
+        <img id="p11" class="pose" src="assets/themen/warnung.png" style="left:346px;top:1040px;width:389px" alt="" />
+        <div id="x11"></div></div>
+      </div>
+      <div id="s12" class="scene">
+        <div id="h12" class="h" style="top: 470px; font-size: 100px">Okay: <i>Erdnüsse</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:590px;top:1378px;width:340px"></div>
+        <img id="p12" class="pose" src="assets/aussie/nu-erdnuss.png" style="left:558px;top:1060px;width:405px" alt="" />
+        <div id="x12"></div><div class="info info0" style="left:60px;top:1000px">✅ <b>Ungesalzen</b></div><div class="info info1" style="left:60px;top:1150px">✅ <b>Ohne Schale</b></div></div>
+      </div>
+      <div id="s13" class="scene">
+        <div id="h13" class="h" style="top: 470px; font-size: 100px">Erdnussbutter: <i>ohne Xylit!</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:287px;top:1378px;width:506px"></div>
+        <img id="p13" class="pose" src="assets/aussie/nu-erdnussbutter.png" style="left:239px;top:860px;width:602px" alt="" />
+        <div id="x13"></div></div>
+      </div>
+      <div id="s14" class="scene">
+        <div id="h14" class="h" style="top: 470px; font-size: 100px">Fazit: <i>nur als Ausnahme</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)">
+        <div class="shadow" style="left:316px;top:1378px;width:449px"></div>
+        <img id="p14" class="pose" src="assets/aussie/freudig.png" style="left:273px;top:880px;width:534px" alt="" />
+        <div id="x14"></div></div>
+      </div>
+
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="name">HundeWissenTv</div>
+      <div id="cta"><div class="ring"><img src="assets/beagle.png" alt="" /></div><div class="n">HundeWissenTv</div><div class="pill"><span>+ Folgen</span></div></div>
+      <div id="co"><div class="t1">Kommentare</div><div class="row"><div class="av"><img src="assets/beagle.png" alt="" /></div><div class="in"><span class="tz">W</span><span class="tz">u</span><span class="tz">s</span><span class="tz">s</span><span class="tz">t</span><span class="tz">e</span><span class="tz">&nbsp;</span><span class="tz">i</span><span class="tz">c</span><span class="tz">h</span><span class="tz">&nbsp;</span><span class="tz">n</span><span class="tz">i</span><span class="tz">c</span><span class="tz">h</span><span class="tz">t</span><span class="tz">!</span><span id="co-cur"></span></div></div><div class="bt"><span class="ab">Abbrechen</span><span id="co-btn">Kommentieren</span></div></div><div id="co-z"><svg viewBox="0 0 24 24" style="width:100%;height:100%;filter:drop-shadow(0 4px 6px #0006)"><path d="M4 2 L4 20 L9 15.5 L12.5 23 L15.5 21.6 L12 14.3 L19 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id="co-bn"><span>HAST DU'S GEWUSST? <b>KOMMENTIER!</b></span></div>
+      <audio id="ctasnd" src="assets/cta.wav" data-start="0" data-duration="102.55" data-track-index="5" data-volume="0.7"></audio>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="102.55" data-track-index="4"></audio>
+      <div id="teilen"><span>📤 Teile das Video mit Freunden!</span></div>
+      <div id="ls-bg"></div><div id="ls-ring"></div><div id="ls-logo"><img src="assets/beagle.png" alt="" /></div><div id="ls-txt"><div id="ls-name">HundeWissen<b>Tv</b></div><div id="ls-tag">GESUNDHEIT <i>|</i> VERHALTEN <i>|</i> ERZIEHUNG</div></div>
+      <audio id="jingle" src="assets/logo-jingle.mp3" data-start="12.92" data-duration="2.5" data-track-index="6"></audio>
+      <div id="grain"></div>
+      <div id="frame"></div>
+    </div>
+    <script>
+      const DUR = 102.55;
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script src="assets/magazin.js"></script>
+    <script>
+      kopf2();
+      scenes([["#s1", 0.0, 4.58], ["#s2", 4.58, 8.55], ["#s3", 8.55, 12.87], ["#s4", 15.79, 25.18], ["#s5", 25.18, 30.89], ["#s6", 30.89, 40.07], ["#s7", 40.07, 46.64], ["#s8", 46.64, 53.22], ["#s9", 53.22, 65.08], ["#s10", 65.08, 70.15], ["#s11", 70.15, 77.15], ["#s12", 77.15, 84.35], ["#s13", 84.35, 92.76], ["#s14", 92.76, 99.55]]);
+      tl.fromTo("#p1", { scale: 1.08 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
+      tl.fromTo("#x1 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 1.4);
+      up("#h2", 4.83, 0.6);
+      tl.fromTo("#p2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 5.08);
+      tl.fromTo("#x2 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 5.98);
+      up("#h3", 8.8, 0.6);
+      tl.fromTo("#p3", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 9.05);
+      tl.fromTo("#x3 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 9.950000000000001);
+      up("#h4", 16.04, 0.6);
+      tl.fromTo("#p4", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 16.29);
+      tl.fromTo("#x4 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 17.189999999999998);
+      up("#h5", 25.43, 0.6);
+      tl.fromTo("#p5", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 25.68);
+      tl.fromTo("#x5 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 26.58);
+      up("#h6", 31.14, 0.6);
+      tl.fromTo("#p6", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 31.39);
+      tl.fromTo("#x6 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 32.29);
+      up("#h7", 40.32, 0.6);
+      tl.fromTo("#p7", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 40.57);
+      tl.fromTo("#x7 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 41.47);
+      up("#h8", 46.89, 0.6);
+      tl.fromTo("#p8", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 47.14);
+      tl.fromTo("#x8 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 48.04);
+      up("#h9", 53.47, 0.6);
+      tl.fromTo("#p9", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 53.72);
+      tl.fromTo("#x9 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 54.62);
+      up("#h10", 65.33, 0.6);
+      tl.fromTo("#p10", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 65.58);
+      tl.fromTo("#s10 .info0", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 66.68);
+      tl.fromTo("#s10 .info1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 67.58);
+      tl.fromTo("#s10 .info2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 68.48);
+      tl.fromTo("#x10 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 66.48);
+      up("#h11", 70.4, 0.6);
+      tl.fromTo("#p11", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 70.65);
+      tl.fromTo("#x11 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 71.55000000000001);
+      up("#h12", 77.4, 0.6);
+      tl.fromTo("#p12", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 77.65);
+      tl.fromTo("#s12 .info0", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 78.75);
+      tl.fromTo("#s12 .info1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 79.65);
+      tl.fromTo("#x12 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 78.55000000000001);
+      up("#h13", 84.6, 0.6);
+      tl.fromTo("#p13", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 84.85);
+      tl.fromTo("#x13 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 85.75);
+      up("#h14", 93.01, 0.6);
+      tl.fromTo("#p14", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 93.26);
+      tl.fromTo("#x14 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 94.16000000000001);
+      logoIntro(12.87, 3.0);
+      kommentar(46.69, 17);
+      teilen(8.7);
+      schluss(99.35);
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+    </script>
+  </body>
+</html>
