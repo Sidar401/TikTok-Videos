@@ -115,8 +115,7 @@
     <script>
       kopf2();
       scenes([["#s1", 0.0, 4.77], ["#s2", 4.77, 10.28], ["#s3", 13.17, 23.49], ["#s4", 23.49, 32.57], ["#s5", 32.57, 42.61], ["#s6", 42.61, 50.05], ["#s7", 50.05, 59.57], ["#s8", 59.57, 65.81], ["#s9", 65.81, 76.45], ["#s10", 76.45, 86.73], ["#s11", 86.73, 95.14]]);
-      up("#h1", 0.25, 0.6);
-      tl.fromTo("#p1", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 0.5);
+      tl.fromTo("#p1", { scale: 1.08 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
       tl.fromTo("#x1 .x", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, stagger: 0.35, ease: "power3.out" }, 1.4);
       up("#h2", 5.02, 0.6);
       tl.fromTo("#p2", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" }, 5.27);
