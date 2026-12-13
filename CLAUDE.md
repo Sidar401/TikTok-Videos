@@ -45,3 +45,4 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Pro Monat gibt es 150 Punkte für alle Kanäle (neu am 3. jedes Monats). Darum nur ca. 1 Suche pro Woche.
 - Für Novaro: `vidiq_instagram_tiktok_outlier_search` liefert virale TikToks als Ideen.
 - Fehlen die Werkzeuge in einer Sitzung, braucht es eine neue Sitzung.
+- Virale Videos ansehen: `python3 scripts/video_ansehen.py "<link>" analyse/<name>` (TikTok/Instagram), dann `analyse/<name>/raster.jpg` ansehen. Nutzung in `.claude/skills/video-ansehen/SKILL.md`. `analyse/` nicht committen.
