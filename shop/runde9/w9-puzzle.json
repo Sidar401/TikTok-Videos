@@ -1,0 +1,45 @@
+{
+ "name": "shop-w9-puzzle",
+ "produkt": {
+  "bild": "shop/produkte/puzzle/rosa-zu.png",
+  "preis": "",
+  "sterne": "4,4",
+  "verkauft": "1.335× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 3.7,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.26,
+   "bg": "hell",
+   "titel": "*Schlauer*|als gedacht",
+   "hund": "puzzle-ratlos"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.44,
+   "bg": "hell",
+   "titel": "Einfach|*zuschauen*",
+   "hund": "puzzle-stolz"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.72,
+   "bg": "hell",
+   "titel": "*Jedes*|Leckerli",
+   "hund": "puzzle-nase"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.48,
+   "bg": "hell",
+   "titel": "Unter|*20 Euro*",
+   "hund": "puzzle-satt"
+  }
+ ],
+ "stimme": true
+}

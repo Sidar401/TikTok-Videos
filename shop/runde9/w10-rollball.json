@@ -1,0 +1,45 @@
+{
+ "name": "shop-w10-rollball",
+ "produkt": {
+  "bild": "shop/produkte/rollball/vorne.png",
+  "preis": "",
+  "sterne": "4,0",
+  "verkauft": "12.800× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4.14,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 4.38,
+   "bg": "hell",
+   "titel": "Noch|*11 Tage*",
+   "hund": "geschenk"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.8,
+   "bg": "hell",
+   "titel": "Rollt|*von allein*",
+   "hund": "ball-stupsen"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.2,
+   "bg": "hell",
+   "titel": "*Zwitschert*",
+   "hund": "ball-jagen"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.56,
+   "bg": "hell",
+   "titel": "Unter|*20 Euro*",
+   "hund": "welpe-ball"
+  }
+ ],
+ "stimme": true
+}

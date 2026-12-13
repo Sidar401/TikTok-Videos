@@ -1,0 +1,15 @@
+{
+ "gehoert": "Drei Gründe, warum dein Hund im Winter leuchten sollte. Erstens: Autofahrer sehen ihn früh. Zweitens: Es leuchtet in Rot, Grün oder Blau. Drittens: 20 Stunden Licht. Tipp unten links auf den Button „Christbaummodus an“.",
+ "abweichungen": [
+  [
+   "replace",
+   "zwanzig",
+   "20"
+  ],
+  [
+   "replace",
+   "christbaum modus",
+   "christbaummodus"
+  ]
+ ]
+}

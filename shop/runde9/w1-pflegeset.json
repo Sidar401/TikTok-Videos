@@ -1,0 +1,45 @@
+{
+ "name": "shop-w1-pflegeset",
+ "produkt": {
+  "bild": "shop/produkte/pflegeset/geraet.png",
+  "preis": "",
+  "sterne": "4,8",
+  "verkauft": "7.488× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4.78,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.54,
+   "bg": "hell",
+   "titel": "*Stopp*|im Bad!",
+   "hund": "pflegeset-haare"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.72,
+   "bg": "hell",
+   "titel": "Fell|*überall*",
+   "hund": "haare-sofa"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.52,
+   "bg": "hell",
+   "titel": "Jedes Haar|*weg*",
+   "hund": "pflegeset-liegt"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.96,
+   "bg": "hell",
+   "titel": "*Alles*|dabei",
+   "hund": "krallen-pfote"
+  }
+ ],
+ "stimme": true
+}
