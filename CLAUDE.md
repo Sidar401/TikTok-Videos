@@ -133,6 +133,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 
 ## Regeln vom Nutzer
 - **Stimme 15 % schneller (Nutzer 13.12.):** stimme.py macht automatisch atempo 1.15 (≈ 180 Wörter/Min).
+- **Einzel-Videos (Nutzer 13.12.):** wenn nur 1 Teil → kein „Teil x von y“ (plan teil=None, Cover ohne Badge).
 - **Nutzer 13.12.: Antworten KURZ halten – nicht so viel schreiben.**
 - **TikTok-Zahlen 13.12.:** Ø Wiedergabe ~5 s, die meisten weg bei 0:01. Grund: erstes Bild war leer (Text/Bild faden erst ein).
   Ab jetzt: Szene 1 sofort komplett sichtbar (bau_einfach.py), starker Hook-Satz.
