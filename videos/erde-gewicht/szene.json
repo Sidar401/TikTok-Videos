@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 44,
+ "hook": "Die Erde wiegt<br /><span class=\"y\">6 QUADRILLIONEN Kilo!</span>",
+ "hook_end": 3.0,
+ "karte": [6.2, 4.6],
+ "kommentar": [[40.4, 3.6, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
