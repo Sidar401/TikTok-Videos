@@ -11,6 +11,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - CDNs (jsdelivr, unpkg) sind gesperrt: Libraries lokal einbinden (GSAP liegt in `node_modules/gsap`).
 - Fertige MP4s in `renders/` committen, damit sie auf dem iPad abrufbar sind.
 
+- **Virale Videos ansehen** (TikTok-Link oder Datei): Skill `/video-ansehen` → `scripts/video_ansehen.py`. YouTube-Links gehen in der Cloud nicht (Bildschirm-Aufnahme schicken lassen).
+
 ## Kanäle des Nutzers (TikTok)
 1. **HundeWissenTv** (@hundewissentv): Hunde-Wissen als Slideshow-Bilder (macht der Nutzer selbst).
 2. **HundeWissenTv 2.0**: ab Nov. 2026 **reiner TikTok-Shop-Kanal** (nur Hundesachen) → Skill `/shop-video`.
