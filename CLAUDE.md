@@ -132,6 +132,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Freigegebenes Muster (Nutzer: „super“, 31.10.): `shop/spielball/` – 4 Videos, Links in `shop/spielball/videos.md`.
 
 ## Regeln vom Nutzer
+- **Stimme 15 % schneller (Nutzer 13.12.):** stimme.py macht automatisch atempo 1.15 (≈ 180 Wörter/Min).
 - **Nutzer 13.12.: Antworten KURZ halten – nicht so viel schreiben.**
 - **TikTok-Zahlen 13.12.:** Ø Wiedergabe ~5 s, die meisten weg bei 0:01. Grund: erstes Bild war leer (Text/Bild faden erst ein).
   Ab jetzt: Szene 1 sofort komplett sichtbar (bau_einfach.py), starker Hook-Satz.

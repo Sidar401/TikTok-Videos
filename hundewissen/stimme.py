@@ -37,3 +37,15 @@ diff = [(op, " ".join(a[i1:i2]), " ".join(b[j1:j2])) for op, i1, i2, j1, j2 in d
 json.dump({"gehoert": heard, "abweichungen": diff}, open(proj / "kontrolle.json", "w"), ensure_ascii=False, indent=1)
 print("Gehört:", heard)
 print("Abweichungen:", diff if diff else "keine")
+
+# Nutzer 13.12.: Stimme 15 % schneller (Tonhöhe bleibt gleich). Zeitmarken werden mit umgerechnet.
+TEMPO = 1.15
+import subprocess
+mp3p = proj / "assets" / "voice-orig.mp3"; tmp = proj / "assets" / "voice-tmp.mp3"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3p), "-filter:a", f"atempo={TEMPO}", "-b:a", "192k", str(tmp)], check=True)
+tmp.replace(mp3p)
+al = json.load(open(proj / "alignment.json"))
+for k in ("character_start_times_seconds", "character_end_times_seconds"):
+    al["alignment"][k] = [round(t / TEMPO, 3) for t in al["alignment"][k]]
+json.dump(al, open(proj / "alignment.json", "w"), ensure_ascii=False)
+print(f"Tempo x{TEMPO} angewendet")
