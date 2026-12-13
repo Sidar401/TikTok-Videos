@@ -131,6 +131,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Ziel: ab ca. Mitte Nov. 2026 **ca. 5 Videos pro Tag**.
 - Freigegebenes Muster (Nutzer: „super“, 31.10.): `shop/spielball/` – 4 Videos, Links in `shop/spielball/videos.md`.
 
+- **Virale Videos ansehen (13.12.):** `python3 scripts/video_ansehen.py "<link oder datei>" analyse/<name>` → `raster.jpg` lesen (Skill `video-ansehen`). YouTube geht in der Cloud nicht. `analyse/` nicht committen.
+
 ## Regeln vom Nutzer
 - **Stimme 15 % schneller (Nutzer 13.12.):** stimme.py macht automatisch atempo 1.15 (≈ 180 Wörter/Min).
 - **Einzel-Videos (Nutzer 13.12.):** wenn nur 1 Teil → kein „Teil x von y“ (plan teil=None, Cover ohne Badge).
