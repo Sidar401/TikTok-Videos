@@ -50,3 +50,5 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **Stimme immer ElevenLabs „Liam“** (`TX3LPaxmHKxFdv7VOQHJ`, Modell `eleven_v4`), Englisch.
 - Länge **1:00–1:10**. Erster Satz beginnt mit „You're fucking drunk …“. **Untertitel immer** (ein großes Wort, gelb/weiß).
 - Rendern dauert lange (ca. 4 s pro Bild bei 432×768, 24 fps) → im Hintergrund laufen lassen.
+- **Zu jedem Video immer eine kurze TikTok-Beschreibung (Englisch) + Hashtags** mitliefern → `videos/<name>/beschreibung.txt`.
+- Profilbild: `renders/profilbild-gary.png` (`python3 szene.py --avatar --big`).

@@ -1103,8 +1103,9 @@ if "--avatar" in sys.argv:
     for c in CHARS:
         c.reset()
     night()
-    sc.render.resolution_x, sc.render.resolution_y = 512, 512
-    sc.cycles.samples = 24
+    big = "--big" in sys.argv
+    sc.render.resolution_x = sc.render.resolution_y = 1080 if big else 512
+    sc.cycles.samples = 64 if big else 24
     bpy.ops.mesh.primitive_plane_add(location=(50.0, 3.0, 1.5), rotation=(R(90), 0, 0))
     bg = bpy.context.object
     bg.scale = (6, 6, 1)
@@ -1114,7 +1115,7 @@ if "--avatar" in sys.argv:
     bpy.context.object.data.size = 3
     GARY.pose(loc=(50.0, 0.0, 0.0), face=0, mouth="open", eye=1.05, brows=-4, arms=((10, 25), (10, 25)), htilt=6)
     cam((50.0, -3.2, 1.85), (50.0, 0.0, 1.62), 85)
-    sc.render.filepath = "assets/avatar.png"
+    sc.render.filepath = "../../renders/profilbild-gary.png" if big else "assets/avatar.png"
     bpy.ops.render.render(write_still=True)
     sys.exit(0)
 
