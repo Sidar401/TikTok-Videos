@@ -9,7 +9,7 @@ import sys
 import bpy
 
 FPS = 24
-DAUER = 40.5
+DAUER = 67.5
 args = [a for a in sys.argv[1:]]
 out = args[0]
 stills = []
@@ -95,6 +95,11 @@ mat("smoke", (0.75, 0.75, 0.78), rough=0.9, alpha=0.55)
 mat("menu", (0.1, 0.1, 0.1), rough=0.8)
 mat("menuTxt", (1.0, 0.9, 0.3), emit=3.0)
 mat("qmark", (1.0, 0.85, 0.1), emit=2.0)
+mat("shopWin", (0.07, 0.08, 0.12), rough=0.15, emit=0.0001)
+mat("catfur", (0.22, 0.22, 0.25), 0.8)
+mat("catw", (0.92, 0.92, 0.9), 0.8)
+mat("cateye", (0.45, 0.95, 0.2), 0.2, emit=0.6)
+mat("pink", (1.0, 0.5, 0.6), 0.5)
 for m in (M("smoke"),):
     m.blend_method = "BLEND" if hasattr(m, "blend_method") else None
 
@@ -371,7 +376,12 @@ obj(cube, "signBg", (-0.3, -0.12, 3.35), (2.1, 0.1, 0.42), smooth=False, bevel=0
 text("KEBAB", "signTxt", (-0.3, -0.24, 3.33), 0.62, extrude=0.04)
 # Fenster oben + Tür
 for x in (-2.0, -0.3, 1.4):
-    obj(cube, "winOff", (x, -0.02, 4.3), (0.45, 0.03, 0.4), smooth=False)
+    obj(cube, "shopWin", (x, -0.02, 4.3), (0.45, 0.03, 0.4), smooth=False)
+obj(cube, "pipe", (-2.0, -0.15, 3.86), (0.55, 0.15, 0.03), smooth=False)   # Fensterbank
+obj(cube, "pipe", (-3.35, -0.3, 3.5), (0.22, 0.22, 0.03), smooth=False)    # Katzen-Sims
+# Balkon Nachbar
+obj(cube, "walk", (5.6, -0.45, 3.0), (0.7, 0.45, 0.05), smooth=False)
+obj(cube, "pole", (5.6, -0.88, 3.3), (0.7, 0.02, 0.3), smooth=False)
 obj(cube, "door", (2.4, -0.03, 1.1), (0.45, 0.04, 1.1), smooth=False, bevel=0.02)
 # Fallrohr links
 obj(cyl, "pipe", (-3.35, -0.12, 2.7), (0.07, 0.07, 2.7))
@@ -518,6 +528,61 @@ for i in range(10):
     QUEUE.append(Char(f"q{i}", SKINS[i % 5], f"q{i}_shirt", "pantsG" if i % 2 else "navy",
                       hair="short" if i % 3 else "none", hair_m=f"q{i}_hair", scale=0.92 + 0.1 * hsh(i, 3)))
 
+COPS2 = [Char(f"cop{i}", SKINS[(i + 1) % 5], "navy", "navy", cop=True, mustache=i % 2 == 0, scale=0.95 + 0.08 * hsh(i, 5))
+         for i in range(4)]
+PHONES = [obj(cube, "black", (0, -0.05, 0.05), (0.035, 0.03, 0.1), parent=QUEUE[2].hands[1]),
+          obj(cube, "black", (0, -0.05, 0.05), (0.04, 0.035, 0.11), parent=COP.hands[1])]
+PARTY = []
+for i, pos in enumerate([(-1.5, -0.5, 3.2), (1.8, 0.8, 3.2), (0.2, -2.0, 2.8)]):
+    bpy.ops.object.light_add(type="POINT", location=kp(*pos))
+    L = bpy.context.object
+    L.data.energy = 0
+    L.data.shadow_soft_size = 0.6
+    PARTY.append(L)
+PCOL = [(1.0, 0.1, 0.6), (0.1, 0.6, 1.0), (0.3, 1.0, 0.2), (1.0, 0.8, 0.1), (0.6, 0.2, 1.0)]
+
+
+class Cat:
+    def __init__(self):
+        self.objs = []
+        a = self.objs.append
+        self.root = empty("cat")
+        r = self.root
+        a(obj(sph, "catfur", (0, 0.03, 0.17), (0.15, 0.16, 0.19), parent=r))
+        a(obj(sph, "catw", (0, -0.08, 0.17), (0.09, 0.06, 0.12), parent=r))
+        for sx in (-1, 1):
+            a(obj(sph, "catw", (0.06 * sx, -0.1, 0.03), (0.045, 0.06, 0.035), parent=r))
+        self.head = empty("cathead", (0, -0.02, 0.4), r)
+        h = self.head
+        a(obj(sph, "catfur", (0, 0, 0), (0.15, 0.13, 0.13), parent=h))
+        a(obj(sph, "catw", (0, -0.11, -0.04), (0.06, 0.035, 0.04), parent=h))
+        a(obj(sph, "pink", (0, -0.14, -0.015), (0.015, 0.01, 0.012), parent=h))
+        for sx in (-1, 1):
+            a(obj(cone, "catfur", (0.085 * sx, 0, 0.11), (0.055, 0.035, 0.08), (0, R(15 * sx), 0), parent=h))
+        self.eyes = [obj(sph, "cateye", (0.055 * sx, -0.115, 0.025), (0.035, 0.02, 0.032), parent=h) for sx in (-1, 1)]
+        self.pup = [obj(sph, "black", (0.055 * sx, -0.13, 0.025), (0.008, 0.01, 0.026), parent=h) for sx in (-1, 1)]
+        for o in self.eyes + self.pup:
+            a(o)
+        self.tail = empty("cattail", (0, 0.17, 0.06), r)
+        a(obj(cyl, "catfur", (0, 0.0, 0.17), (0.028, 0.028, 0.18), parent=self.tail))
+        self.pose(visible=False)
+
+    def pose(self, loc=(0, 0, -50), face=0.0, squint=1.0, tail=0.0, nod=0.0, visible=True, scale=1.3):
+        self.root.location = loc
+        self.root.rotation_euler = (0, 0, face)
+        self.root.scale = (scale,) * 3
+        self.head.rotation_euler = (R(nod), 0, 0)
+        for e in self.eyes:
+            e.scale = (0.035, 0.02, 0.032 * squint)
+        for pu in self.pup:
+            pu.scale = (0.008, 0.01, 0.026 * squint)
+        self.tail.rotation_euler = (R(35), R(tail), 0)
+        for o in self.objs:
+            o.hide_render = not visible
+
+
+CAT = Cat()
+
 # ---------------------------------------------------------------- Kamera
 bpy.ops.object.camera_add()
 CAM = bpy.context.object
@@ -564,6 +629,31 @@ def morning():
     M("signTxt").node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 1.5
     moon.hide_render = True
     inside_light.hide_render = False
+
+
+def party(t, on):
+    KL.data.energy = 70 if on else 380
+    KF.data.energy = 30 if on else 110
+    for i, L in enumerate(PARTY):
+        L.data.energy = 450 if on else 0
+        L.data.color = PCOL[int(hsh(math.floor(t * 3.3), i) * len(PCOL))]
+
+
+def shop_party(t, on):
+    b = M("shopWin").node_tree.nodes["Principled BSDF"]
+    c = PCOL[int(hsh(math.floor(t * 3.3), 9) * len(PCOL))]
+    b.inputs["Emission Color"].default_value = (*c, 1)
+    b.inputs["Emission Strength"].default_value = 6.0 if on else 0.0001
+
+
+def dance(c, t, ph=0.0, hat=None, **kw):
+    b = t * 2.2 + ph
+    up = math.sin(b * math.pi)
+    c.pose(loc=kw.pop("loc"), face=kw.pop("face", 0), tilt=R(8 * up), lean=5,
+           arms=((150 + 20 * up, 25), (150 - 20 * up, 25)) if int(b) % 2 == 0 else ((60 + 40 * up, 60), (60 - 40 * up, 60)),
+           legs=(20 * max(0, up), 20 * max(0, -up)), mouth=kw.pop("mouth", "wide"), eye=kw.pop("eye", 0.7),
+           brows=-5, nod=10 * up, htilt=10 * up, hat=hat, **kw)
+    c.root.location.z += 0.08 * abs(up)
 
 
 def kitchen(day=False):
@@ -645,8 +735,8 @@ def s3(t, T):  # Wait. smell from chimney
 def s4(t, T):  # climb drainpipe like a ninja
     night()
     smoke(T, CHIMNEY_TOP)
-    p = ease(t / 2.2)
-    z = lerp(0.1, 4.15, p)
+    p = ease(t / 2.8)
+    z = lerp(0.1, 1.2, p)
     c = math.sin(t * 9)
     GARY.pose(loc=(-3.35, -0.42, z), face=R(180), lean=8, nod=-30,
               arms=((150 + c * 25, 18), (150 - c * 25, 18)), legs=(35 - c * 30, 35 + c * 30), mouth="line", brows=-14,
@@ -675,7 +765,7 @@ def s5(t, T):  # jump into chimney
 def s6(t, T):  # land right on the grill
     kitchen()
     flames(T, False)
-    land = 0.85
+    land = 1.05
     if t < land:
         z = lerp(4.8, 0.95, (t / land) ** 2)
         GARY.pose(loc=kp(0, 2.45, z), face=0, sit=True, legs=(90, 90), hip_z=0.15, arms=((160, 25), (160, 25)),
@@ -835,6 +925,8 @@ def s16(t, T):  # owner hires you both
     GARY.pose(loc=kp(-0.1, 0.2, 0), face=R(90), arms=((10, 8), (70 - shake, -10)), mouth="wide", eye=0.9, brows=-3,
               hat=True)
     COP.pose(loc=kp(-0.8, 0.9, 0), face=R(30), arms=((150, 20), (10, 8)), mouth="wide", eye=0.9, brows=-3, hat=True)
+    for i, c in enumerate(COPS2[:2]):
+        c.pose(loc=kp(1.7 + i * 0.6, 1.6 - i * 0.2, 0), face=R(-20), arms=((10, 8), (150, 20)), mouth="wide", eye=0.85)
     cam(kp(0.1, -3.4, 1.6), kp(0.0, 0.5, 1.4), 32, t=t)
 
 
@@ -854,11 +946,132 @@ def s17(t, T):  # still don't know where you live
     cam((1.2, -7.0 + t * 0.3, 1.6), (1.0, -2.3, 1.55), 32, t=t)
 
 
+CAT_SIT = (-3.35, -0.3, 3.53)
+GARY_BLOCK = (-3.35, -0.42, 1.2)
+
+
+def c1(t, T):  # Halfway up, a cat blocks the pipe
+    night()
+    bump = clamp((t - 0.35) / 0.25)
+    GARY.pose(loc=(GARY_BLOCK[0], GARY_BLOCK[1], 1.2 + 0.12 * math.sin(math.pi * bump)), face=R(lerp(180, 130, ease((t - 0.8) / 0.4))),
+              nod=lerp(-30, -45, ease((t - 0.8) / 0.4)), arms=((150, 18), (150, 18)), legs=(35, 35), mouth="o" if t > 0.6 else "line",
+              brows=lerp(-14, 12, ease((t - 0.6) / 0.3)), eye=1.15 if t > 0.6 else 0.9, squash=1 - 0.1 * math.sin(math.pi * bump))
+    CAT.pose(loc=CAT_SIT, face=R(30), tail=bob(t, 0.8, 30), nod=20)
+    cam((-6.2, -3.8, 2.7), (-3.35, -0.4, 3.0), 30, t=t)
+
+
+def c2(t, T):  # You stare at the cat. The cat stares at you.
+    night()
+    GARY.pose(loc=GARY_BLOCK, face=R(50), nod=-35, arms=((150, 18), (25, 12)), legs=(35, 35), mouth="line",
+              brows=-18, eye=lerp(1.0, 0.38, ease((t - 0.3) / 0.6)), look=(0, 0.6))
+    CAT.pose(loc=CAT_SIT, face=R(50), squint=lerp(1.0, 0.3, ease((t - 1.8) / 0.6)), tail=bob(t, 0.6, 25), nod=25)
+    if t < 1.55:
+        cam((-1.9, -2.3, 2.9), (-3.35, -0.42, 2.95), 38, t=t)
+    else:
+        cam((-2.55, -1.35, 3.8), (-3.35, -0.3, 4.05), 55, t=t)
+
+
+def c3(t, T):  # The cat moves. Respect.
+    night()
+    j = ease(t / 0.45)
+    cx = lerp(CAT_SIT[0], -2.0, j)
+    cz = lerp(CAT_SIT[2], 3.89, j) + math.sin(math.pi * j) * 0.4
+    CAT.pose(loc=(cx, lerp(CAT_SIT[1], -0.15, j), cz), face=R(lerp(50, -20, j)), tail=bob(t, 0.6, 25), nod=10)
+    p = ease((t - 0.5) / 1.6)
+    z = lerp(1.2, 4.15, p)
+    c = math.sin(t * 9) * (1 if p < 1 else 0)
+    resp = ease((t - 1.3) / 0.3)
+    GARY.pose(loc=(-3.35, -0.42, z), face=R(lerp(180, 140, resp)), lean=8, nod=lerp(-30, 15, resp),
+              arms=((150 + c * 25, 18), (150 - c * 25, 18)), legs=(35 - c * 30, 35 + c * 30), mouth="line", brows=-6,
+              eye=0.8, turn=0)
+    cam((-6.4, -4.4, z + 0.8), (-3.0, -0.3, z + 1.0), 30, t=t)
+
+
+def k_squad(t, T):  # He calls his whole squad
+    kitchen()
+    PHONES[1].hide_render = False
+    COP.pose(loc=kp(2.4, 0.5, 0), face=R(-25), arms=((10, 8), (150, -45)), mouth=talk(t), brows=-14, eye=1.0, hat=True,
+             htilt=-10, look=(0.4, 0))
+    GARY.pose(loc=kp(1.4, 0.9, 0), face=R(40), arms=((10, 8), (10, 8)), mouth="wide", eye=0.75, brows=-6, hat=True,
+              look=(0.8, 0))
+    cam(kp(2.0, -1.9, 1.75), kp(2.25, 0.5, 1.6), 40, t=t)
+
+
+SQUAD_POS = [(-1.4, 0.0), (-0.4, 1.0), (0.7, -0.5), (1.6, 0.9)]
+
+
+def k_drop(t, T):  # Four more cops slide down the chimney
+    kitchen()
+    for i, c in enumerate(COPS2):
+        t0 = 0.25 + i * 0.4
+        k = t - t0
+        x, y = SQUAD_POS[i]
+        if k < 0:
+            continue
+        if k < 0.45:
+            c.pose(loc=kp(x, y, lerp(5.5, 0, (k / 0.45) ** 2)), face=R(-10 + 20 * i), arms=((170, 20), (170, 20)),
+                   mouth="o", eye=1.2, brows=10)
+        else:
+            q = k - 0.45
+            sq = 1 - 0.3 * math.exp(-q * 9) * math.cos(q * 25)
+            c.pose(loc=kp(x, y, 0), face=R(-10 + 20 * i), squash=sq, arms=((40, 40), (40, 40)), mouth="wide", eye=1.0,
+                   brows=-4, look=(0, 0))
+    COP.pose(loc=kp(3.2, 1.3, 0), face=R(-40), arms=((150, 20), (10, 8)), mouth="wide", eye=1.0, hat=True)
+    GARY.pose(loc=kp(2.6, 2.0, 0), face=R(-30), arms=((10, 8), (10, 8)), mouth="o", eye=1.2, brows=14, hat=True)
+    cam(kp(0.4, -5.6, 2.6), kp(0.6, 0.6, 1.2), 27, shake=0.12 if any(0.45 < t - (0.25 + i * 0.4) < 0.6 for i in range(4)) else 0, t=t)
+
+
+def k_party(t, T, cam_on=True):
+    kitchen()
+    party(T, True)
+    for i, c in enumerate(COPS2):
+        x, y = SQUAD_POS[i]
+        dance(c, t, ph=i * 0.5, loc=kp(x, y, 0), face=R(-10 + 15 * i))
+    dance(GARY, t, ph=0.3, loc=kp(0.3, -0.5, 0), hat=True, face=0, eye=0.55)
+    dance(COP, t, ph=1.1, loc=kp(2.2, 0.2, 0), hat=True, face=R(-20))
+    if cam_on:
+        cam(kp(0.3 + bob(t, 0.25, 0.6), -5.0, 2.1), kp(0.3, 0.2, 1.2), 26, shake=0.06, t=t)
+
+
+def n_call(t, T):  # The neighbors call the police
+    night()
+    shop_party(T, True)
+    PHONES[0].hide_render = False
+    QUEUE[2].pose(loc=(5.6, -0.45, 3.05), face=R(-30), arms=((10, 8), (150, -45)), mouth=talk(t, 11), brows=-20, eye=1.1,
+                  look=(-0.6, 0), lean=-5)
+    cam((3.0, -7.8, 3.3), (4.0, -0.4, 3.7), 32, t=t)
+
+
+def k_already(t, T):  # The police are already here
+    k_party(t + 3.0, T, cam_on=False)
+    PHONES[1].hide_render = False
+    shrug = ease((t - 0.9) / 0.3)
+    COP.pose(loc=kp(1.4, -1.6, 0), face=R(-10), arms=((lerp(10, 40, shrug), lerp(8, 55, shrug)), (150, -45) if t < 0.9 else
+             (40, 55)), mouth=talk(t) if t < 0.9 else "wide", brows=lerp(-6, 16, shrug), eye=0.8, hat=True, htilt=10 * shrug)
+    if t > 0.9:
+        PHONES[1].hide_render = True
+    cam(kp(1.75, -3.6, 1.75), kp(1.4, -1.6, 1.6), 42, t=t)
+
+
+def k_sleep(t, T):  # Five cops are asleep on the floor
+    kitchen(day=True)
+    for i, c in enumerate(COPS2 + [COP]):
+        x, y = (SQUAD_POS + [(2.2, 0.0)])[i]
+        br = bob(t + i * 0.7, 0.35, 1)
+        c.pose(loc=kp(x, y, 0.22), face=R(20 + 70 * i), tilt=R(90 if i % 2 else -90), eye=0.08, mouth="o",
+               arms=((10, 50), (10, 50)), legs=(10, -10), hat=c is COP, squash=1 + 0.03 * br)
+    GARY.pose(loc=kp(0, 1.75, 0), hip_z=0.2, legs=(90, 90), nod=25, eye=0.08, mouth="o", hat=True, arms=((10, 20), (10, 20)),
+              lean=-10)
+    cam(kp(0.6, -4.8 + t * 0.2, 4.6), kp(0.3, 0.5, 0.3), 26, t=t)
+
+
 QM = text("?", "qmark", (0, 0, -50), 0.8, extrude=0.08)
 QM.hide_render = True
 
-SHOTS = [(0.0, s1), (3.5, s2), (5.6, s3), (8.85, s4), (11.25, s5), (13.1, s6), (14.8, s7), (16.45, s8), (17.95, s9),
-         (21.55, s10), (23.9, s11), (25.4, s12), (28.2, s13), (30.6, s14), (32.75, s15), (35.75, s16), (37.3, s17)]
+SHOTS = [(0.0, s1), (4.2, s2), (6.7, s3), (10.2, s4), (13.25, c1), (15.85, c2), (19.0, c3), (21.6, s5), (23.6, s6),
+         (25.35, s7), (27.3, s8), (29.0, s9), (32.5, s10), (35.55, s11), (37.2, s12), (40.2, k_squad), (42.2, k_drop),
+         (44.65, k_party), (46.8, n_call), (48.65, k_already), (50.65, s13), (53.35, k_sleep), (55.8, s14), (58.5, s15),
+         (61.8, s16), (63.85, s17)]
 
 
 def roll(up):
@@ -874,6 +1087,11 @@ def frame_at(T):
     no_smoke()
     flames(T, False)
     QM.hide_render = True
+    CAT.pose(visible=False)
+    for ph in PHONES:
+        ph.hide_render = True
+    party(T, False)
+    shop_party(T, False)
     door_h.rotation_euler = (0, 0, 0)
     roll(0)
     idx = max(i for i, (s, _) in enumerate(SHOTS) if s <= T + 1e-6)

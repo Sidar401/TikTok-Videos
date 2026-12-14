@@ -1,11 +1,11 @@
 """Baut index.html: 3D-Film (assets/scene.mp4) + Stimme + Musik + Wort-Untertitel + Zähler + Folgen-Knopf."""
 import json
 
-DUR = 40.5
+DUR = 67.5
 words = json.load(open("words.json"))
 
 # Zahlen als Ziffern zeigen
-MERGE = {("THREE", "AM"): "3 AM", ("THREE", "HUNDRED", "TWELVE"): "312", ("FIFTY",): "50"}
+MERGE = {("THREE", "AM"): "3 AM", ("THREE", "HUNDRED", "TWELVE"): "312", ("FIFTY",): "50", ("FOUR",): "4", ("FIVE",): "5", ("FUCKING",): "F*CKING", ("FUCK",): "F*CK"}
 caps, i = [], 0
 while i < len(words):
     hit = None
@@ -22,7 +22,7 @@ while i < len(words):
         i += 1
 
 WHITE = {"YOU'RE", "IT'S", "AND", "BUT", "THE", "IS", "SO", "YOU", "UP", "A", "INTO", "ON", "IN", "HE", "HIM", "OF",
-         "OUT", "JUST", "NOW", "HE'S", "YOUR", "ARE", "WHAT", "DON'T", "WHERE", "STILL", "LIKE", "RIGHT", "AT", "TO"}
+         "OUT", "JUST", "NOW", "HE'S", "YOUR", "ARE", "WHAT", "DON'T", "WHERE", "STILL", "F*CKING", "F*CK", "ALL", "ARE", "IT'S", "LIKE", "RIGHT", "AT", "TO"}
 
 cap_html, cap_js = [], []
 for n, c in enumerate(caps):
@@ -61,7 +61,7 @@ html = f"""<!doctype html>
       #meter .num {{ position: absolute; left: 0; width: 700px; top: 105px; text-align: center;
                      font-family: "Archivo Black", sans-serif; font-size: 170px; color: #ff3b30;
                      text-shadow: 0 0 30px rgba(255,59,48,0.6); }}
-      #follow {{ position: absolute; left: 430px; top: 520px; width: 220px; height: 260px; z-index: 18; }}
+      #follow {{ position: absolute; left: 430px; top: 300px; width: 220px; height: 260px; z-index: 18; }}
       #follow .av {{ position: absolute; left: 0; top: 0; width: 220px; height: 220px; border-radius: 50%;
                      border: 8px solid #fff; background: #f5d33a; overflow: hidden; }}
       #follow .av img {{ width: 100%; height: 100%; object-fit: cover; }}
@@ -76,10 +76,10 @@ html = f"""<!doctype html>
       <video id="film" class="clip" src="assets/scene.mp4" data-start="0" data-duration="{DUR}" data-track-index="0" muted playsinline></video>
       <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-track-index="1" data-volume="1"></audio>
       <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="{DUR}" data-track-index="2" data-volume="0.13" data-fade-out="1"></audio>
-      <div id="meter" class="clip" data-start="32.9" data-duration="2.85" data-track-index="3">
+      <div id="meter" class="clip" data-start="58.9" data-duration="2.85" data-track-index="3">
         <div class="box"><div class="lab">KEBABS SOLD</div><div class="lab2">TODAY</div><div class="num" id="num">0</div></div>
       </div>
-      <div id="follow" class="clip" data-start="38.3" data-duration="2.2" data-track-index="4">
+      <div id="follow" class="clip" data-start="65.8" data-duration="1.7" data-track-index="4">
         <div class="inner">
           <div class="av"><img src="assets/avatar.png" alt="" /></div>
           <div class="badge plus">+</div>
@@ -93,14 +93,14 @@ html = f"""<!doctype html>
     <script>
       const tl = gsap.timeline({{ paused: true }});
 {chr(10).join('      ' + j for j in cap_js)}
-      tl.fromTo("#meter .box", {{scale: 0.4, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)"}}, 32.9);
+      tl.fromTo("#meter .box", {{scale: 0.4, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)"}}, 58.9);
       const cnt = {{ v: 0 }};
       tl.to(cnt, {{ v: 312, duration: 2.3, ease: "power2.in", onUpdate: () => {{
         document.getElementById("num").textContent = Math.round(cnt.v);
-      }} }}, 33.1);
-      tl.fromTo("#follow .inner", {{scale: 0, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)"}}, 38.3);
-      tl.to("#follow .plus", {{opacity: 0, duration: 0.1}}, 39.3);
-      tl.fromTo("#follow .ok", {{opacity: 0, scale: 0.4}}, {{opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)"}}, 39.3);
+      }} }}, 59.1);
+      tl.fromTo("#follow .inner", {{scale: 0, opacity: 0}}, {{scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)"}}, 65.8);
+      tl.to("#follow .plus", {{opacity: 0, duration: 0.1}}, 66.6);
+      tl.fromTo("#follow .ok", {{opacity: 0, scale: 0.4}}, {{opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)"}}, 66.6);
       window.__timelines = window.__timelines || {{}};
       window.__timelines["main"] = tl;
     </script>

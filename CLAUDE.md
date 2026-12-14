@@ -44,3 +44,9 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 ## Regeln vom Nutzer
 - Alles auf Deutsch, Antworten sehr kurz und iPad-tauglich, ohne Fachwörter
 - Higgsfield nur für Kanal 2 (siehe oben), sonst nicht (kostet Credits)
+
+## Kanal 4 (Probe, Englisch): 3D-Drunk-Stories
+- Format wie @decoded.universe, aber eigene Figur „Gary“ und eigene Geschichten (keine 1:1-Kopie). Muster: `videos/drunk-kebab/` (Blender `szene.py` → Frames, HyperFrames `build.py` für Untertitel/Zähler/Folgen-Knopf).
+- **Stimme immer ElevenLabs „Liam“** (`TX3LPaxmHKxFdv7VOQHJ`, Modell `eleven_v4`), Englisch.
+- Länge **1:00–1:10**. Erster Satz beginnt mit „You're fucking drunk …“. **Untertitel immer** (ein großes Wort, gelb/weiß).
+- Rendern dauert lange (ca. 4 s pro Bild bei 432×768, 24 fps) → im Hintergrund laufen lassen.
