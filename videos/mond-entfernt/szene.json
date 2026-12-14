@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 48.8,
+ "hook": "Der Mond entfernt sich<br /><span class=\"y\">3,8 Zentimeter pro Jahr!</span>",
+ "hook_end": 4.0,
+ "karte": [6.9, 4.6],
+ "kommentar": [[45.2, 3.6, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

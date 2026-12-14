@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 45.9,
+ "hook": "Die ISS fliegt mit<br /><span class=\"y\">28.000 km/h!</span>",
+ "hook_end": 4.5,
+ "karte": [7.5, 4.6],
+ "kommentar": [[42.0, 3.9, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
