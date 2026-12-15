@@ -6,6 +6,7 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 - Schnellfresser Teil 1–3, Napf umwerfen Teil 1–2, Emotionen Teil 1–2 (renders/ + renders/thumbnails/).
 
 ## Offen
+- 15.12.: Schmerzen + Magendrehung fertig, Cover v1–v3 – Nutzer wählt. OFFEN: Würmer (Code 3 in 19-21-prompts / Chat 15.12., Bild hat nicht geklappt).
 - 14.12.: Gelenke + Kratzen fertig, Cover gewählt (Gelenke v3, Kratzen v2). OFFEN: Magendrehung (Code 3 hat bei ChatGPT nicht geklappt, Code in themen/17-19-prompts.md).
 - 13.12.: Einzelvideos Sprudel, Rassen, Nüsse (Stimme x1.15, Bild 1 sofort sichtbar), Cover gewählt (alle v1).
 - 12.12.: Hören Teil 1+2, Chia Teil 1+2 fertig (ca. 1:35–1:50), Cover gewählt (…-cover.jpg).
