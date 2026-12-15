@@ -5,4 +5,4 @@
 | https://vm.tiktok.com/ZGd4sjoXL/ | drunk-kebab |
 | https://vm.tiktok.com/ZGd4GDj9Q/ | drunk-keys |
 | https://vm.tiktok.com/ZGd4tXdKa/ | drunk-hiccup |
-| https://vm.tiktok.com/ZGd4n4od4/ | (Video 4, in Arbeit) |
+| https://vm.tiktok.com/ZGd4n4od4/ | drunk-karaoke (eigene Geschichte, Video war nicht ladbar) |
