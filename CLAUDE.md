@@ -134,6 +134,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **Virale Videos ansehen (13.12.):** `python3 scripts/video_ansehen.py "<link oder datei>" analyse/<name>` → `raster.jpg` lesen (Skill `video-ansehen`). YouTube geht in der Cloud nicht. `analyse/` nicht committen.
 
 ## Regeln vom Nutzer
+- **Nutzer 15.12.: KEIN Teilen-Aufruf mehr am Anfang** („Kennst du jemanden … schick das Video weiter“ weglassen; Anfang = Hook + offene Schleife, dann Logo-Intro).
+- **Nutzer 15.12.: Kommentar-Frage muss GENAU zum Thema passen** (z. B. Gelenke → „Machst du schon Übungen für die Gelenke deines Hundes? Ja, nein oder ab heute?“ statt „Wie alt ist dein Hund?“). Weiterhin in der Mitte.
 - **Stimme 15 % schneller (Nutzer 13.12.):** stimme.py macht automatisch atempo 1.15 (≈ 180 Wörter/Min).
 - **Einzel-Videos (Nutzer 13.12.):** wenn nur 1 Teil → kein „Teil x von y“ (plan teil=None, Cover ohne Badge).
 - **Nutzer 13.12.: Antworten KURZ halten – nicht so viel schreiben.**
