@@ -17,6 +17,18 @@ def karte_logo(id_, x, y, w, h, datei, glow):
             f'display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/{datei}" alt="" style="max-width:100%;max-height:100%;display:block"/></div>')
 
 
+def notengrid(id_, pre, y1=470, y2=670, w=300, gap=30):
+    out = []
+    for i, n in enumerate(["5", "10", "20", "50", "100", "200"]):
+        r, c = divmod(i, 3)
+        out.append(f'<img class="nt" id="{id_}-{n}" src="assets/scheine/{pre}{n}.png" alt="" style="position:absolute;left:{60 + c * (w + gap)}px;top:{y1 if r == 0 else y2}px;width:{w}px;border-radius:8px;box-shadow:0 0 30px #ff8a1f66,0 10px 24px #000a;z-index:3"/>')
+    return "".join(out)
+
+
+def credit(id_):
+    return f'<div id="{id_}" class="mono" style="position:absolute;left:0;width:1080px;text-align:center;top:1140px;font-size:28px;color:#ffffff99;z-index:5">Bild: EZB</div>'
+
+
 # 1 Hook
 S1 = (KIT_CSS + karte_logo("c1", 290, 440, 500, 190, "ezb.svg", OR) + t("h1", "NEUE", 700, 150, "glow-o") + t("h2", "EURO-SCHEINE", 860, 100, "glow-o") + partikel("h-p", 540, 800, 22, (OR, GELB, "#fff"), 560))
 
@@ -26,11 +38,13 @@ def j1(a, d):
 
 
 # 2 Fluesse und Voegel
-S2 = (icon_gross("a-i", "🐦", 0, 430, 240, GRUEN, True) + kasten("a-k", "Flüsse und Vögel", 140, 720, 800, 150, GRUEN, 62, "") + hand("a-h", "Atelier aus Regensburg", 540, 940, 70, GELB, -3, True))
+S2 = (f'<img id="a-n1" src="assets/scheine/v10.png" alt="" style="position:absolute;left:70px;top:455px;width:430px;border-radius:10px;transform:rotate(-4deg);box-shadow:0 0 40px #2fd47a66,0 14px 30px #000a;z-index:3"/>'
+      f'<img id="a-n2" src="assets/scheine/v50.png" alt="" style="position:absolute;left:580px;top:475px;width:430px;border-radius:10px;transform:rotate(4deg);box-shadow:0 0 40px #ff8a1f66,0 14px 30px #000a;z-index:3"/>'
+      + kasten("a-k", "Flüsse und Vögel", 140, 780, 800, 150, GRUEN, 62, "") + hand("a-h", "Atelier aus Regensburg", 540, 990, 70, GELB, -3, True) + credit("a-c"))
 
 
 def j2(a, d):
-    return f'pop("#a-i", {a}); pop("#a-k", {cap("s2", 1)} - 0.3); pop("#a-h", {cap("s2", 3)});'
+    return f'pop("#a-n1", {a}); pop("#a-n2", {a} + 0.3); pop("#a-k", {cap("s2", 1)} - 0.3); pop("#a-h", {cap("s2", 3)}); pop("#a-c", {a} + 0.6);'
 
 
 # 3 14. Dezember, 10 Entwuerfe
@@ -45,19 +59,21 @@ def j3(a, d):
 cta_html, cta_js = cta_szene("te", TEILEN_SVG, "Schick das jemandem,<br/>der noch gern mit<br/>Bargeld bezahlt!")
 
 # 5 Vorderseite Voegel
-S5 = (icon_gross("v-i", "💶", 0, 430, 220, GRUEN, True) + kasten("v-k", "Eisvogel · 10 €", 140, 690, 800, 140, GRUEN, 58, "") + kasten("v-k2", "Weißstorch · 50 €", 140, 860, 800, 140, OR, 58, "") + hand("v-h", "Vorderseite", 540, 1030, 66, GELB, -3, True))
+S5 = (notengrid("v", "v") + hand("v-h", "Vorderseite: heimische Vögel", 540, 880, 64, GELB, -3, True) + kasten("v-k", "Eisvogel · 10 €", 60, 990, 460, 110, GRUEN, 40, "") + kasten("v-k2", "Weißstorch · 50 €", 560, 990, 460, 110, OR, 40, "") + credit("v-c"))
 
 
 def j5(a, d):
-    return f'pop("#v-i", {a}); pop("#v-h", {cap("s5", 1)} + 0.4); pop("#v-k", {cap("s5", 3)}); pop("#v-k2", {cap("s5", 4)} - 0.2);'
+    return (f'tl.fromTo("#v-5, #v-10, #v-20, #v-50, #v-100, #v-200", {{ scale: 0, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.3, stagger: 0.28, ease: "back.out(1.6)" }}, {a} + 0.2);'
+            f' pop("#v-h", {cap("s5", 2)}); pop("#v-k", {cap("s5", 3)}); pop("#v-k2", {cap("s5", 4)} - 0.2); pop("#v-c", {a} + 0.4);')
 
 
 # 6 Rueckseite Gebaeude
-S6 = (icon_gross("r-i", "🏛️", 0, 430, 240, OR, True) + kasten("r-k", "Rückseite: Gebäude", 140, 720, 800, 150, OR, 58, "") + hand("r-h", "EU-Institutionen", 540, 940, 70, GELB, -3, True))
+S6 = (notengrid("r", "r") + hand("r-h", "Rückseite: Gebäude", 540, 880, 64, GELB, -3, True) + kasten("r-k", "z. B. EU-Institutionen", 140, 990, 800, 110, OR, 44, "") + credit("r-c"))
 
 
 def j6(a, d):
-    return f'pop("#r-i", {a}); pop("#r-k", {cap("s6", 1)} - 0.2); pop("#r-h", {cap("s6", 3)});'
+    return (f'tl.fromTo("#r-5, #r-10, #r-20, #r-50, #r-100, #r-200", {{ scale: 0, opacity: 0 }}, {{ scale: 1, opacity: 1, duration: 0.3, stagger: 0.2, ease: "back.out(1.6)" }}, {a} + 0.2);'
+            f' pop("#r-h", {cap("s6", 1)}); pop("#r-k", {cap("s6", 3)} - 0.2); pop("#r-c", {a} + 0.4);')
 
 
 # 7 Ausgabe Anfang 2030er
