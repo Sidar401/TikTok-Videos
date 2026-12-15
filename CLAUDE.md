@@ -53,6 +53,6 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **Zu jedem Video immer eine kurze TikTok-Beschreibung (Englisch) + Hashtags** mitliefern → `videos/<name>/beschreibung.txt`.
 - **Fluchen: nur „You're fucking drunk“ am Anfang (Markenzeichen), im restlichen Text max. 1–2 Flüche.**
 - Plan (15.12.): 2 Videos pro Tag (eins mittags/nachmittags, eins nachts ~1 Uhr).
-- **Folgen-Knopf (Logo + „Follow“) ab 15.12. in der MITTE des Videos (ca. 30–35 s), nicht am Ende.**
+- **Folgen-Knopf (Logo + „Follow“) ab 15.12. in der MITTE des Videos (ca. 30–35 s), nicht am Ende. Ab 15.12. abends ca. 4 s sichtbar (2 s länger als vorher).**
 - **Jeden Vorbild-Link in `videos/drunk-links.md` eintragen. Kommt ein Link doppelt → dem Nutzer Bescheid sagen, nicht nochmal bauen.**
 - Profilbild: `renders/profilbild-gary.png` (`python3 szene.py --avatar --big`).
