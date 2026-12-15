@@ -51,6 +51,8 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - Länge **1:00–1:10**. Erster Satz beginnt mit „You're fucking drunk …“. **Untertitel immer** (ein großes Wort, gelb/weiß).
 - Rendern dauert lange (ca. 4 s pro Bild bei 432×768, 24 fps) → im Hintergrund laufen lassen.
 - **Zu jedem Video immer eine kurze TikTok-Beschreibung (Englisch) + Hashtags** mitliefern → `videos/<name>/beschreibung.txt`.
+- **Fluchen: nur „You're fucking drunk“ am Anfang (Markenzeichen), im restlichen Text max. 1–2 Flüche.**
+- Plan (15.12.): 2 Videos pro Tag (eins mittags/nachmittags, eins nachts ~1 Uhr).
 - **Folgen-Knopf (Logo + „Follow“) ab 15.12. in der MITTE des Videos (ca. 30–35 s), nicht am Ende.**
 - **Jeden Vorbild-Link in `videos/drunk-links.md` eintragen. Kommt ein Link doppelt → dem Nutzer Bescheid sagen, nicht nochmal bauen.**
 - Profilbild: `renders/profilbild-gary.png` (`python3 szene.py --avatar --big`).
