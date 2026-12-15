@@ -89,3 +89,8 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 - Neue Motive Schritt für Schritt: 2 Codes pro Tag, zuerst Hund + Produkt zusammen (wie puzzle-pfote, ball-stupsen).
 - 8.12. vidIQ-Einstiege (TikTok, Nov./Dez.): Weihnachtsgeschenk („Das perfekte Weihnachtsgeschenk für …“), „Wenn dein Hund nie müde wird, brauchst du das“,
   „Macht aus dem Badetag ein Wellness-Programm“, Rätsel/Test („Teste mal, ob dein Hund …“). Einstiege jede Runde wechseln, nie gleich wiederholen.
+
+## Neu 15.12. (Nutzer)
+- **Badebürste ist ausverkauft → nicht mehr in Videos.** Neues Produkt kommt bald. Aktuell 9 Produkte.
+- **Schluss deutlich sprechen:** immer „Tippe jetzt unten links auf den Button.“ als eigener Satz (nicht „Tipp …“ – klang undeutlich),
+  danach der lustige Satz extra, z. B. „Dein Boden freut sich!“.
