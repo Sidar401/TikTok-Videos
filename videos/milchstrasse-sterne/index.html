@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/kit.css" />
+    <script type="importmap">{"imports":{"three":"./assets/three/build/three.module.js","three/addons/":"./assets/three/jsm/"}}</script>
+    <style>
+      @font-face { font-family: "Inter Display"; font-weight: 900; src: url("assets/fonts/InterDisplay-Black.otf"); }
+      @font-face { font-family: "Inter Display"; font-weight: 800; src: url("assets/fonts/InterDisplay-ExtraBold.otf"); }
+      @font-face { font-family: "Inter"; font-weight: 600; src: url("assets/fonts/Inter-SemiBold.otf"); }
+      html, body { background: #000; }
+      #root { font-family: "Inter Display", "Inter", sans-serif; background: #000; }
+      #stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      .tag { top: 140px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 32px; letter-spacing: 8px; color: rgba(255,255,255,0.6); }
+      #labels { position: absolute; inset: 0; pointer-events: none; }
+      .pl { position: absolute; transform: translate(-50%, -100%); font: 800 76px "Inter Display", sans-serif; color: #fff; white-space: nowrap; text-shadow: 0 4px 30px rgba(0,0,0,.9); letter-spacing: 0.5px; }
+      .pl small { display: block; text-align: center; font: 600 34px "Inter", sans-serif; color: rgba(255,255,255,.7); margin-top: 4px; }
+      #word { position: absolute; left: 0; right: 0; top: 1420px; text-align: center; font: 800 132px "Inter Display", sans-serif; color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.9); }
+      .hookbig { top: 620px; font-size: 128px; font-weight: 900; line-height: 1.04; text-shadow: 0 8px 50px rgba(0,0,0,.95); }
+      .hookbig .y { color: #ffd23f; }
+      .hookdim { background: radial-gradient(circle at 50% 40%, rgba(0,0,0,.2), rgba(0,0,0,.75)); }
+      .capw { top: 1500px; font-size: 80px; font-weight: 800; line-height: 1.12; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.95), 0 0 3px #000; }
+      .capw .w { display: inline-block; margin: 0 10px; }
+      .capw .on { color: #ffd23f; }
+      .share { position: absolute; right: 40px; top: 1150px; }
+      .share span { display: inline-block; background: #fe2c55; color: #fff; font-weight: 900; font-size: 50px; padding: 14px 32px; border-radius: 60px; box-shadow: 0 0 34px rgba(254,44,85,.6); }
+      .follow { top: 1150px; }
+      .hookbig { font-size: 96px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; } .capw, #cap-in { display: none !important; }
+    
+#fk-box { transform-origin: 540px 995px; transform: translateY(0px) scale(.68); }
+#fk-wrap { position: absolute; left: 170px; top: 350px; width: 740px; z-index: 30; }
+#fk { position: relative; width: 740px; padding: 130px 56px 54px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+#fk-wrap > .fk-av { position: absolute; left: 50%; top: -105px; width: 210px; height: 210px; margin-left: -105px; z-index: 3; border-radius: 50%; background: url(assets/avatar.png) center/cover; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.fk-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+#fk .n { font-size: 70px; font-weight: 900; letter-spacing: -1.5px; } #fk .d { font: 600 36px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 10px 0 40px; }
+#fk .btn { position: relative; height: 116px; border-radius: 58px; font-size: 50px; font-weight: 800; }
+#fk .btn .a, #fk .btn .b { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 14px; border-radius: inherit; }
+#fk .btn .a { background: #fff; color: #0b0d14; } #fk .btn .b { opacity: 0; background: linear-gradient(180deg, #ffe39a, #f6c04a); color: #1a1406; }
+#fk-shine { position: absolute; top: -20%; bottom: -20%; width: 220px; left: -300px; background: linear-gradient(100deg, transparent, rgba(255,255,255,.22), transparent); transform: skewX(-18deg); }
+#fk-touch, #fk-rip { position: absolute; left: 540px; top: 750px; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; z-index: 31; opacity: 0; }
+#fk-touch { background: rgba(255,255,255,.32); border: 3px solid rgba(255,255,255,.9); box-shadow: 0 8px 30px rgba(0,0,0,.45); } #fk-rip { border: 3px solid rgba(255,255,255,.8); }
+
+.km-box { transform-origin: 540px 995px; transform: translateY(330px) scale(.68); }
+.km-wrap { position: absolute; left: 140px; top: 760px; width: 800px; z-index: 30; }
+.km { position: relative; width: 800px; padding: 128px 52px 50px; border-radius: 52px; text-align: center; overflow: hidden; font-family: "Inter Display", Inter, sans-serif; color: #fff;
+  background: linear-gradient(180deg, rgba(30,34,48,.74), rgba(10,12,20,.82)); border: 1.5px solid rgba(255,255,255,.16); backdrop-filter: blur(26px) saturate(1.2); -webkit-backdrop-filter: blur(26px) saturate(1.2);
+  box-shadow: 0 40px 100px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.18); }
+.km-ic { position: absolute; left: 50%; top: -100px; width: 200px; height: 200px; margin-left: -100px; z-index: 3; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #2a2f42, #0e1018); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 8px rgba(12,14,22,.9), 0 20px 50px rgba(0,0,0,.6); }
+.km-ring { position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(from 0deg, #ffe7a8, rgba(255,231,168,.1), #ffd06a, rgba(255,231,168,.1), #ffe7a8);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(farthest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); }
+.km .q { font-size: 58px; font-weight: 900; letter-spacing: -1px; line-height: 1.08; } .km .s { font: 600 34px Inter, sans-serif; color: rgba(255,255,255,.66); margin: 12px 0 34px; }
+.km .f { position: relative; display: flex; align-items: center; gap: 22px; height: 112px; padding: 0 30px; border-radius: 56px; background: rgba(255,255,255,.1); border: 1.5px solid rgba(255,255,255,.18); text-align: left; }
+.km .av { flex: none; width: 66px; height: 66px; border-radius: 50%; background: linear-gradient(135deg, #7ab8ff, #a78bfa); }
+.km .tx { flex: 1; font: 600 40px Inter, sans-serif; color: #fff; white-space: nowrap; overflow: hidden; }
+.km .cur { display: inline-block; width: 3px; height: 42px; margin-left: 4px; background: #ffd06a; vertical-align: middle; }
+.km .ht { flex: none; font-size: 54px; opacity: 0; }
+</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.2" data-width="1080" data-height="1920">
+      <canvas id="stage" data-layout-allow-overflow width="1080" height="1920"></canvas>
+      <div id="labels" class="clip" data-start="0" data-duration="42.2" data-track-index="2"></div>
+      <div id="word" class="clip" data-start="0" data-duration="42.2" data-track-index="3"></div>
+      <div id="tag" class="line tag clip" data-start="0" data-duration="42.2" data-track-index="1"><span></span></div>
+      <div id="cap" class="line capw clip" data-start="2.2" data-duration="40.00" data-track-index="4"><span id="cap-in"></span></div>
+      <div id="hookdim" class="hookdim clip" data-start="0" data-duration="2.2" data-track-index="8"><span></span></div>
+      <div id="hookbig" class="line hookbig clip" data-start="0" data-duration="2.2" data-track-index="7"><span id="hookbig-in">Unsere Milchstraße hat über<br /><span class="y">100 Milliarden Sterne!</span></span></div>
+      <div id="fk-box" class="clip" data-start="12.9" data-duration="4.6" data-track-index="5"><div id="fk-wrap"><div class="fk-av"><div class="fk-ring"></div></div><div id="fk"><div class="n">Novaro</div><div class="d">Täglich neue Videos</div><div class="btn" id="fk-btn"><span class="a">Folgen</span><span class="b"><svg class="ck" width="44" height="44" viewBox="0 0 44 44"><path d="M8 23l9 9 19-20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48" stroke-dashoffset="48"/></svg>Gefolgt</span></div><div id="fk-shine"></div></div></div><div id="fk-rip"></div><div id="fk-touch"></div></div>
+      <div id="km0-box" class="km-box clip" data-start="38.3" data-duration="3.9" data-track-index="11"><div id="km0-wrap" class="km-wrap"><div class="km-ic"><div class="km-ring"></div><svg viewBox="0 0 100 100" width="118" height="118"><path d="M14 16 L86 16 Q94 16 94 24 L94 62 Q94 70 86 70 L44 70 L24 88 L28 70 L14 70 Q6 70 6 62 L6 24 Q6 16 14 16 Z" fill="none" stroke="#ffe7a8" stroke-width="6" stroke-linejoin="round"/><circle class="kd" cx="32" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="50" cy="43" r="6" fill="#ffd06a"/><circle class="kd" cx="68" cy="43" r="6" fill="#ffd06a"/></svg></div><div class="km" id="km0"><div class="q">Welches Thema als Nächstes?</div><div class="s">Schreib es in die Kommentare 👇</div><div class="f"><div class="av"></div><div class="tx"><span id="km0-t" data-full="Wow, so cool!"></span><span class="cur" id="km0-c"></span></div><div class="ht" id="km0-h">❤️</div></div></div></div></div>
+      <audio id="voice" src="assets/voice.wav" data-start="0" data-duration="42.15" data-track-index="9" data-volume="1"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="42.2" data-track-index="10" data-volume="0.3"></audio>
+    </div>
+    <img id="tex-day" src="assets/earth-blue-marble.jpg" style="display:none" alt="" />
+    <img id="tex-night" src="assets/earth-night.jpg" style="display:none" alt="" />
+    <img id="tex-topo" src="assets/earth-topology.png" style="display:none" alt="" />
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.from("#hookbig-in", { opacity: 0, scale: 1.3, duration: 0.35, ease: "power3.out" }, 0);
+      tl.to("#hookbig-in", { scale: 0.7, opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 2.2 - 0.32);
+      tl.to("#hookdim", { opacity: 0, duration: 0.3 }, 2.2 - 0.32);
+
+      tl.fromTo("#fk-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 12.9);
+      tl.fromTo(".fk-ring", { rotation: 0 }, { rotation: 200, duration: 4.6, ease: "none" }, 12.9);
+      tl.fromTo("#fk .n, #fk .d, #fk-btn", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.07, ease: "power3.out" }, 13.1);
+      tl.fromTo("#fk-touch", { opacity: 0, x: 240, y: 260, scale: 1.3 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.8, ease: "power3.out" }, 13.8);
+      tl.to("#fk-touch", { scale: 0.72, duration: 0.14 }, 14.66); tl.to("#fk-touch", { scale: 1, duration: 0.25 }, 14.8);
+      tl.to("#fk-btn", { scale: 0.95, duration: 0.14 }, 14.66); tl.to("#fk-btn", { scale: 1, duration: 0.45, ease: "back.out(3)" }, 14.8);
+      tl.fromTo("#fk-rip", { opacity: 0.9, scale: 0.6 }, { opacity: 0, scale: 3.2, duration: 0.7, ease: "power2.out", immediateRender: false }, 14.8);
+      tl.to("#fk-btn .a", { opacity: 0, duration: 0.18 }, 14.8); tl.to("#fk-btn .b", { opacity: 1, duration: 0.22 }, 14.850000000000001);
+      tl.to("#fk-btn .ck path", { attr: { "stroke-dashoffset": 0 }, duration: 0.45, ease: "power2.out" }, 14.950000000000001);
+      tl.fromTo("#fk-shine", { x: 0 }, { x: 1400, duration: 0.9, ease: "power2.inOut", immediateRender: false }, 15.15);
+      tl.to("#fk-touch", { opacity: 0, scale: 0.6, duration: 0.4, ease: "power2.in" }, 15.5);
+      tl.to("#fk-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 17.0);
+
+      tl.fromTo("#km0-wrap", { opacity: 0, y: 120, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: "expo.out" }, 38.3);
+      tl.fromTo("#km0-wrap .km-ring", { rotation: 0 }, { rotation: 200, duration: 3.9, ease: "none" }, 38.3);
+      tl.fromTo("#km0 .q, #km0 .s, #km0 .f", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.08, ease: "power3.out" }, 38.5);
+      tl.fromTo("#km0-wrap .kd", { y: 0 }, { y: -7, duration: 0.25, stagger: 0.1, yoyo: true, repeat: 5, ease: "sine.inOut" }, 38.599999999999994);
+      tl.fromTo({ n: 0 }, { n: 0 }, { n: 13, duration: 0.78, ease: "none", onUpdate: function () { const e = document.getElementById("km0-t"); e.textContent = Array.from(e.dataset.full).slice(0, Math.round(this.targets()[0].n)).join(""); } }, 39.3);
+      tl.fromTo("#km0-c", { opacity: 1 }, { opacity: 0, duration: 0.3, yoyo: true, repeat: 5, ease: "steps(1)" }, 38.9);
+      tl.fromTo("#km0-h", { opacity: 0, scale: 0.3 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(3)" }, 40.379999999999995);
+      tl.to("#km0-wrap", { opacity: 0, y: 40, scale: 0.96, duration: 0.45, ease: "power2.in" }, 41.699999999999996);
+      tl.to({}, { duration: 0.01 }, 42.2 - 0.01);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+    <script type="module">
+      import * as K from "./assets/kino.js";
+      const { THREE, V, lerp, eio, eout, prog, cl, rnd } = K;
+      window.FMT = { W: 1080, H: 1920 };
+      const WORDS = [{"w": "Unsere", "s": 0.0, "e": 0.32}, {"w": "Milchstraße", "s": 0.4, "e": 1.12}, {"w": "hat", "s": 1.2, "e": 1.36}, {"w": "über", "s": 1.48, "e": 1.6}, {"w": "hundert", "s": 1.76, "e": 2.16}, {"w": "Milliarden", "s": 2.24, "e": 2.88}, {"w": "Sterne!", "s": 2.96, "e": 3.52}, {"w": "Teile", "s": 3.816, "e": 4.056}, {"w": "das", "s": 4.136, "e": 4.296}, {"w": "Video", "s": 4.416, "e": 4.536}, {"w": "mit", "s": 4.616, "e": 4.696}, {"w": "jemandem,", "s": 4.736, "e": 5.136}, {"w": "der", "s": 5.176, "e": 5.256}, {"w": "das", "s": 5.336, "e": 5.416}, {"w": "nicht", "s": 5.496, "e": 5.736}, {"w": "weiß!", "s": 5.856, "e": 6.261}, {"w": "Manche", "s": 6.417, "e": 6.737}, {"w": "Schätzungen", "s": 6.817, "e": 7.297}, {"w": "gehen", "s": 7.377, "e": 7.537}, {"w": "sogar", "s": 7.617, "e": 7.857}, {"w": "bis", "s": 7.977, "e": 8.097}, {"w": "vierhundert", "s": 8.257, "e": 8.817}, {"w": "Milliarden.", "s": 8.897, "e": 9.657}, {"w": "Genau", "s": 9.857, "e": 10.097}, {"w": "weiß", "s": 10.177, "e": 10.417}, {"w": "man", "s": 10.497, "e": 10.577}, {"w": "es", "s": 10.657, "e": 10.737}, {"w": "nicht,", "s": 10.817, "e": 11.084}, {"w": "weil", "s": 11.11, "e": 11.217}, {"w": "wir", "s": 11.297, "e": 11.377}, {"w": "von", "s": 11.497, "e": 11.617}, {"w": "innen", "s": 11.697, "e": 11.937}, {"w": "hineinschauen.", "s": 11.977, "e": 12.662}, {"w": "Die", "s": 12.862, "e": 13.022}, {"w": "Sonne", "s": 13.102, "e": 13.342}, {"w": "ist", "s": 13.422, "e": 13.582}, {"w": "nur", "s": 13.622, "e": 13.822}, {"w": "einer", "s": 13.902, "e": 14.142}, {"w": "davon,", "s": 14.182, "e": 14.782}, {"w": "irgendwo", "s": 14.862, "e": 15.342}, {"w": "im", "s": 15.462, "e": 15.582}, {"w": "äußeren", "s": 15.662, "e": 16.062}, {"w": "Bereich", "s": 16.102, "e": 16.462}, {"w": "einer", "s": 16.542, "e": 16.862}, {"w": "riesigen", "s": 17.022, "e": 17.422}, {"w": "Spiralgalaxie.", "s": 17.462, "e": 18.822}, {"w": "Unsere", "s": 19.102, "e": 19.422}, {"w": "Sonne", "s": 19.502, "e": 19.822}, {"w": "steht", "s": 19.902, "e": 20.062}, {"w": "also", "s": 20.142, "e": 20.382}, {"w": "mitten", "s": 20.542, "e": 20.862}, {"w": "in", "s": 20.942, "e": 21.022}, {"w": "einer", "s": 21.102, "e": 21.342}, {"w": "gewaltigen", "s": 21.462, "e": 22.062}, {"w": "Sternenstadt.", "s": 22.222, "e": 23.173}, {"w": "Das", "s": 23.413, "e": 23.653}, {"w": "Licht", "s": 23.733, "e": 23.973}, {"w": "mancher", "s": 24.053, "e": 24.373}, {"w": "dieser", "s": 24.426, "e": 24.613}, {"w": "Sterne", "s": 24.693, "e": 25.013}, {"w": "braucht", "s": 25.093, "e": 25.493}, {"w": "Tausende", "s": 25.533, "e": 26.053}, {"w": "Jahre,", "s": 26.213, "e": 26.573}, {"w": "bis", "s": 26.613, "e": 26.693}, {"w": "es", "s": 26.773, "e": 26.853}, {"w": "uns", "s": 26.933, "e": 27.013}, {"w": "erreicht.", "s": 27.093, "e": 27.774}, {"w": "Die", "s": 28.014, "e": 28.094}, {"w": "Milchstraße", "s": 28.174, "e": 28.894}, {"w": "hat", "s": 28.974, "e": 29.134}, {"w": "einen", "s": 29.214, "e": 29.374}, {"w": "Durchmesser", "s": 29.454, "e": 30.014}, {"w": "von", "s": 30.094, "e": 30.254}, {"w": "rund", "s": 30.294, "e": 30.494}, {"w": "hunderttausend", "s": 30.574, "e": 31.374}, {"w": "Lichtjahren.", "s": 31.534, "e": 32.204}, {"w": "Das", "s": 32.235, "e": 32.395}, {"w": "heißt:", "s": 32.475, "e": 32.995}, {"w": "Ein", "s": 33.195, "e": 33.435}, {"w": "Lichtstrahl", "s": 33.515, "e": 34.075}, {"w": "bräuchte", "s": 34.155, "e": 34.475}, {"w": "etwa", "s": 34.555, "e": 34.795}, {"w": "hunderttausend", "s": 34.875, "e": 35.675}, {"w": "Jahre,", "s": 35.755, "e": 36.195}, {"w": "um", "s": 36.235, "e": 36.395}, {"w": "quer", "s": 36.475, "e": 36.795}, {"w": "durch", "s": 36.848, "e": 36.955}, {"w": "sie", "s": 37.035, "e": 37.115}, {"w": "hindurchzufliegen.", "s": 37.235, "e": 38.186}, {"w": "Zu", "s": 38.311, "e": 38.391}, {"w": "welchem", "s": 38.471, "e": 38.711}, {"w": "Thema", "s": 38.791, "e": 39.031}, {"w": "sollen", "s": 39.111, "e": 39.271}, {"w": "wir", "s": 39.298, "e": 39.351}, {"w": "das", "s": 39.431, "e": 39.511}, {"w": "nächste", "s": 39.591, "e": 39.831}, {"w": "Video", "s": 39.911, "e": 40.151}, {"w": "machen?", "s": 40.231, "e": 40.631}, {"w": "Schreib", "s": 40.791, "e": 41.031}, {"w": "es", "s": 41.071, "e": 41.111}, {"w": "in", "s": 41.191, "e": 41.231}, {"w": "die", "s": 41.271, "e": 41.351}, {"w": "Kommentare!", "s": 41.391, "e": 42.151}]; const CHUNKS = [[0.0, 3.52], [3.816, 6.261], [6.417, 12.662], [12.862, 18.822], [19.102, 23.173], [23.413, 27.774], [28.014, 32.204], [32.235, 38.186], [38.311, 42.151]];
+      const cap = K.captions(WORDS, CHUNKS, document.getElementById("cap-in"), 2.2, {});
+      const img = (id) => document.getElementById(id);
+      const imgsReady = Promise.all(["tex-day", "tex-night", "tex-topo"].map((id) => { const im = img(id); return im.complete ? Promise.resolve(im) : new Promise((r) => (im.onload = () => r(im))); }));
+      const E = K.setup(document.getElementById("stage"));
+      const cam = E.cam;
+      const TL = new THREE.TextureLoader();
+      const tex = async (f) => { const t = await TL.loadAsync("assets/tex/" + f); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+      // Beschriftungen, die an 3D-Objekten hängen
+      const LB = document.getElementById("labels"), WORD = document.getElementById("word");
+      const labels = [];
+      const label = (html, obj, r, o = {}) => { const d = document.createElement("div"); d.className = "pl"; d.innerHTML = html; LB.appendChild(d); const L = { d, obj, r, t0: o.t0 ?? 0, t1: o.t1 ?? 999, gap: o.gap ?? 40, size: o.size }; if (o.size) d.style.fontSize = o.size + "px"; labels.push(L); return L; };
+      const P = (v) => { const q = v.clone().project(cam); return [(q.x + 1) / 2 * 1080, (1 - q.y) / 2 * 1920]; };
+      const updLabels = (t) => { cam.updateMatrixWorld(true); labels.forEach((L) => { const p = L.obj.getWorldPosition(new THREE.Vector3()); const top = p.clone().add(cam.up.clone().multiplyScalar(L.r)); const [x] = P(p), [, y] = P(top);
+        const a = cl((t - L.t0) / 0.4) * (1 - cl((t - L.t1) / 0.4)); L.d.style.opacity = a; L.d.style.left = x + "px"; L.d.style.top = y - L.gap + "px"; L.d.style.transform = `translate(-50%,-100%) translateY(${(1 - a) * 20}px)`; }); };
+      let lastWord = ""; const word = (h, a) => { if (h !== lastWord) { WORD.innerHTML = h; lastWord = h; } WORD.style.opacity = a; WORD.style.transform = `translateY(${(1 - a) * 30}px)`; };
+      let renderAt = () => {};
+      const ready = imgsReady.then(async ([day, night, topo]) => {
+        // Die Milchstraße: Spiralscheibe mit Sternen, Sonne als kleiner Punkt am Rand
+        const sc = new THREE.Scene();
+        const st = K.stars(sc, 2500, -1, 30000, 1.4); st.material.opacity = 0.5;
+        const gal = new THREE.Group(); sc.add(gal);
+        const dust = K.glowTex("rgba(255,230,190,.9)");
+        const blue = K.glowTex("rgba(170,200,255,.9)");
+        let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+        for (let i = 0; i < 1400; i++) {
+          const r = Math.pow(rnd(), 0.6) * 1100 + 60;
+          const arm = i % 2 ? 0 : Math.PI;
+          const a = arm + r / 220 + (rnd() - 0.5) * 0.7;
+          const y = (rnd() - 0.5) * 60 * (1 - r / 1300);
+          K.sprite(gal, rnd() < 0.3 ? blue : dust, 8 + rnd() * 26, V(Math.cos(a) * r, y, Math.sin(a) * r), 0.15 + rnd() * 0.35);
+        }
+        const core = K.sprite(gal, K.glowTex("rgba(255,240,210,1)"), 300, V(0, 0, 0), 0.7);
+        const sunDot = K.sprite(gal, K.glowTex("rgba(255,255,0,1)"), 60, V(700, 0, 0), 1);
+        const W = [
+          [6.5, 12.6, "Schätzungen: bis 400 Milliarden"],
+          [13.0, 18.7, "Die Sonne: nur einer davon"],
+          [19.2, 23.1, "Mitten in der Sternenstadt"],
+          [23.5, 27.7, "Mancher Stern: Tausende Jahre Licht"],
+          [28.1, 32.1, "100.000 Lichtjahre Durchmesser"],
+          [32.3, 38.1, "Licht braucht 100.000 Jahre quer durch"],
+        ];
+        renderAt = (t) => {
+          E.look([1, 1, 1], [0, 0, 0], 0.12, 0.96); E.grade.uniforms.flash.value = 0;
+          cam.fov = 40; cam.aspect = window.FMT.W / window.FMT.H; cam.updateProjectionMatrix();
+          cam.position.set(0, 1100 * 0.35, 1900); cam.lookAt(0, 0, 0);
+          gal.rotation.x = -0.55; gal.rotation.y = t * 0.05;
+          core.material.opacity = 0.7 + 0.2 * Math.sin(t * 1.3);
+          E.render(sc, t);
+          let html = "", al = 0;
+          for (const w of W) if (t >= w[0] && t < w[1]) { html = w[2]; al = K.cl(Math.min((t - w[0]) / 0.4, (w[1] - t) / 0.4)); }
+          word(html, al);
+        };
+        renderAt(lastT);
+      });
+      window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {}; window.__hf.buildReady.scene = ready;
+      let lastT = 0;
+      window.addEventListener("hf-seek", (e) => { lastT = e.detail.time; renderAt(lastT); });
+    </script>
+  </body>
+</html>

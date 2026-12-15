@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 42.2,
+ "hook": "Unsere Milchstraße hat über<br /><span class=\"y\">100 Milliarden Sterne!</span>",
+ "hook_end": 2.2,
+ "karte": [12.9, 4.6],
+ "kommentar": [[38.3, 3.9, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 96px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

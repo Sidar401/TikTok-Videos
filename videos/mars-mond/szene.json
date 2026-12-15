@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 41.4,
+ "hook": "Auf dem Mars geht der Mond<br /><span class=\"y\">zweimal am Tag auf!</span>",
+ "hook_end": 2.6,
+ "karte": [9.6, 4.6],
+ "kommentar": [[37.5, 3.9, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 96px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
