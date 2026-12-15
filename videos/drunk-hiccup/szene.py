@@ -1279,7 +1279,7 @@ def b17(t, T):  # Then your cat climbs the tallest building.
     cx = 11.2 + 0.3 * math.sin(t * 9)
     CAT.pose(loc=(cx, -0.02, cz), pitch=R(-90), face=R(180), tail=bob(t, 3, 30), nod=-30, scale=1.6)
     fill((cx - 1, -3, cz + 1), 150)
-    cam((cx + 1.4, -2.7, cz - 0.9), (cx, 0, cz + 0.3), 26, t=t)
+    cam((cx + 1.4, -2.7, max(cz - 0.9, 1.3)), (cx, 0, cz + 0.3), 26, t=t)
 
 
 def b18(t, T):  # It jumps on your head and screams in your ear.
