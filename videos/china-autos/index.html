@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0e1012; }
+      #root { position: relative; width: 100%; height: 100%; font-family: Montserrat, sans-serif; overflow: hidden;
+        background: radial-gradient(ellipse at 50% 42%, #ff8a1f33 0%, #ff8a1f0d 38%, transparent 62%), radial-gradient(ellipse at 50% 50%, #1b1f22 0%, #0e1012 75%); }
+      #raster { position: absolute; inset: 0; background-image: linear-gradient(#ffffff0c 2px, transparent 2px), linear-gradient(90deg, #ffffff0c 2px, transparent 2px); background-size: 90px 90px; }
+      .scene { position: absolute; inset: 0; }
+      .inner { position: absolute; inset: 0; }
+      .t { position: absolute; left: 0; width: 1080px; text-align: center; font-weight: 900; line-height: 1.02; letter-spacing: -1px; color: #fff; }
+      .glow-o { color: #ff8a1f; text-shadow: 0 0 50px #ff8a1faa; }
+      .glow-g { color: #2fd27a; text-shadow: 0 0 50px #2fd27aaa; }
+      .glow-r { color: #ff4d4d; text-shadow: 0 0 50px #ff4d4daa; }
+      .box { display: inline-block; padding: 6px 34px 14px; border-radius: 24px; background: #ff8a1f; color: #111; box-shadow: 0 0 60px #ff8a1f88; }
+      #logo { position: absolute; left: 445px; top: 135px; width: 190px; height: 190px; border-radius: 50%; overflow: hidden; border: 5px solid #DB8622; box-shadow: 0 0 30px #ff8a1f88; z-index: 5; }
+      #logo img { width: 100%; height: 100%; object-fit: cover; }
+      #brand { position: absolute; left: 0; top: 335px; width: 1080px; text-align: center; font-size: 38px; font-weight: 800; color: #ffffffdd; letter-spacing: 1px; z-index: 5; }
+      #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 9; pointer-events: none; }
+      .p { position: absolute; border-radius: 50%; }
+      .l { display: inline-block; }
+      #frame { position: absolute; inset: 0; border: 26px solid #DB8622; z-index: 10; }
+      .ew { position: absolute; left: 0; width: 1080px; text-align: center; z-index: 6; font-weight: 900; font-size: 104px; line-height: 1; color: #fff; text-transform: uppercase;
+        letter-spacing: -1px; text-shadow: 0 6px 0 #000, 0 0 30px #000; white-space: nowrap; }
+      .cap { position: absolute; left: 60px; top: 1330px; width: 960px; text-align: center; z-index: 6; }
+      .cap span { display: inline-block; margin: 0 16px; font-weight: 900; font-size: 74px; line-height: 1.15; color: #fff; text-shadow: 0 6px 0 #000, 0 0 30px #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="43.45" data-width="1080" data-height="1920">
+      <div id="raster"></div>
+      <div id="z0" class="scene clip" data-start="0.0" data-duration="3.836" data-track-index="1"><div id="z0-i" class="inner"><style>@font-face { font-family: Caveat; src: url(assets/caveat.woff2); font-weight: 700; } .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; white-space: nowrap; } .mono { font-family: "JetBrains Mono", monospace; font-weight: 800; }</style><div id="c1" style="position:absolute;left:80px;top:450px;width:420px;height:230px;padding:26px 40px;border-radius:34px;background:#fff;box-shadow:0 0 50px #2fd27a66,0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/byd.svg" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="c2" style="position:absolute;left:580px;top:450px;width:420px;height:230px;padding:26px 40px;border-radius:34px;background:#fff;box-shadow:0 0 50px #ff4d4d66,0 20px 40px #000a;display:flex;align-items:center;justify-content:center;z-index:3"><img src="assets/logos/tesla-symbol.png" alt="" style="max-width:100%;max-height:100%;display:block"/></div><div id="h1" class="t glow-g" style="top:700px;font-size:150px">&gt;</div><div id="h-h" class="hand" style="position:absolute;left:540px;top:960px;font-size:80px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">im November</div><div id="h-s" style="position:absolute;left:280px;top:1060px;padding:12px 34px;border:9px solid #2fd27a;border-radius:18px;color:#2fd27a;font-weight:900;font-size:80px;letter-spacing:4px;white-space:nowrap;transform:rotate(-6deg);text-shadow:0 0 20px #2fd27a88;box-shadow:0 0 30px #2fd27a55, inset 0 0 30px #2fd27a33;background:#0e1012cc;z-index:6">ÜBERHOLT</div><div id="h-p" style="position:absolute;inset:0;z-index:4;pointer-events:none"><div class="p" data-dx="308" data-dy="0" style="left:527px;top:547px;width:26px;height:26px;background:#2fd27a;box-shadow:0 0 26px #2fd27a;opacity:0"></div><div class="p" data-dx="434" data-dy="297" style="left:534px;top:554px;width:12px;height:12px;background:#ffd54a;box-shadow:0 0 12px #ffd54a;opacity:0"></div><div class="p" data-dx="327" data-dy="414" style="left:527px;top:547px;width:25px;height:25px;background:#fff;box-shadow:0 0 25px #fff;opacity:0"></div><div class="p" data-dx="196" data-dy="243" style="left:532px;top:552px;width:16px;height:16px;background:#2fd27a;box-shadow:0 0 16px #2fd27a;opacity:0"></div><div class="p" data-dx="347" data-dy="392" style="left:528px;top:548px;width:24px;height:24px;background:#ffd54a;box-shadow:0 0 24px #ffd54a;opacity:0"></div><div class="p" data-dx="248" data-dy="468" style="left:530px;top:550px;width:20px;height:20px;background:#fff;box-shadow:0 0 20px #fff;opacity:0"></div><div class="p" data-dx="-24" data-dy="316" style="left:529px;top:549px;width:21px;height:21px;background:#2fd27a;box-shadow:0 0 21px #2fd27a;opacity:0"></div><div class="p" data-dx="-337" data-dy="398" style="left:529px;top:549px;width:23px;height:23px;background:#ffd54a;box-shadow:0 0 23px #ffd54a;opacity:0"></div><div class="p" data-dx="-466" data-dy="255" style="left:531px;top:551px;width:18px;height:18px;background:#fff;box-shadow:0 0 18px #fff;opacity:0"></div><div class="p" data-dx="-286" data-dy="146" style="left:528px;top:548px;width:25px;height:25px;background:#2fd27a;box-shadow:0 0 25px #2fd27a;opacity:0"></div><div class="p" data-dx="-446" data-dy="265" style="left:533px;top:553px;width:14px;height:14px;background:#ffd54a;box-shadow:0 0 14px #ffd54a;opacity:0"></div><div class="p" data-dx="-499" data-dy="190" style="left:527px;top:547px;width:26px;height:26px;background:#fff;box-shadow:0 0 26px #fff;opacity:0"></div><div class="p" data-dx="-321" data-dy="-50" style="left:535px;top:555px;width:10px;height:10px;background:#2fd27a;box-shadow:0 0 10px #2fd27a;opacity:0"></div><div class="p" data-dx="-361" data-dy="-369" style="left:527px;top:547px;width:26px;height:26px;background:#ffd54a;box-shadow:0 0 26px #ffd54a;opacity:0"></div><div class="p" data-dx="-181" data-dy="-504" style="left:533px;top:553px;width:14px;height:14px;background:#fff;box-shadow:0 0 14px #fff;opacity:0"></div><div class="p" data-dx="-86" data-dy="-318" style="left:528px;top:548px;width:25px;height:25px;background:#2fd27a;box-shadow:0 0 25px #2fd27a;opacity:0"></div><div class="p" data-dx="-171" data-dy="-485" style="left:531px;top:551px;width:18px;height:18px;background:#ffd54a;box-shadow:0 0 18px #ffd54a;opacity:0"></div><div class="p" data-dx="-121" data-dy="-523" style="left:529px;top:549px;width:23px;height:23px;background:#fff;box-shadow:0 0 23px #fff;opacity:0"></div><div class="p" data-dx="78" data-dy="-324" style="left:530px;top:550px;width:21px;height:21px;background:#2fd27a;box-shadow:0 0 21px #2fd27a;opacity:0"></div><div class="p" data-dx="395" data-dy="-325" style="left:530px;top:550px;width:20px;height:20px;background:#ffd54a;box-shadow:0 0 20px #ffd54a;opacity:0"></div><div class="p" data-dx="528" data-dy="-108" style="left:528px;top:548px;width:24px;height:24px;background:#fff;box-shadow:0 0 24px #fff;opacity:0"></div><div class="p" data-dx="337" data-dy="-22" style="left:532px;top:552px;width:17px;height:17px;background:#2fd27a;box-shadow:0 0 17px #2fd27a;opacity:0"></div></div></div></div>
+      <div id="z1" class="scene clip" data-start="3.836" data-duration="5.446" data-track-index="1"><div id="z1-i" class="inner"><div id="a-i" style="position:absolute;left:0;width:1080px;text-align:center;top:430px;font-size:200px;line-height:1;z-index:4;filter:drop-shadow(0 0 40px #2fd27aaa)">🚗</div><div id="a-z" class="t glow-g" style="top:650px;font-size:230px">7.681</div><div id="a-h" class="hand" style="position:absolute;left:540px;top:930px;font-size:76px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">BYD-Neuwagen</div><div id="a-k" style="position:absolute;left:140px;top:1020px;width:800px;height:140px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:58px;color:#fff;line-height:1.05">+91 % zum Vorjahr</div></div></div></div>
+      <div id="z2" class="scene clip" data-start="9.282" data-duration="4.89" data-track-index="1"><div id="z2-i" class="inner"><div id="b-k" style="position:absolute;left:90px;top:440px;width:900px;height:720px;border-radius:30px;background-color:#14181bee;background-image:linear-gradient(#ffffff10 1px, transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px),linear-gradient(#ffffff06 1px, transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:60px 60px,60px 60px,12px 12px,12px 12px;border:3px solid #ff8a1f66;box-shadow:0 0 60px #ff8a1f33, 0 30px 60px #000;z-index:2"><div style="position:absolute;left:36px;top:26px;font-weight:900;font-size:40px;color:#fff">Neuzulassungen November</div><div class="mono" style="position:absolute;left:36px;top:80px;font-size:26px;color:#8a949c">Deutschland</div></div><div id="b-a" style="position:absolute;left:230px;top:690px;width:230px;height:400px;border-radius:16px 16px 4px 4px;background:linear-gradient(180deg,#2fd27a,#2fd27a99);box-shadow:0 0 40px #2fd27a77;transform-origin:50% 100%;z-index:3"></div><div id="b-a-o" style="position:absolute;left:80px;width:530px;top:608px;text-align:center;font-weight:900;font-size:56px;color:#2fd27a;text-shadow:0 0 30px #2fd27a99;z-index:4">7.681</div><div class="mono" style="position:absolute;left:130px;width:430px;top:1104px;text-align:center;font-size:32px;color:#ffffffcc;z-index:4">BYD</div><div id="b-b" style="position:absolute;left:620px;top:762px;width:230px;height:328px;border-radius:16px 16px 4px 4px;background:linear-gradient(180deg,#8a949c,#8a949c99);box-shadow:0 0 40px #8a949c77;transform-origin:50% 100%;z-index:3"></div><div id="b-b-o" style="position:absolute;left:470px;width:530px;top:680px;text-align:center;font-weight:900;font-size:56px;color:#8a949c;text-shadow:0 0 30px #8a949c99;z-index:4">6.292</div><div class="mono" style="position:absolute;left:520px;width:430px;top:1104px;text-align:center;font-size:32px;color:#ffffffcc;z-index:4">Tesla</div></div></div>
+      <div id="z3" class="scene clip" data-start="14.172" data-duration="2.998" data-track-index="1"><div id="z3-i" class="inner"><div id="te-r" style="position:absolute;left:340px;top:380px;width:400px;height:400px;border-radius:50%;background:#16191b;border:10px solid #ff8a1f;box-shadow:0 0 80px #ff8a1f88, inset 0 0 40px #000;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2"><svg viewBox="0 0 100 100" style="width:60%;height:60%"><path d="M22 74 Q26 40 58 38 L58 22 L84 48 L58 74 L58 58 Q36 57 22 74 Z" fill="#ff8a1f"/></svg></div><div id="te-t" class="t " style="top:900px;font-size:66px">Schick das jemandem,<br/>der noch nie ein<br/>China-Auto fuhr!</div></div></div>
+      <div id="z4" class="scene clip" data-start="17.17" data-duration="4.392" data-track-index="1"><div id="z4-i" class="inner"><svg id="d5" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible;z-index:3;pointer-events:none"><circle cx="540" cy="740" r="230" fill="none" stroke="#ffffff14" stroke-width="90"/><path id="d5-0" d="M540.0 510.0 A230 230 0 0 1 625.0 526.3" fill="none" stroke="#ff4d4d" stroke-width="90" style="filter:drop-shadow(0 0 14px #ff4d4d88)"/><path id="d5-1" d="M631.3 528.9 A230 230 0 1 1 533.1 510.1" fill="none" stroke="#8a949c" stroke-width="90" style="filter:drop-shadow(0 0 14px #8a949c88)"/></svg><div id="d5-z" class="t glow-r" style="top:680px;font-size:130px">6 %+</div><div id="d5-h" class="hand" style="position:absolute;left:540px;top:1050px;font-size:62px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">Marktanteil China-Marken</div></div></div>
+      <div id="z5" class="scene clip" data-start="21.562" data-duration="5.195" data-track-index="1"><div id="z5-i" class="inner"><div id="l-k" style="position:absolute;left:240px;top:450px;width:600px;height:150px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:66px;color:#fff;line-height:1.05">Leapmotor</div></div><div id="l-z" class="t glow-g" style="top:680px;font-size:230px">+199 %</div><div id="l-h" class="hand" style="position:absolute;left:540px;top:1000px;font-size:70px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">auch MG legt zu</div></div></div>
+      <div id="z6" class="scene clip" data-start="26.757" data-duration="3.991" data-track-index="1"><div id="z6-i" class="inner"><div id="q7" style="position:absolute;left:105px;top:520px;z-index:3"><div class="q" style="position:absolute;left:0px;top:0px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:180px;top:0px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:360px;top:0px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:540px;top:0px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:720px;top:0px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div><div class="q" style="position:absolute;left:0px;top:180px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div><div class="q" style="position:absolute;left:180px;top:180px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div><div class="q" style="position:absolute;left:360px;top:180px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div><div class="q" style="position:absolute;left:540px;top:180px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div><div class="q" style="position:absolute;left:720px;top:180px;width:150px;height:150px;border-radius:33px;background:#8a949c;box-shadow:0 0 14px #8a949c88"></div></div><div id="q7-h" class="hand" style="position:absolute;left:540px;top:960px;font-size:70px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">4 von 10 rein elektrisch</div></div></div>
+      <div id="z7" class="scene clip" data-start="30.748" data-duration="4.638" data-track-index="1"><div id="z7-i" class="inner"><div id="y-k" style="position:absolute;left:340px;top:440px;width:400px;height:120px;border-radius:26px;border:6px solid #ff8a1f;background:#14181b;box-shadow:0 0 50px #ff8a1f55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:60px;color:#fff;line-height:1.05">BYD</div></div><div id="q8" style="position:absolute;left:105px;top:600px;z-index:3"><div class="q" style="position:absolute;left:0px;top:0px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:180px;top:0px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:360px;top:0px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:540px;top:0px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:720px;top:0px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:0px;top:180px;width:150px;height:150px;border-radius:33px;background:#ff8a1f;box-shadow:0 0 14px #ff8a1f88"></div><div class="q" style="position:absolute;left:180px;top:180px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:360px;top:180px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:540px;top:180px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div><div class="q" style="position:absolute;left:720px;top:180px;width:150px;height:150px;border-radius:33px;background:#2fd27a;box-shadow:0 0 14px #2fd27a88"></div></div><div id="q8-h" class="hand" style="position:absolute;left:540px;top:1040px;font-size:66px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">6 von 10 Plug-in-Hybride</div></div></div>
+      <div id="z8" class="scene clip" data-start="35.386" data-duration="3.958" data-track-index="1"><div id="z8-i" class="inner"><div id="f-i" style="position:absolute;left:0;width:1080px;text-align:center;top:430px;font-size:240px;line-height:1;z-index:4;filter:drop-shadow(0 0 40px #2fd27aaa)">🔌</div><div id="f-k" style="position:absolute;left:140px;top:720px;width:800px;height:150px;border-radius:26px;border:6px solid #2fd27a;background:#14181b;box-shadow:0 0 50px #2fd27a55;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:3"><div style="font-weight:900;font-size:60px;color:#fff;line-height:1.05">E-Auto-Förderung</div></div><div id="f-h" class="hand" style="position:absolute;left:540px;top:940px;font-size:72px;color:#ffd54a;transform:translateX(-50%) rotate(-3deg);text-shadow:0 0 24px #ffd54a88, 0 4px 0 #000;z-index:6">seit 2026 wieder da</div></div></div>
+      <div id="z9" class="scene clip" data-start="39.344" data-duration="4.106" data-track-index="1"><div id="z9-i" class="inner"><div id="hw-z" class="hand" style="position:absolute;left:200px;top:560px;width:680px;padding:34px 30px 40px;background:#ffd54a;color:#1a1a1a;font-size:86px;line-height:1.05;white-space:normal;text-align:center;transform:rotate(-3deg);box-shadow:0 24px 40px #000b, 0 0 60px #ffd54a44;border-radius:6px 6px 26px 6px;z-index:4"><div style="position:absolute;left:50%;top:-18px;width:140px;height:38px;margin-left:-70px;background:#ffffff55;transform:rotate(2deg)"></div>Keine Anlage&shy;beratung –<br/>nur eine Erklärung</div><div id="hw-s" style="position:absolute;left:640px;top:940px;padding:12px 34px;border:9px solid #ff8a1f;border-radius:18px;color:#ff8a1f;font-weight:900;font-size:70px;letter-spacing:4px;white-space:nowrap;transform:rotate(12deg);text-shadow:0 0 20px #ff8a1f88;box-shadow:0 0 30px #ff8a1f55, inset 0 0 30px #ff8a1f33;background:#0e1012cc;z-index:6">INFO</div></div></div>
+      <div id="z10" class="scene clip" data-start="0.0" data-duration="43.45" data-track-index="9"><div id="z10-i" class="inner"><div id="lb" style="position:absolute;left:0;top:1190px;width:1080px;height:90px;background:#0b0d0ef2;border-top:4px solid #2fd27a77;border-bottom:4px solid #2fd27a77;overflow:hidden;z-index:8"><div id="lb-s" class="mono" style="position:absolute;left:0;top:14px;white-space:nowrap;font-size:48px"><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD 7.681 > TESLA 6.292</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">BYD +91 % ZUM VORJAHR</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff4d4d">CHINA-MARKEN > 6 % MARKTANTEIL</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#2fd27a">LEAPMOTOR +199 %</span><span style="color:#ff8a1f">●</span><span style="margin:0 30px;color:#ff8a1f">E-AUTOS 38 % DER NEUWAGEN</span><span style="color:#ff8a1f">●</span></div></div></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="brand">HundeFinanzTv</div>
+      <div id="flash"></div>
+      <div id="frame"></div>
+      <div id="captions" data-track-kind="captions">
+        <div id="c1" class="cap clip" data-start="0.0" data-duration="1.154" data-track-index="2"><span id="w1-0">BYD</span> <span id="w1-1">hat</span> <span id="w1-2">im</span> <span id="w1-3">November</span> </div>
+        <div id="c2" class="cap clip" data-start="1.154" data-duration="1.519" data-track-index="2"><span id="w2-0">in</span> <span id="w2-1">Deutschland</span> <span id="w2-2">mehr</span> <span id="w2-3">Autos</span> </div>
+        <div id="c3" class="cap clip" data-start="2.673" data-duration="1.163" data-track-index="2"><span id="w3-0">zugelassen</span> <span id="w3-1">als</span> <span id="w3-2">Tesla</span> </div>
+        <div id="c4" class="cap clip" data-start="3.836" data-duration="2.156" data-track-index="2"><span id="w4-0">Es</span> <span id="w4-1">waren</span> <span id="w4-2">7.681</span> <span id="w4-3">Neuwagen,</span> </div>
+        <div id="c5" class="cap clip" data-start="5.992" data-duration="1.766" data-track-index="2"><span id="w5-0">rund</span> <span id="w5-1">91</span> <span id="w5-2">Prozent</span> <span id="w5-3">mehr</span> </div>
+        <div id="c6" class="cap clip" data-start="7.758" data-duration="1.524" data-track-index="2"><span id="w6-0">als</span> <span id="w6-1">vor</span> <span id="w6-2">einem</span> <span id="w6-3">Jahr</span> </div>
+        <div id="c7" class="cap clip" data-start="9.282" data-duration="1.563" data-track-index="2"><span id="w7-0">Tesla</span> <span id="w7-1">kam</span> <span id="w7-2">im</span> <span id="w7-3">selben</span> </div>
+        <div id="c8" class="cap clip" data-start="10.845" data-duration="1.727" data-track-index="2"><span id="w8-0">Monat</span> <span id="w8-1">auf</span> <span id="w8-2">6.292</span> <span id="w8-3">Autos</span> </div>
+        <div id="c9" class="cap clip" data-start="12.572" data-duration="1.6" data-track-index="2"><span id="w9-0">und</span> <span id="w9-1">damit</span> <span id="w9-2">auf</span> <span id="w9-3">weniger</span> </div>
+        <div id="c10" class="cap clip" data-start="14.172" data-duration="0.843" data-track-index="2"><span id="w10-0">Schick</span> <span id="w10-1">das</span> <span id="w10-2">jemandem,</span> </div>
+        <div id="c11" class="cap clip" data-start="15.015" data-duration="1.408" data-track-index="2"><span id="w11-0">der</span> <span id="w11-1">noch</span> <span id="w11-2">nie</span> <span id="w11-3">ein</span> <span id="w11-4">chinesisches</span> </div>
+        <div id="c12" class="cap clip" data-start="16.423" data-duration="0.747" data-track-index="2"><span id="w12-0">Auto</span> <span id="w12-1">gefahren</span> <span id="w12-2">ist</span> </div>
+        <div id="c13" class="cap clip" data-start="17.17" data-duration="1.179" data-track-index="2"><span id="w13-0">Jetzt</span> <span id="w13-1">wird</span> <span id="w13-2">es</span> <span id="w13-3">spannend:</span> </div>
+        <div id="c14" class="cap clip" data-start="18.349" data-duration="0.857" data-track-index="2"><span id="w14-0">Chinesische</span> <span id="w14-1">Marken</span> </div>
+        <div id="c15" class="cap clip" data-start="19.206" data-duration="1.039" data-track-index="2"><span id="w15-0">haben</span> <span id="w15-1">zusammen</span> <span id="w15-2">mehr</span> </div>
+        <div id="c16" class="cap clip" data-start="20.245" data-duration="1.317" data-track-index="2"><span id="w16-0">als</span> <span id="w16-1">6</span> <span id="w16-2">Prozent</span> <span id="w16-3">Marktanteil</span> </div>
+        <div id="c17" class="cap clip" data-start="21.562" data-duration="1.522" data-track-index="2"><span id="w17-0">Auch</span> <span id="w17-1">MG</span> <span id="w17-2">und</span> <span id="w17-3">Leapmotor</span> </div>
+        <div id="c18" class="cap clip" data-start="23.084" data-duration="1.225" data-track-index="2"><span id="w18-0">legen</span> <span id="w18-1">kräftig</span> <span id="w18-2">zu,</span> </div>
+        <div id="c19" class="cap clip" data-start="24.309" data-duration="1.347" data-track-index="2"><span id="w19-0">Leapmotor</span> <span id="w19-1">sogar</span> <span id="w19-2">um</span> </div>
+        <div id="c20" class="cap clip" data-start="25.656" data-duration="1.101" data-track-index="2"><span id="w20-0">fast</span> <span id="w20-1">200</span> <span id="w20-2">Prozent</span> </div>
+        <div id="c21" class="cap clip" data-start="26.757" data-duration="1.17" data-track-index="2"><span id="w21-0">Fast</span> <span id="w21-1">vier</span> <span id="w21-2">von</span> <span id="w21-3">zehn</span> <span id="w21-4">neuen</span> </div>
+        <div id="c22" class="cap clip" data-start="27.927" data-duration="1.32" data-track-index="2"><span id="w22-0">Autos</span> <span id="w22-1">in</span> <span id="w22-2">Deutschland</span> <span id="w22-3">sind</span> </div>
+        <div id="c23" class="cap clip" data-start="29.247" data-duration="1.501" data-track-index="2"><span id="w23-0">inzwischen</span> <span id="w23-1">reine</span> <span id="w23-2">Elektroautos</span> </div>
+        <div id="c24" class="cap clip" data-start="30.748" data-duration="0.755" data-track-index="2"><span id="w24-0">Bei</span> <span id="w24-1">BYD</span> <span id="w24-2">sind</span> </div>
+        <div id="c25" class="cap clip" data-start="31.503" data-duration="1.243" data-track-index="2"><span id="w25-0">aber</span> <span id="w25-1">sechs</span> <span id="w25-2">von</span> <span id="w25-3">zehn</span> </div>
+        <div id="c26" class="cap clip" data-start="32.746" data-duration="1.44" data-track-index="2"><span id="w26-0">Autos</span> <span id="w26-1">Plug‑in‑Hybride,</span> </div>
+        <div id="c27" class="cap clip" data-start="34.186" data-duration="1.2" data-track-index="2"><span id="w27-0">keine</span> <span id="w27-1">reinen</span> <span id="w27-2">Stromer</span> </div>
+        <div id="c28" class="cap clip" data-start="35.386" data-duration="1.308" data-track-index="2"><span id="w28-0">Dazu</span> <span id="w28-1">hilft</span> <span id="w28-2">die</span> <span id="w28-3">staatliche</span> </div>
+        <div id="c29" class="cap clip" data-start="36.694" data-duration="0.928" data-track-index="2"><span id="w29-0">E‑Auto‑Förderung,</span> </div>
+        <div id="c30" class="cap clip" data-start="37.622" data-duration="0.983" data-track-index="2"><span id="w30-0">die</span> <span id="w30-1">es</span> <span id="w30-2">seit</span> <span id="w30-3">diesem</span> </div>
+        <div id="c31" class="cap clip" data-start="38.605" data-duration="0.739" data-track-index="2"><span id="w31-0">Jahr</span> <span id="w31-1">wieder</span> <span id="w31-2">gibt</span> </div>
+        <div id="c32" class="cap clip" data-start="39.344" data-duration="1.24" data-track-index="2"><span id="w32-0">Kurzer</span> <span id="w32-1">Hinweis:</span> <span id="w32-2">Das</span> <span id="w32-3">ist</span> </div>
+        <div id="c33" class="cap clip" data-start="40.584" data-duration="1.254" data-track-index="2"><span id="w33-0">keine</span> <span id="w33-1">Anlageberatung,</span> </div>
+        <div id="c34" class="cap clip" data-start="41.838" data-duration="1.006" data-track-index="2"><span id="w34-0">nur</span> <span id="w34-1">eine</span> <span id="w34-2">Erklärung</span> </div>
+      </div>
+      <audio id="voice" src="assets/mix.wav" data-start="0" data-duration="43.45" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const pop = (sel, at) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.2)" }, at);
+      const slam = (sel, at) => tl.fromTo(sel, { scale: 2.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.28, ease: "power4.in" }, at);
+      const shake = (sel, at) => tl.fromTo(sel, { x: -14 }, { x: 14, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, at);
+      const draw = (sel, at, dur) => {
+        const len = document.querySelector(sel).getTotalLength();
+        tl.fromTo(sel, { strokeDasharray: len, strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.out" }, at);
+      };
+      const zaehl = (sel, von, bis, at, dur, nach) => {
+        const o = { v: von };
+        tl.fromTo(o, { v: von }, { v: bis, duration: dur, ease: "power2.out", onUpdate: () => {
+          document.querySelector(sel).textContent = Math.round(o.v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (nach || ""); }, immediateRender: false }, at);
+      };
+      const flash = (at, st) => tl.fromTo("#flash", { opacity: st || 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, at);
+      const burst = (sel, at, dur) => tl.fromTo(sel + " .p", { x: 0, y: 0, scale: 1.4, opacity: 1 },
+        { x: (i, el) => +el.dataset.dx, y: (i, el) => +el.dataset.dy, scale: 0.2, opacity: 0, duration: dur || 1.0, ease: "power3.out", immediateRender: false }, at);
+      const letters = (sel, at) => tl.fromTo(sel + " .l", { y: 140, opacity: 0, rotation: 12, scale: 0.6 },
+        { y: 0, opacity: 1, rotation: 0, scale: 1, duration: 0.45, stagger: 0.035, ease: "back.out(2.2)" }, at);
+      const glitch = (sel, at) => tl.fromTo(sel, { x: -22, skewX: 18 }, { x: 0, skewX: 0, duration: 0.24, ease: "steps(6)" }, at);
+      tl.fromTo("#z0-i", { scale: 1.0 }, { scale: 1.06, duration: 3.836, ease: "none" }, 0.0);
+      const wachs = (sel, at, dur) => tl.fromTo(sel, { scaleY: 0 }, { scaleY: 1, duration: dur || 0.6, ease: "power3.out" }, at); const spann = (sel, at) => { tl.fromTo(sel + "-f", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, at); tl.fromTo(sel + "-a", { scale: 0 }, { scale: 1, duration: 0.25, ease: "back.out(2)" }, at); tl.fromTo(sel + "-b", { x: -200, scale: 0 }, { x: 0, scale: 1, duration: 0.6, ease: "power3.out" }, at); }; const lauf = (sel, at, dur) => tl.fromTo(sel + "-s", { x: 0 }, { x: -1400, duration: dur, ease: "none" }, at); const blink = (sel, at) => { tl.fromTo(sel + " .rk", { y: 120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, stagger: 0.08, ease: "back.out(1.6)" }, at); tl.fromTo(sel + " .led", { opacity: 0.2 }, { opacity: 1, duration: 0.18, stagger: { each: 0.02, repeat: 7, yoyo: true }, ease: "none" }, at + 0.4); }; const stempeln = (sel, at) => tl.fromTo(sel, { scale: 3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, at); pop("#c1", 0.0); pop("#c2", 1.154 - 0.3); slam("#h1", 1.154 + 0.1); burst("#h-p", 1.154 + 0.2); pop("#h-h", 1.154 + 0.5); stempeln("#h-s", 2.673 + 0.2);
+      tl.fromTo("#z1-i", { scale: 1.0 }, { scale: 1.06, duration: 5.446, ease: "none" }, 3.836);
+      pop("#a-i", 3.836); slam("#a-z", 3.836 + 0.15); pop("#a-h", 3.836 + 0.6); pop("#a-k", 5.992 + 0.2);
+      tl.fromTo("#z2-i", { scale: 1.0 }, { scale: 1.06, duration: 4.89, ease: "none" }, 9.282);
+      pop("#b-k", 9.282); wachs("#b-a", 9.282 + 0.2, 0.6); pop("#b-a-o", 9.282 + 0.7); wachs("#b-b", 10.845 - 0.4, 0.6); pop("#b-b-o", 10.845 + 0.2);
+      tl.fromTo("#z3-i", { scale: 1.0 }, { scale: 1.06, duration: 2.998, ease: "none" }, 14.172);
+      pop("#te-r", 14.172); tl.fromTo("#te-r", { rotation: -8 }, { rotation: 8, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 14.172 + 0.4); pop("#te-t", 14.172 + 0.6);
+      tl.fromTo("#z4-i", { scale: 1.0 }, { scale: 1.06, duration: 4.392, ease: "none" }, 17.17);
+      draw("#d5-0", 18.349, 0.7); draw("#d5-1", 18.349 + 0.2, 0.9); slam("#d5-z", 20.245 - 0.4); pop("#d5-h", 20.245);
+      tl.fromTo("#z5-i", { scale: 1.0 }, { scale: 1.06, duration: 5.195, ease: "none" }, 21.562);
+      pop("#l-k", 21.562 + 0.3); slam("#l-z", 25.656 - 0.5); pop("#l-h", 21.562 + 1.0);
+      tl.fromTo("#z6-i", { scale: 1.0 }, { scale: 1.06, duration: 3.991, ease: "none" }, 26.757);
+      tl.fromTo("#q7 .q", { scale: 0 }, { scale: 1, duration: 0.3, stagger: 0.12, ease: "back.out(1.6)" }, 26.757 + 0.3); pop("#q7-h", 29.247);
+      tl.fromTo("#z7-i", { scale: 1.0 }, { scale: 1.06, duration: 4.638, ease: "none" }, 30.748);
+      pop("#y-k", 30.748); tl.fromTo("#q8 .q", { scale: 0 }, { scale: 1, duration: 0.3, stagger: 0.12, ease: "back.out(1.6)" }, 31.503); pop("#q8-h", 32.746);
+      tl.fromTo("#z8-i", { scale: 1.0 }, { scale: 1.06, duration: 3.958, ease: "none" }, 35.386);
+      pop("#f-i", 35.386); pop("#f-k", 36.694 - 0.3); pop("#f-h", 38.605 - 0.3);
+      tl.fromTo("#z9-i", { scale: 1.0 }, { scale: 1.06, duration: 4.106, ease: "none" }, 39.344);
+      tl.fromTo("#hw-z", { y: -500, rotation: -20, opacity: 0 }, { y: 0, rotation: -3, opacity: 1, duration: 0.5, ease: "back.out(1.4)" }, 39.344); stempeln("#hw-s", 40.584);
+      tl.fromTo("#z10-i", { scale: 1.0 }, { scale: 1.06, duration: 43.45, ease: "none" }, 0.0);
+      tl.fromTo("#lb-s", { x: 0 }, { x: -3910, duration: 43.45, ease: "none" }, 0);
+      tl.fromTo("#w1-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.0);
+      tl.to("#w1-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.231);
+      tl.fromTo("#w1-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.231);
+      tl.to("#w1-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.462);
+      tl.fromTo("#w1-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.462);
+      tl.to("#w1-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 0.635);
+      tl.fromTo("#w1-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 0.635);
+      tl.fromTo("#w2-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.154);
+      tl.to("#w2-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 1.329);
+      tl.fromTo("#w2-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 1.329);
+      tl.to("#w2-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.03);
+      tl.fromTo("#w2-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.03);
+      tl.to("#w2-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 2.322);
+      tl.fromTo("#w2-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.322);
+      tl.fromTo("#w3-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 2.673);
+      tl.to("#w3-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.282);
+      tl.fromTo("#w3-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.282);
+      tl.to("#w3-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 3.504);
+      tl.fromTo("#w3-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.504);
+      tl.fromTo("#w4-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 3.836);
+      tl.to("#w4-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.095);
+      tl.fromTo("#w4-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.095);
+      tl.to("#w4-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 4.612);
+      tl.fromTo("#w4-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 4.612);
+      tl.to("#w4-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 5.13);
+      tl.fromTo("#w4-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.13);
+      tl.fromTo("#w5-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 5.992);
+      tl.to("#w5-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.412);
+      tl.fromTo("#w5-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.412);
+      tl.to("#w5-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 6.665);
+      tl.fromTo("#w5-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 6.665);
+      tl.to("#w5-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 7.338);
+      tl.fromTo("#w5-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.338);
+      tl.fromTo("#w6-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 7.758);
+      tl.to("#w6-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.079);
+      tl.fromTo("#w6-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.079);
+      tl.to("#w6-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.4);
+      tl.fromTo("#w6-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.4);
+      tl.to("#w6-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 8.881);
+      tl.fromTo("#w6-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 8.881);
+      tl.fromTo("#w7-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.282);
+      tl.to("#w7-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 9.751);
+      tl.fromTo("#w7-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 9.751);
+      tl.to("#w7-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.063);
+      tl.fromTo("#w7-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.063);
+      tl.to("#w7-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 10.298);
+      tl.fromTo("#w7-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.298);
+      tl.fromTo("#w8-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 10.845);
+      tl.to("#w8-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.316);
+      tl.fromTo("#w8-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.316);
+      tl.to("#w8-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 11.63);
+      tl.fromTo("#w8-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 11.63);
+      tl.to("#w8-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.101);
+      tl.fromTo("#w8-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.101);
+      tl.fromTo("#w9-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.572);
+      tl.to("#w9-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 12.863);
+      tl.fromTo("#w9-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 12.863);
+      tl.to("#w9-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.299);
+      tl.fromTo("#w9-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.299);
+      tl.to("#w9-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 13.59);
+      tl.fromTo("#w9-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 13.59);
+      tl.fromTo("#w10-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.172);
+      tl.to("#w10-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.453);
+      tl.fromTo("#w10-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.453);
+      tl.to("#w10-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 14.614);
+      tl.fromTo("#w10-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 14.614);
+      tl.fromTo("#w11-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.015);
+      tl.to("#w11-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.203);
+      tl.fromTo("#w11-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.203);
+      tl.to("#w11-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.437);
+      tl.fromTo("#w11-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.437);
+      tl.to("#w11-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.625);
+      tl.fromTo("#w11-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.625);
+      tl.to("#w11-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 15.813);
+      tl.fromTo("#w11-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 15.813);
+      tl.fromTo("#w12-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.423);
+      tl.to("#w12-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 16.63);
+      tl.fromTo("#w12-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 16.63);
+      tl.to("#w12-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.004);
+      tl.fromTo("#w12-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.004);
+      tl.fromTo("#w13-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.17);
+      tl.to("#w13-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.465);
+      tl.fromTo("#w13-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.465);
+      tl.to("#w13-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.71);
+      tl.fromTo("#w13-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.71);
+      tl.to("#w13-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 17.858);
+      tl.fromTo("#w13-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 17.858);
+      tl.fromTo("#w14-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.349);
+      tl.to("#w14-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 18.89);
+      tl.fromTo("#w14-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 18.89);
+      tl.fromTo("#w15-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.206);
+      tl.to("#w15-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.518);
+      tl.fromTo("#w15-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.518);
+      tl.to("#w15-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 19.985);
+      tl.fromTo("#w15-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 19.985);
+      tl.fromTo("#w16-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.245);
+      tl.to("#w16-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.448);
+      tl.fromTo("#w16-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.448);
+      tl.to("#w16-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.549);
+      tl.fromTo("#w16-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.549);
+      tl.to("#w16-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 20.954);
+      tl.fromTo("#w16-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 20.954);
+      tl.fromTo("#w17-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.562);
+      tl.to("#w17-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 21.908);
+      tl.fromTo("#w17-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 21.908);
+      tl.to("#w17-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.115);
+      tl.fromTo("#w17-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.115);
+      tl.to("#w17-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 22.392);
+      tl.fromTo("#w17-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 22.392);
+      tl.fromTo("#w18-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.084);
+      tl.to("#w18-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 23.492);
+      tl.fromTo("#w18-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 23.492);
+      tl.to("#w18-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 24.037);
+      tl.fromTo("#w18-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.037);
+      tl.fromTo("#w19-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 24.309);
+      tl.to("#w19-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.018);
+      tl.fromTo("#w19-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.018);
+      tl.to("#w19-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.443);
+      tl.fromTo("#w19-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.443);
+      tl.fromTo("#w20-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.656);
+      tl.to("#w20-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 25.98);
+      tl.fromTo("#w20-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 25.98);
+      tl.to("#w20-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.239);
+      tl.fromTo("#w20-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.239);
+      tl.fromTo("#w21-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.757);
+      tl.to("#w21-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 26.991);
+      tl.fromTo("#w21-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 26.991);
+      tl.to("#w21-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.225);
+      tl.fromTo("#w21-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.225);
+      tl.to("#w21-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.412);
+      tl.fromTo("#w21-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.412);
+      tl.to("#w21-3", { color: "#ffffff", scale: 1, duration: 0.08 }, 27.646);
+      tl.fromTo("#w21-4", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.646);
+      tl.fromTo("#w22-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 27.927);
+      tl.to("#w22-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.232);
+      tl.fromTo("#w22-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.232);
+      tl.to("#w22-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.384);
+      tl.fromTo("#w22-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.384);
+      tl.to("#w22-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 28.993);
+      tl.fromTo("#w22-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 28.993);
+      tl.fromTo("#w23-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.247);
+      tl.to("#w23-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 29.797);
+      tl.fromTo("#w23-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 29.797);
+      tl.to("#w23-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.098);
+      tl.fromTo("#w23-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.098);
+      tl.fromTo("#w24-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.748);
+      tl.to("#w24-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 30.98);
+      tl.fromTo("#w24-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 30.98);
+      tl.to("#w24-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.213);
+      tl.fromTo("#w24-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.213);
+      tl.fromTo("#w25-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.503);
+      tl.to("#w25-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 31.814);
+      tl.fromTo("#w25-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 31.814);
+      tl.to("#w25-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.187);
+      tl.fromTo("#w25-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.187);
+      tl.to("#w25-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 32.435);
+      tl.fromTo("#w25-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.435);
+      tl.fromTo("#w26-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 32.746);
+      tl.to("#w26-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 33.122);
+      tl.fromTo("#w26-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 33.122);
+      tl.fromTo("#w27-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.186);
+      tl.to("#w27-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.529);
+      tl.fromTo("#w27-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.529);
+      tl.to("#w27-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 34.929);
+      tl.fromTo("#w27-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 34.929);
+      tl.fromTo("#w28-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.386);
+      tl.to("#w28-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.638);
+      tl.fromTo("#w28-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.638);
+      tl.to("#w28-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 35.939);
+      tl.fromTo("#w28-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 35.939);
+      tl.to("#w28-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 36.141);
+      tl.fromTo("#w28-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.141);
+      tl.fromTo("#w29-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 36.694);
+      tl.fromTo("#w30-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.622);
+      tl.to("#w30-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.829);
+      tl.fromTo("#w30-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.829);
+      tl.to("#w30-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 37.984);
+      tl.fromTo("#w30-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 37.984);
+      tl.to("#w30-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.243);
+      tl.fromTo("#w30-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.243);
+      tl.fromTo("#w31-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.605);
+      tl.to("#w31-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 38.822);
+      tl.fromTo("#w31-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 38.822);
+      tl.to("#w31-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.127);
+      tl.fromTo("#w31-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.127);
+      tl.fromTo("#w32-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.344);
+      tl.to("#w32-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 39.706);
+      tl.fromTo("#w32-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 39.706);
+      tl.to("#w32-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.171);
+      tl.fromTo("#w32-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.171);
+      tl.to("#w32-2", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.377);
+      tl.fromTo("#w32-3", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.377);
+      tl.fromTo("#w33-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.584);
+      tl.to("#w33-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 40.926);
+      tl.fromTo("#w33-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 40.926);
+      tl.fromTo("#w34-0", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 41.838);
+      tl.to("#w34-0", { color: "#ffffff", scale: 1, duration: 0.08 }, 42.05);
+      tl.fromTo("#w34-1", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.05);
+      tl.to("#w34-1", { color: "#ffffff", scale: 1, duration: 0.08 }, 42.315);
+      tl.fromTo("#w34-2", { color: "#ffffff", scale: 1 }, { color: "#ff8a1f", scale: 1.06, duration: 0.08 }, 42.315);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
