@@ -1,0 +1,45 @@
+{
+ "name": "shop-x8-puzzle",
+ "produkt": {
+  "bild": "shop/produkte/puzzle/rosa-zu.png",
+  "preis": "",
+  "sterne": "4,4",
+  "verkauft": "1.335× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4.62,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.62,
+   "bg": "hell",
+   "titel": "*Rätsel*|statt Napf",
+   "hund": "puzzle-stolz"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.52,
+   "bg": "hell",
+   "titel": "Erst|*knobeln*",
+   "hund": "puzzle-nase"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.88,
+   "bg": "hell",
+   "titel": "Müde und|*zufrieden*",
+   "hund": "puzzle-satt"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.96,
+   "bg": "hell",
+   "titel": "Auch für|*Welpen*",
+   "hund": "puzzle-welpe"
+  }
+ ],
+ "stimme": true
+}

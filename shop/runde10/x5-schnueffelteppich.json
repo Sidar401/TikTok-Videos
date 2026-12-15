@@ -1,0 +1,45 @@
+{
+ "name": "shop-x5-schnueffelteppich",
+ "produkt": {
+  "bild": "shop/produkte/schnueffelteppich/oben.png",
+  "preis": "",
+  "sterne": "4,7",
+  "verkauft": "826× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 5.02,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 3.1,
+   "bg": "hell",
+   "titel": "*Unterschätzt*",
+   "hund": "teppich-wartet"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.12,
+   "bg": "hell",
+   "titel": "In Ruhe|*schnüffeln*",
+   "hund": "teppich-sucht"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.28,
+   "bg": "hell",
+   "titel": "Müde|*ohne* Regen",
+   "hund": "regenmantel"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.16,
+   "bg": "hell",
+   "titel": "*4,7 Sterne*",
+   "hund": "teppich-schlaeft"
+  }
+ ],
+ "stimme": true
+}

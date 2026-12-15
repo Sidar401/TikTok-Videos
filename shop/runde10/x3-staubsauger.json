@@ -1,0 +1,45 @@
+{
+ "name": "shop-x3-staubsauger",
+ "produkt": {
+  "bild": "shop/produkte/staubsauger/groesse.png",
+  "preis": "",
+  "sterne": "4,2",
+  "verkauft": "21.400× verkauft",
+  "cta": "Jetzt hier tippen",
+  "badge": "Bestseller",
+  "endfarbe": "orange"
+ },
+ "ende": 4.86,
+ "endkarte": "pfeil",
+ "szenen": [
+  {
+   "typ": "titel",
+   "dur": 2.94,
+   "bg": "hell",
+   "titel": "Kaum größer|als dein *Handy*",
+   "hund": "shop/produkte/staubsauger/groesse"
+  },
+  {
+   "typ": "titel",
+   "dur": 3.44,
+   "bg": "hell",
+   "titel": "Einmal|*drüber*",
+   "hund": "sauger-haare"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.72,
+   "bg": "hell",
+   "titel": "Saugt *und*|pustet",
+   "hund": "shop/produkte/staubsauger/blasen"
+  },
+  {
+   "typ": "titel",
+   "dur": 2.56,
+   "bg": "hell",
+   "titel": "*21.400×*|verkauft",
+   "hund": "sauger-sauber"
+  }
+ ],
+ "stimme": true
+}
