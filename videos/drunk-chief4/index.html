@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+      #root { position: relative; width: 1080px; height: 1920px; background: #000; overflow: hidden; }
+      #film { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+      .cap { position: absolute; left: 0; top: 1060px; width: 1080px; height: 200px; display: flex;
+              align-items: center; justify-content: center; z-index: 20; }
+      .cap .w { display: inline-block; font-family: "Archivo Black", sans-serif; font-size: 104px; color: #fff;
+                letter-spacing: 1px; -webkit-text-stroke: 10px #000; paint-order: stroke fill;
+                text-shadow: 0 8px 0 rgba(0,0,0,0.55); }
+      .cap .y { color: #e9ff3b; }
+      .pop { position: absolute; left: 0; width: 1080px; height: 200px; display: flex; align-items: center;
+              justify-content: center; z-index: 19; }
+      .pop .pw { display: inline-block; font-family: "Archivo Black", sans-serif; font-size: 96px; color: #ff4d3a;
+                 -webkit-text-stroke: 9px #fff; paint-order: stroke fill; text-shadow: 0 7px 0 rgba(0,0,0,0.5); }
+      #meter { position: absolute; left: 190px; top: 520px; width: 700px; height: 330px; z-index: 15;
+                background: #121212; border: 10px solid #2b2b2b; border-radius: 28px;
+                box-shadow: 0 20px 50px rgba(0,0,0,0.6); }
+      #meter .lab { position: absolute; left: 44px; top: 30px; font-family: "Archivo Black", sans-serif;
+                     font-size: 40px; color: #bbb; letter-spacing: 3px; }
+      #meter .lab2 { position: absolute; right: 44px; top: 30px; font-family: "Archivo Black", sans-serif;
+                      font-size: 40px; color: #bbb; letter-spacing: 3px; }
+      #meter .num { position: absolute; left: 0; width: 700px; top: 105px; text-align: center;
+                     font-family: "Archivo Black", sans-serif; font-size: 100px; color: #ff3b30;
+                     text-shadow: 0 0 30px rgba(255,59,48,0.6); }
+      #follow { position: absolute; left: 430px; top: 300px; width: 220px; height: 260px; z-index: 18; }
+      #follow .av { position: absolute; left: 0; top: 0; width: 220px; height: 220px; border-radius: 50%;
+                     border: 8px solid #fff; background: #f5d33a; overflow: hidden; }
+      #follow .av img { width: 100%; height: 100%; object-fit: cover; }
+      #follow .badge { position: absolute; left: 80px; top: 186px; width: 64px; height: 64px; border-radius: 50%;
+                        background: #fe2c55; color: #fff; font-family: "Archivo Black", sans-serif; font-size: 50px;
+                        line-height: 62px; text-align: center; border: 5px solid #fff; }
+      #follow .ok { background: #fff; color: #fe2c55; }
+      #part { position: absolute; left: 56px; top: 240px; z-index: 17; padding: 10px 26px; border-radius: 18px;
+              background: #fe2c55; color: #fff; font-family: "Archivo Black", sans-serif; font-size: 48px;
+              letter-spacing: 2px; border: 5px solid #fff; box-shadow: 0 8px 0 rgba(0,0,0,0.45); }
+      .big { position: absolute; left: 0; width: 1080px; display: flex; flex-direction: column; align-items: center;
+             z-index: 21; font-family: "Archivo Black", sans-serif; }
+      .big .t1 { font-size: 170px; color: #e9ff3b; -webkit-text-stroke: 14px #000; paint-order: stroke fill;
+                 text-shadow: 0 12px 0 rgba(0,0,0,0.55); }
+      .big .t2 { margin-top: 10px; font-size: 64px; color: #fff; background: #fe2c55; padding: 14px 40px;
+                 border-radius: 24px; border: 6px solid #fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-start="0" data-duration="64.5">
+      <video id="film" class="clip" src="assets/scene.mp4" data-start="0" data-duration="64.5" data-track-index="0" muted playsinline></video>
+      <audio id="voice" class="clip" src="assets/voice.wav" data-start="0" data-track-index="1" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music.wav" data-start="0" data-duration="64.5" data-track-index="2" data-volume="0.13" data-fade-out="1"></audio>
+      <div id="follow" class="clip" data-start="32.0" data-duration="3.9" data-track-index="4">
+        <div class="inner">
+          <div class="av"><img src="assets/avatar.png" alt="" /></div>
+          <div class="badge plus">+</div>
+          <div class="badge ok" style="opacity:0">&#10003;</div>
+        </div>
+      </div>
+      <div id="part" class="clip" data-start="0" data-duration="64.5" data-track-index="5">PART 4</div>
+      <div id="end" class="clip big" data-start="62.6" data-duration="1.9" data-track-index="6" style="top:430px">
+        <div class="t1">THE END?</div><div class="t2">FOLLOW &#10132;</div>
+      </div>
+      <div id="start" class="clip big" data-start="0" data-duration="2.2" data-track-index="7" style="top:430px">
+        <div class="t1">PART 4</div>
+      </div>
+      <div id="caps" data-track-kind="captions">
+      <div id="p0" class="clip pop" data-start="5.0" data-duration="0.9" style="top:380px"><span class="pw" style="transform:rotate(-8deg)">BONK!</span></div>
+      <div id="p1" class="clip pop" data-start="5.8" data-duration="0.9" style="top:560px"><span class="pw" style="transform:rotate(8deg)">BONK!</span></div>
+      <div id="p2" class="clip pop" data-start="10.9" data-duration="1.6" style="top:360px"><span class="pw" style="transform:rotate(-5deg)">CRUNCH CRUNCH</span></div>
+      <div id="p3" class="clip pop" data-start="17.0" data-duration="1.0" style="top:380px"><span class="pw" style="transform:rotate(6deg)">CLICK!</span></div>
+      <div id="p4" class="clip pop" data-start="21.0" data-duration="1.5" style="top:360px"><span class="pw" style="transform:rotate(-5deg)">SNIFF SNIFF</span></div>
+      <div id="p5" class="clip pop" data-start="30.05" data-duration="1.4" style="top:360px"><span class="pw" style="transform:rotate(6deg)">ZAAAP!!</span></div>
+      <div id="p6" class="clip pop" data-start="42.22" data-duration="0.9" style="top:380px"><span class="pw" style="transform:rotate(-6deg)">HIC!</span></div>
+      <div id="p7" class="clip pop" data-start="49.3" data-duration="1.6" style="top:360px"><span class="pw" style="transform:rotate(4deg)">SNORE...</span></div>
+      <div id="p8" class="clip pop" data-start="60.6" data-duration="0.9" style="top:380px"><span class="pw" style="transform:rotate(6deg)">HIC!</span></div>
+      <div id="p9" class="clip pop" data-start="62.3" data-duration="1.0" style="top:640px"><span class="pw" style="transform:rotate(-6deg)">WOOF!</span></div>
+      <div id="c0" class="clip cap" data-start="0.0" data-duration="0.32"><span class="w">YOU'RE</span></div>
+      <div id="c1" class="clip cap" data-start="0.32" data-duration="0.48"><span class="w">F*CKING</span></div>
+      <div id="c2" class="clip cap" data-start="0.8" data-duration="0.68"><span class="w y">DRUNK</span></div>
+      <div id="c3" class="clip cap" data-start="1.48" data-duration="0.12"><span class="w">AND</span></div>
+      <div id="c4" class="clip cap" data-start="1.6" data-duration="0.16"><span class="w">YOU</span></div>
+      <div id="c5" class="clip cap" data-start="1.76" data-duration="0.2"><span class="w">JUST</span></div>
+      <div id="c6" class="clip cap" data-start="1.96" data-duration="0.2"><span class="w y">TURNED</span></div>
+      <div id="c7" class="clip cap" data-start="2.16" data-duration="0.16"><span class="w">OFF</span></div>
+      <div id="c8" class="clip cap" data-start="2.32" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c9" class="clip cap" data-start="2.48" data-duration="0.32"><span class="w">WHOLE</span></div>
+      <div id="c10" class="clip cap" data-start="2.8" data-duration="0.8"><span class="w y">CITY</span></div>
+      <div id="c11" class="clip cap" data-start="3.6" data-duration="0.36"><span class="w">IT'S</span></div>
+      <div id="c12" class="clip cap" data-start="3.96" data-duration="0.2"><span class="w">SO</span></div>
+      <div id="c13" class="clip cap" data-start="4.16" data-duration="0.56"><span class="w y">DARK</span></div>
+      <div id="c14" class="clip cap" data-start="4.72" data-duration="0.36"><span class="w">EVERYBODY</span></div>
+      <div id="c15" class="clip cap" data-start="5.08" data-duration="0.36"><span class="w y">BUMPS</span></div>
+      <div id="c16" class="clip cap" data-start="5.44" data-duration="0.24"><span class="w">INTO</span></div>
+      <div id="c17" class="clip cap" data-start="5.68" data-duration="1.19"><span class="w">EVERYBODY</span></div>
+      <div id="c18" class="clip cap" data-start="6.87" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c19" class="clip cap" data-start="7.03" data-duration="0.24"><span class="w y">REAL</span></div>
+      <div id="c20" class="clip cap" data-start="7.27" data-duration="0.28"><span class="w y">MAYOR</span></div>
+      <div id="c21" class="clip cap" data-start="7.55" data-duration="0.84"><span class="w y">SCREAMS</span></div>
+      <div id="c22" class="clip cap" data-start="8.39" data-duration="0.2"><span class="w y">WHO</span></div>
+      <div id="c23" class="clip cap" data-start="8.59" data-duration="0.28"><span class="w y">DID</span></div>
+      <div id="c24" class="clip cap" data-start="8.87" data-duration="0.72"><span class="w y">THIS</span></div>
+      <div id="c25" class="clip cap" data-start="9.59" data-duration="0.56"><span class="w y">NOBODY</span></div>
+      <div id="c26" class="clip cap" data-start="10.15" data-duration="0.72"><span class="w y">ANSWERS</span></div>
+      <div id="c27" class="clip cap" data-start="10.87" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c28" class="clip cap" data-start="10.99" data-duration="0.28"><span class="w y">COPS</span></div>
+      <div id="c29" class="clip cap" data-start="11.27" data-duration="0.2"><span class="w">ARE</span></div>
+      <div id="c30" class="clip cap" data-start="11.47" data-duration="0.28"><span class="w">STILL</span></div>
+      <div id="c31" class="clip cap" data-start="11.75" data-duration="0.24"><span class="w y">EATING</span></div>
+      <div id="c32" class="clip cap" data-start="11.99" data-duration="0.32"><span class="w y">DONUTS</span></div>
+      <div id="c33" class="clip cap" data-start="12.31" data-duration="0.12"><span class="w">IN</span></div>
+      <div id="c34" class="clip cap" data-start="12.39" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c35" class="clip cap" data-start="12.55" data-duration="1.07"><span class="w y">DARK</span></div>
+      <div id="c36" class="clip cap" data-start="13.62" data-duration="0.28"><span class="w">ONE</span></div>
+      <div id="c37" class="clip cap" data-start="13.9" data-duration="0.28"><span class="w y">COP</span></div>
+      <div id="c38" class="clip cap" data-start="14.18" data-duration="0.624"><span class="w">SAYS</span></div>
+      <div id="c39" class="clip cap" data-start="14.804" data-duration="0.176"><span class="w">THEY</span></div>
+      <div id="c40" class="clip cap" data-start="14.98" data-duration="0.24"><span class="w y">TASTE</span></div>
+      <div id="c41" class="clip cap" data-start="15.22" data-duration="0.28"><span class="w y">BETTER</span></div>
+      <div id="c42" class="clip cap" data-start="15.5" data-duration="0.12"><span class="w">IN</span></div>
+      <div id="c43" class="clip cap" data-start="15.58" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c44" class="clip cap" data-start="15.7" data-duration="1.15"><span class="w y">DARK</span></div>
+      <div id="c45" class="clip cap" data-start="16.85" data-duration="0.16"><span class="w">YOU</span></div>
+      <div id="c46" class="clip cap" data-start="17.01" data-duration="0.16"><span class="w">FIND</span></div>
+      <div id="c47" class="clip cap" data-start="17.17" data-duration="0.24"><span class="w">A</span></div>
+      <div id="c48" class="clip cap" data-start="17.41" data-duration="0.8"><span class="w y">FLASHLIGHT</span></div>
+      <div id="c49" class="clip cap" data-start="18.21" data-duration="0.56"><span class="w">NOW</span></div>
+      <div id="c50" class="clip cap" data-start="18.77" data-duration="0.2"><span class="w">YOU'RE</span></div>
+      <div id="c51" class="clip cap" data-start="18.97" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c52" class="clip cap" data-start="19.09" data-duration="1.15"><span class="w y">HERO</span></div>
+      <div id="c53" class="clip cap" data-start="20.24" data-duration="0.2"><span class="w">THE</span></div>
+      <div id="c54" class="clip cap" data-start="20.44" data-duration="0.2"><span class="w y">DOG</span></div>
+      <div id="c55" class="clip cap" data-start="20.64" data-duration="0.24"><span class="w y">TAKES</span></div>
+      <div id="c56" class="clip cap" data-start="20.88" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c57" class="clip cap" data-start="20.96" data-duration="0.56"><span class="w y">LEAD</span></div>
+      <div id="c58" class="clip cap" data-start="21.52" data-duration="0.12"><span class="w">HE</span></div>
+      <div id="c59" class="clip cap" data-start="21.64" data-duration="0.24"><span class="w y">KNOWS</span></div>
+      <div id="c60" class="clip cap" data-start="21.88" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c61" class="clip cap" data-start="22.04" data-duration="0.87"><span class="w y">WAY</span></div>
+      <div id="c62" class="clip cap" data-start="22.91" data-duration="0.16"><span class="w">HE</span></div>
+      <div id="c63" class="clip cap" data-start="23.07" data-duration="0.4"><span class="w y">WALKS</span></div>
+      <div id="c64" class="clip cap" data-start="23.47" data-duration="0.2"><span class="w y">STRAIGHT</span></div>
+      <div id="c65" class="clip cap" data-start="23.67" data-duration="0.12"><span class="w">TO</span></div>
+      <div id="c66" class="clip cap" data-start="23.79" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c67" class="clip cap" data-start="23.95" data-duration="0.36"><span class="w y">DONUT</span></div>
+      <div id="c68" class="clip cap" data-start="24.31" data-duration="0.95"><span class="w y">SHOP</span></div>
+      <div id="c69" class="clip cap" data-start="25.26" data-duration="0.28"><span class="w">THERE'S</span></div>
+      <div id="c70" class="clip cap" data-start="25.54" data-duration="0.16"><span class="w">A</span></div>
+      <div id="c71" class="clip cap" data-start="25.7" data-duration="0.12"><span class="w y">BIG</span></div>
+      <div id="c72" class="clip cap" data-start="25.82" data-duration="0.36"><span class="w y">CABLE</span></div>
+      <div id="c73" class="clip cap" data-start="26.18" data-duration="0.12"><span class="w">ON</span></div>
+      <div id="c74" class="clip cap" data-start="26.3" data-duration="0.2"><span class="w">THE</span></div>
+      <div id="c75" class="clip cap" data-start="26.5" data-duration="0.56"><span class="w y">GROUND</span></div>
+      <div id="c76" class="clip cap" data-start="27.06" data-duration="0.2"><span class="w">YOU</span></div>
+      <div id="c77" class="clip cap" data-start="27.26" data-duration="0.52"><span class="w y">THINK</span></div>
+      <div id="c78" class="clip cap" data-start="27.78" data-duration="0.16"><span class="w y">WHY</span></div>
+      <div id="c79" class="clip cap" data-start="27.94" data-duration="0.99"><span class="w y">NOT</span></div>
+      <div id="c80" class="clip cap" data-start="28.93" data-duration="0.16"><span class="w">YOU</span></div>
+      <div id="c81" class="clip cap" data-start="29.09" data-duration="0.2"><span class="w y">PLUG</span></div>
+      <div id="c82" class="clip cap" data-start="29.29" data-duration="0.12"><span class="w">IT</span></div>
+      <div id="c83" class="clip cap" data-start="29.41" data-duration="0.64"><span class="w">IN</span></div>
+      <div id="c84" class="clip cap" data-start="30.05" data-duration="0.99"><span class="w y">ZAP</span></div>
+      <div id="c85" class="clip cap" data-start="31.04" data-duration="0.24"><span class="w">THE</span></div>
+      <div id="c86" class="clip cap" data-start="31.28" data-duration="0.24"><span class="w y">POWER</span></div>
+      <div id="c87" class="clip cap" data-start="31.52" data-duration="0.4"><span class="w">IS</span></div>
+      <div id="c88" class="clip cap" data-start="31.92" data-duration="0.72"><span class="w y">BACK</span></div>
+      <div id="c89" class="clip cap" data-start="32.64" data-duration="0.16"><span class="w">BUT</span></div>
+      <div id="c90" class="clip cap" data-start="32.8" data-duration="0.32"><span class="w">NOW</span></div>
+      <div id="c91" class="clip cap" data-start="33.12" data-duration="0.32"><span class="w">THE</span></div>
+      <div id="c92" class="clip cap" data-start="33.44" data-duration="0.24"><span class="w">WHOLE</span></div>
+      <div id="c93" class="clip cap" data-start="33.68" data-duration="0.28"><span class="w y">CITY</span></div>
+      <div id="c94" class="clip cap" data-start="33.96" data-duration="0.12"><span class="w">IS</span></div>
+      <div id="c95" class="clip cap" data-start="34.08" data-duration="0.28"><span class="w">A</span></div>
+      <div id="c96" class="clip cap" data-start="34.36" data-duration="1.11"><span class="w y">DISCO</span></div>
+      <div id="c97" class="clip cap" data-start="35.47" data-duration="0.24"><span class="w">EVERY</span></div>
+      <div id="c98" class="clip cap" data-start="35.71" data-duration="0.68"><span class="w y">WINDOW</span></div>
+      <div id="c99" class="clip cap" data-start="36.39" data-duration="0.2"><span class="w">EVERY</span></div>
+      <div id="c100" class="clip cap" data-start="36.59" data-duration="0.32"><span class="w y">STREET</span></div>
+      <div id="c101" class="clip cap" data-start="36.91" data-duration="0.56"><span class="w y">LIGHT</span></div>
+      <div id="c102" class="clip cap" data-start="37.47" data-duration="0.24"><span class="w">EVERY</span></div>
+      <div id="c103" class="clip cap" data-start="37.71" data-duration="1.15"><span class="w y">BUILDING</span></div>
+      <div id="c104" class="clip cap" data-start="38.86" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c105" class="clip cap" data-start="38.98" data-duration="0.36"><span class="w y">CROWD</span></div>
+      <div id="c106" class="clip cap" data-start="39.34" data-duration="0.64"><span class="w y">DANCES</span></div>
+      <div id="c107" class="clip cap" data-start="39.98" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c108" class="clip cap" data-start="40.1" data-duration="0.4"><span class="w y">COPS</span></div>
+      <div id="c109" class="clip cap" data-start="40.5" data-duration="0.56"><span class="w y">DANCE</span></div>
+      <div id="c110" class="clip cap" data-start="41.06" data-duration="0.16"><span class="w">YOUR</span></div>
+      <div id="c111" class="clip cap" data-start="41.22" data-duration="0.28"><span class="w y">BUDDY</span></div>
+      <div id="c112" class="clip cap" data-start="41.5" data-duration="0.72"><span class="w y">DANCES</span></div>
+      <div id="c113" class="clip cap" data-start="42.22" data-duration="0.87"><span class="w y">HIC</span></div>
+      <div id="c114" class="clip cap" data-start="43.09" data-duration="0.2"><span class="w y">EVEN</span></div>
+      <div id="c115" class="clip cap" data-start="43.29" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c116" class="clip cap" data-start="43.45" data-duration="0.32"><span class="w y">REAL</span></div>
+      <div id="c117" class="clip cap" data-start="43.77" data-duration="0.32"><span class="w y">MAYOR</span></div>
+      <div id="c118" class="clip cap" data-start="44.09" data-duration="0.76"><span class="w y">DANCES</span></div>
+      <div id="c119" class="clip cap" data-start="44.85" data-duration="0.28"><span class="w">WITH</span></div>
+      <div id="c120" class="clip cap" data-start="45.13" data-duration="0.24"><span class="w y">NO</span></div>
+      <div id="c121" class="clip cap" data-start="45.37" data-duration="1.23"><span class="w y">WIG</span></div>
+      <div id="c122" class="clip cap" data-start="46.6" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c123" class="clip cap" data-start="46.72" data-duration="0.24"><span class="w y">NEXT</span></div>
+      <div id="c124" class="clip cap" data-start="46.96" data-duration="0.48"><span class="w y">MORNING</span></div>
+      <div id="c125" class="clip cap" data-start="47.44" data-duration="0.16"><span class="w">YOU</span></div>
+      <div id="c126" class="clip cap" data-start="47.6" data-duration="0.16"><span class="w y">WAKE</span></div>
+      <div id="c127" class="clip cap" data-start="47.76" data-duration="0.12"><span class="w">UP</span></div>
+      <div id="c128" class="clip cap" data-start="47.88" data-duration="0.12"><span class="w">AT</span></div>
+      <div id="c129" class="clip cap" data-start="48.0" data-duration="0.99"><span class="w y">HOME</span></div>
+      <div id="c130" class="clip cap" data-start="48.99" data-duration="0.24"><span class="w y">NEXT</span></div>
+      <div id="c131" class="clip cap" data-start="49.23" data-duration="0.16"><span class="w">TO</span></div>
+      <div id="c132" class="clip cap" data-start="49.39" data-duration="0.4"><span class="w">YOU</span></div>
+      <div id="c133" class="clip cap" data-start="49.79" data-duration="0.16"><span class="w">THE</span></div>
+      <div id="c134" class="clip cap" data-start="49.95" data-duration="0.68"><span class="w y">MAYOR</span></div>
+      <div id="c135" class="clip cap" data-start="50.63" data-duration="0.2"><span class="w y">THREE</span></div>
+      <div id="c136" class="clip cap" data-start="50.83" data-duration="0.52"><span class="w y">COPS</span></div>
+      <div id="c137" class="clip cap" data-start="51.35" data-duration="0.12"><span class="w">AND</span></div>
+      <div id="c138" class="clip cap" data-start="51.43" data-duration="0.2"><span class="w">THE</span></div>
+      <div id="c139" class="clip cap" data-start="51.63" data-duration="0.32"><span class="w y">DOG</span></div>
+      <div id="c140" class="clip cap" data-start="51.95" data-duration="0.12"><span class="w">IN</span></div>
+      <div id="c141" class="clip cap" data-start="52.03" data-duration="0.12"><span class="w">A</span></div>
+      <div id="c142" class="clip cap" data-start="52.11" data-duration="0.44"><span class="w y">POLICE</span></div>
+      <div id="c143" class="clip cap" data-start="52.55" data-duration="0.87"><span class="w y">HAT</span></div>
+      <div id="c144" class="clip cap" data-start="53.42" data-duration="0.24"><span class="w">ON</span></div>
+      <div id="c145" class="clip cap" data-start="53.66" data-duration="0.8"><span class="w y">TV</span></div>
+      <div id="c146" class="clip cap" data-start="54.46" data-duration="0.48"><span class="w y">BREAKING</span></div>
+      <div id="c147" class="clip cap" data-start="54.94" data-duration="0.6"><span class="w y">NEWS</span></div>
+      <div id="c148" class="clip cap" data-start="55.54" data-duration="0.2"><span class="w">THE</span></div>
+      <div id="c149" class="clip cap" data-start="55.74" data-duration="0.16"><span class="w y">NEW</span></div>
+      <div id="c150" class="clip cap" data-start="55.9" data-duration="0.48"><span class="w y">MAYOR</span></div>
+      <div id="c151" class="clip cap" data-start="56.38" data-duration="0.32"><span class="w">IS</span></div>
+      <div id="c152" class="clip cap" data-start="56.7" data-duration="1.23"><span class="w y">GARY</span></div>
+      <div id="c153" class="clip cap" data-start="57.93" data-duration="0.16"><span class="w">YOU</span></div>
+      <div id="c154" class="clip cap" data-start="58.09" data-duration="0.12"><span class="w y">LOOK</span></div>
+      <div id="c155" class="clip cap" data-start="58.21" data-duration="0.12"><span class="w">AT</span></div>
+      <div id="c156" class="clip cap" data-start="58.29" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c157" class="clip cap" data-start="58.41" data-duration="0.84"><span class="w y">TV</span></div>
+      <div id="c158" class="clip cap" data-start="59.25" data-duration="0.12"><span class="w">YOU</span></div>
+      <div id="c159" class="clip cap" data-start="59.37" data-duration="0.12"><span class="w y">LOOK</span></div>
+      <div id="c160" class="clip cap" data-start="59.49" data-duration="0.12"><span class="w">AT</span></div>
+      <div id="c161" class="clip cap" data-start="59.57" data-duration="0.12"><span class="w">THE</span></div>
+      <div id="c162" class="clip cap" data-start="59.69" data-duration="0.91"><span class="w y">DOG</span></div>
+      <div id="c163" class="clip cap" data-start="60.6" data-duration="0.8"><span class="w y">HIC</span></div>
+      <div id="c164" class="clip cap" data-start="61.4" data-duration="0.2"><span class="w y">SAME</span></div>
+      <div id="c165" class="clip cap" data-start="61.6" data-duration="0.24"><span class="w y">TIME</span></div>
+      <div id="c166" class="clip cap" data-start="61.84" data-duration="0.47"><span class="w y">TOMORROW</span></div>
+      </div>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#p0 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 5.0);
+      tl.fromTo("#p1 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 5.8);
+      tl.fromTo("#p2 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 10.9);
+      tl.fromTo("#p3 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 17.0);
+      tl.fromTo("#p4 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 21.0);
+      tl.fromTo("#p5 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 30.05);
+      tl.fromTo("#p6 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 42.22);
+      tl.fromTo("#p7 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 49.3);
+      tl.fromTo("#p8 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 60.6);
+      tl.fromTo("#p9 .pw", {scale: 0.3}, {scale: 1, duration: 0.18, ease: "back.out(4)"}, 62.3);
+      tl.fromTo("#c0 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 0.0);
+      tl.fromTo("#c1 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 0.32);
+      tl.fromTo("#c2 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 0.8);
+      tl.fromTo("#c3 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 1.48);
+      tl.fromTo("#c4 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 1.6);
+      tl.fromTo("#c5 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 1.76);
+      tl.fromTo("#c6 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 1.96);
+      tl.fromTo("#c7 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 2.16);
+      tl.fromTo("#c8 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 2.32);
+      tl.fromTo("#c9 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 2.48);
+      tl.fromTo("#c10 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 2.8);
+      tl.fromTo("#c11 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 3.6);
+      tl.fromTo("#c12 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 3.96);
+      tl.fromTo("#c13 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 4.16);
+      tl.fromTo("#c14 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 4.72);
+      tl.fromTo("#c15 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 5.08);
+      tl.fromTo("#c16 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 5.44);
+      tl.fromTo("#c17 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 5.68);
+      tl.fromTo("#c18 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 6.87);
+      tl.fromTo("#c19 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 7.03);
+      tl.fromTo("#c20 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 7.27);
+      tl.fromTo("#c21 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 7.55);
+      tl.fromTo("#c22 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 8.39);
+      tl.fromTo("#c23 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 8.59);
+      tl.fromTo("#c24 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 8.87);
+      tl.fromTo("#c25 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 9.59);
+      tl.fromTo("#c26 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 10.15);
+      tl.fromTo("#c27 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 10.87);
+      tl.fromTo("#c28 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 10.99);
+      tl.fromTo("#c29 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 11.27);
+      tl.fromTo("#c30 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 11.47);
+      tl.fromTo("#c31 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 11.75);
+      tl.fromTo("#c32 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 11.99);
+      tl.fromTo("#c33 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 12.31);
+      tl.fromTo("#c34 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 12.39);
+      tl.fromTo("#c35 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 12.55);
+      tl.fromTo("#c36 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 13.62);
+      tl.fromTo("#c37 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 13.9);
+      tl.fromTo("#c38 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 14.18);
+      tl.fromTo("#c39 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 14.804);
+      tl.fromTo("#c40 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 14.98);
+      tl.fromTo("#c41 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 15.22);
+      tl.fromTo("#c42 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 15.5);
+      tl.fromTo("#c43 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 15.58);
+      tl.fromTo("#c44 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 15.7);
+      tl.fromTo("#c45 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 16.85);
+      tl.fromTo("#c46 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 17.01);
+      tl.fromTo("#c47 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 17.17);
+      tl.fromTo("#c48 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 17.41);
+      tl.fromTo("#c49 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 18.21);
+      tl.fromTo("#c50 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 18.77);
+      tl.fromTo("#c51 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 18.97);
+      tl.fromTo("#c52 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 19.09);
+      tl.fromTo("#c53 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 20.24);
+      tl.fromTo("#c54 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 20.44);
+      tl.fromTo("#c55 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 20.64);
+      tl.fromTo("#c56 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 20.88);
+      tl.fromTo("#c57 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 20.96);
+      tl.fromTo("#c58 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 21.52);
+      tl.fromTo("#c59 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 21.64);
+      tl.fromTo("#c60 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 21.88);
+      tl.fromTo("#c61 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 22.04);
+      tl.fromTo("#c62 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 22.91);
+      tl.fromTo("#c63 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 23.07);
+      tl.fromTo("#c64 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 23.47);
+      tl.fromTo("#c65 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 23.67);
+      tl.fromTo("#c66 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 23.79);
+      tl.fromTo("#c67 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 23.95);
+      tl.fromTo("#c68 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 24.31);
+      tl.fromTo("#c69 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 25.26);
+      tl.fromTo("#c70 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 25.54);
+      tl.fromTo("#c71 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 25.7);
+      tl.fromTo("#c72 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 25.82);
+      tl.fromTo("#c73 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 26.18);
+      tl.fromTo("#c74 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 26.3);
+      tl.fromTo("#c75 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 26.5);
+      tl.fromTo("#c76 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 27.06);
+      tl.fromTo("#c77 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 27.26);
+      tl.fromTo("#c78 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 27.78);
+      tl.fromTo("#c79 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 27.94);
+      tl.fromTo("#c80 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 28.93);
+      tl.fromTo("#c81 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 29.09);
+      tl.fromTo("#c82 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 29.29);
+      tl.fromTo("#c83 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 29.41);
+      tl.fromTo("#c84 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 30.05);
+      tl.fromTo("#c85 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 31.04);
+      tl.fromTo("#c86 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 31.28);
+      tl.fromTo("#c87 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 31.52);
+      tl.fromTo("#c88 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 31.92);
+      tl.fromTo("#c89 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 32.64);
+      tl.fromTo("#c90 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 32.8);
+      tl.fromTo("#c91 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 33.12);
+      tl.fromTo("#c92 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 33.44);
+      tl.fromTo("#c93 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 33.68);
+      tl.fromTo("#c94 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 33.96);
+      tl.fromTo("#c95 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 34.08);
+      tl.fromTo("#c96 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 34.36);
+      tl.fromTo("#c97 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 35.47);
+      tl.fromTo("#c98 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 35.71);
+      tl.fromTo("#c99 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 36.39);
+      tl.fromTo("#c100 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 36.59);
+      tl.fromTo("#c101 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 36.91);
+      tl.fromTo("#c102 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 37.47);
+      tl.fromTo("#c103 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 37.71);
+      tl.fromTo("#c104 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 38.86);
+      tl.fromTo("#c105 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 38.98);
+      tl.fromTo("#c106 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 39.34);
+      tl.fromTo("#c107 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 39.98);
+      tl.fromTo("#c108 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 40.1);
+      tl.fromTo("#c109 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 40.5);
+      tl.fromTo("#c110 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 41.06);
+      tl.fromTo("#c111 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 41.22);
+      tl.fromTo("#c112 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 41.5);
+      tl.fromTo("#c113 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 42.22);
+      tl.fromTo("#c114 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 43.09);
+      tl.fromTo("#c115 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 43.29);
+      tl.fromTo("#c116 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 43.45);
+      tl.fromTo("#c117 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 43.77);
+      tl.fromTo("#c118 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 44.09);
+      tl.fromTo("#c119 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 44.85);
+      tl.fromTo("#c120 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 45.13);
+      tl.fromTo("#c121 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 45.37);
+      tl.fromTo("#c122 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 46.6);
+      tl.fromTo("#c123 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 46.72);
+      tl.fromTo("#c124 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 46.96);
+      tl.fromTo("#c125 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 47.44);
+      tl.fromTo("#c126 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 47.6);
+      tl.fromTo("#c127 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 47.76);
+      tl.fromTo("#c128 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 47.88);
+      tl.fromTo("#c129 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 48.0);
+      tl.fromTo("#c130 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 48.99);
+      tl.fromTo("#c131 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 49.23);
+      tl.fromTo("#c132 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 49.39);
+      tl.fromTo("#c133 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 49.79);
+      tl.fromTo("#c134 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 49.95);
+      tl.fromTo("#c135 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 50.63);
+      tl.fromTo("#c136 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 50.83);
+      tl.fromTo("#c137 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 51.35);
+      tl.fromTo("#c138 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 51.43);
+      tl.fromTo("#c139 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 51.63);
+      tl.fromTo("#c140 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 51.95);
+      tl.fromTo("#c141 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 52.03);
+      tl.fromTo("#c142 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 52.11);
+      tl.fromTo("#c143 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 52.55);
+      tl.fromTo("#c144 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 53.42);
+      tl.fromTo("#c145 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 53.66);
+      tl.fromTo("#c146 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 54.46);
+      tl.fromTo("#c147 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 54.94);
+      tl.fromTo("#c148 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 55.54);
+      tl.fromTo("#c149 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 55.74);
+      tl.fromTo("#c150 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 55.9);
+      tl.fromTo("#c151 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 56.38);
+      tl.fromTo("#c152 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 56.7);
+      tl.fromTo("#c153 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 57.93);
+      tl.fromTo("#c154 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 58.09);
+      tl.fromTo("#c155 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 58.21);
+      tl.fromTo("#c156 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 58.29);
+      tl.fromTo("#c157 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 58.41);
+      tl.fromTo("#c158 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 59.25);
+      tl.fromTo("#c159 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 59.37);
+      tl.fromTo("#c160 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 59.49);
+      tl.fromTo("#c161 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 59.57);
+      tl.fromTo("#c162 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 59.69);
+      tl.fromTo("#c163 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 60.6);
+      tl.fromTo("#c164 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 61.4);
+      tl.fromTo("#c165 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 61.6);
+      tl.fromTo("#c166 .w", {scale: 0.72}, {scale: 1, duration: 0.12, ease: "back.out(3)"}, 61.84);
+      tl.fromTo("#follow .inner", {scale: 0, opacity: 0}, {scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)"}, 32.0);
+      tl.to("#follow .plus", {opacity: 0, duration: 0.1}, 33.3);
+      tl.fromTo("#follow .ok", {opacity: 0, scale: 0.4}, {opacity: 1, scale: 1, duration: 0.2, ease: "back.out(3)"}, 33.3);
+      tl.fromTo("#end", {scale: 0.3, opacity: 0}, {scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.5)"}, 62.6);
+      tl.to("#end .t2", {scale: 1.12, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut"}, 63.1);
+      tl.fromTo("#start", {scale: 0.3, opacity: 0}, {scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)"}, 0);
+      tl.to("#start", {opacity: 0, duration: 0.3}, 1.9);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
