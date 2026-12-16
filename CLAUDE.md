@@ -134,6 +134,7 @@ Videos werden mit HyperFrames (HTML + GSAP → MP4) gebaut. Skills: `.claude/ski
 - **Virale Videos ansehen (13.12.):** `python3 scripts/video_ansehen.py "<link oder datei>" analyse/<name>` → `raster.jpg` lesen (Skill `video-ansehen`). YouTube geht in der Cloud nicht. `analyse/` nicht committen.
 
 ## Regeln vom Nutzer
+- **Nutzer 16.12. (ALLE Kanäle): KEINE Gedankenstriche (– / —) und keine Bindestriche als Trenner** in Titeln, Beschreibungen, Überschriften, Covern und Texten. Wirkt nach KI. Stattdessen Punkt, Komma, Doppelpunkt oder neuer Satz.
 - **Nutzer 15.12.: KEIN Teilen-Aufruf mehr am Anfang** („Kennst du jemanden … schick das Video weiter“ weglassen; Anfang = Hook + offene Schleife, dann Logo-Intro).
 - **Nutzer 15.12.: Kommentar-Frage muss GENAU zum Thema passen** (z. B. Gelenke → „Machst du schon Übungen für die Gelenke deines Hundes? Ja, nein oder ab heute?“ statt „Wie alt ist dein Hund?“). Weiterhin in der Mitte.
 - **Stimme 15 % schneller (Nutzer 13.12.):** stimme.py macht automatisch atempo 1.15 (≈ 180 Wörter/Min).
