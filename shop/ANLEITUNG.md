@@ -94,3 +94,8 @@ Das Shop-Foto mit Hund (`shop/rollball/foto-hund.jpg`) wirkt zu sehr nach KI →
 - **Badebürste ist ausverkauft → nicht mehr in Videos.** Neues Produkt kommt bald. Aktuell 9 Produkte.
 - **Schluss deutlich sprechen:** immer „Tippe jetzt unten links auf den Button.“ als eigener Satz (nicht „Tipp …“ – klang undeutlich),
   danach der lustige Satz extra, z. B. „Dein Boden freut sich!“.
+
+## WICHTIG 16.12.: TikTok-Shop-Verstoß „Standbild-Inhalt“ (schon 5×, je −4 Punkte)
+TikTok Shop erlaubt keine Standbilder, Diashows oder animierten Text mit wenig Bewegung. Gefordert: echtes Produkt in Aktion,
+Bewegung, Menschen, Produkt sichtbar, gesprochene Ansprache. Folge: weniger Sichtbarkeit + Produkt-Links entfernt.
+→ Unsere Zeichnungs-Videos (Runde 5–10) NICHT mehr mit Produkt-Link posten. Neuer Weg wird mit dem Nutzer festgelegt.
