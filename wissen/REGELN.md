@@ -133,3 +133,6 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 - Die Videos vom 10.12. (Mondfinsternis rot, Die Sonne hat einen Klang) bleiben unverändert, werden nicht neu gemacht.
 - Ab jetzt: Die Dauer des Videos = Länge der Stimme. Die Kommentar-Frage startet im letzten Sprechsatz, nicht danach.
 - Ist die Stimme zu kurz, vorher mehr Fakten sprechen, damit kein Bild ohne Ton und ohne Einblendung läuft.
+
+## Tags (ab 16.12.)
+- Zu jedem fertigen Video zusätzlich zu Titel, Beschreibung und Hashtags eine eigene Zeile „Tags“ mit passenden Suchbegriffen (kurz, ohne #, durch Komma getrennt).
