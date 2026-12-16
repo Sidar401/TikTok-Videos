@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 31.8,
+ "hook": "Die Sonne verliert jede<br /><span class=\"y\">Sekunde 4 Millionen Tonnen!</span>",
+ "hook_end": 2.4,
+ "karte": [9.2, 4.6],
+ "kommentar": [[27.8, 4.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

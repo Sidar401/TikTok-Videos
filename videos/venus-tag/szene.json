@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 36.5,
+ "hook": "Auf der Venus ist ein Tag<br /><span class=\"y\">länger als ein Jahr!</span>",
+ "hook_end": 2.4,
+ "karte": [11.9, 4.6],
+ "kommentar": [[32.5, 4.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 96px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
