@@ -1,0 +1,71 @@
+{
+ "titel": "Spenden absetzen",
+ "saetze": [
+  {
+   "id": "s1",
+   "sprechtext": "Du hast gespendet? Dann kann dir das Finanzamt einen Teil davon zurückgeben.",
+   "text": "Du hast gespendet? Dann kann dir das Finanzamt einen Teil davon zurückgeben",
+   "bild": ""
+  },
+  {
+   "id": "s2",
+   "sprechtext": "Spenden zählen als Sonderausgaben und mindern deine Steuer.",
+   "text": "Spenden zählen als Sonderausgaben und mindern deine Steuer",
+   "bild": ""
+  },
+  {
+   "id": "s3",
+   "sprechtext": "Absetzen kannst du bis zu 20 Prozent deines Einkommens.",
+   "text": "Absetzen kannst du bis zu 20 Prozent deines Einkommens",
+   "bild": ""
+  },
+  {
+   "id": "s4",
+   "sprechtext": "Schick das jemandem, der gerade für einen guten Zweck gespendet hat.",
+   "text": "Schick das jemandem, der gerade für einen guten Zweck gespendet hat",
+   "bild": ""
+  },
+  {
+   "id": "s5",
+   "sprechtext": "Jetzt wird es spannend: Bis 300 Euro pro Spende reicht dein Kontoauszug als Nachweis.",
+   "text": "Jetzt wird es spannend: Bis 300 Euro pro Spende reicht dein Kontoauszug als Nachweis",
+   "bild": ""
+  },
+  {
+   "id": "s6",
+   "sprechtext": "Die Grenze gilt pro Spende, nicht für alle Spenden im Jahr zusammen.",
+   "text": "Die Grenze gilt pro Spende, nicht für alle Spenden im Jahr zusammen",
+   "bild": ""
+  },
+  {
+   "id": "s7",
+   "sprechtext": "Ab 300 Euro brauchst du eine Spendenbescheinigung der Organisation.",
+   "text": "Ab 300 Euro brauchst du eine Spendenbescheinigung der Organisation",
+   "bild": ""
+  },
+  {
+   "id": "s8",
+   "sprechtext": "Geld, das du direkt an Einzelpersonen gibst, zählt nicht.",
+   "text": "Geld, das du direkt an Einzelpersonen gibst, zählt nicht",
+   "bild": ""
+  },
+  {
+   "id": "s9",
+   "sprechtext": "Mitgliedsbeiträge sind meist ebenfalls nicht absetzbar.",
+   "text": "Mitgliedsbeiträge sind meist ebenfalls nicht absetzbar",
+   "bild": ""
+  },
+  {
+   "id": "s10",
+   "sprechtext": "Trag alles in der Anlage Sonderausgaben ein.",
+   "text": "Trag alles in der Anlage Sonderausgaben ein",
+   "bild": ""
+  },
+  {
+   "id": "s11",
+   "sprechtext": "Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung.",
+   "text": "Kurzer Hinweis: Das ist keine Anlageberatung, nur eine Erklärung",
+   "bild": ""
+  }
+ ]
+}

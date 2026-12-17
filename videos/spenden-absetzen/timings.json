@@ -1,0 +1,237 @@
+{
+  "dauer": 36.38,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 3.425,
+      "captions": [
+        {
+          "text": "Du hast gespendet?",
+          "start": 0.0,
+          "end": 0.887
+        },
+        {
+          "text": "Dann kann dir das Finanzamt",
+          "start": 0.887,
+          "end": 2.068
+        },
+        {
+          "text": "einen Teil davon zurückgeben",
+          "start": 2.068,
+          "end": 3.425
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 3.425,
+      "end": 6.627,
+      "captions": [
+        {
+          "text": "Spenden zählen",
+          "start": 3.425,
+          "end": 4.248
+        },
+        {
+          "text": "als Sonderausgaben",
+          "start": 4.248,
+          "end": 5.334
+        },
+        {
+          "text": "und mindern deine Steuer",
+          "start": 5.334,
+          "end": 6.627
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 6.627,
+      "end": 9.62,
+      "captions": [
+        {
+          "text": "Absetzen kannst du",
+          "start": 6.627,
+          "end": 7.671
+        },
+        {
+          "text": "bis zu 20 Prozent",
+          "start": 7.671,
+          "end": 8.656
+        },
+        {
+          "text": "deines Einkommens",
+          "start": 8.656,
+          "end": 9.62
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 9.62,
+      "end": 12.646,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 9.62,
+          "end": 10.558
+        },
+        {
+          "text": "der gerade für einen guten",
+          "start": 10.558,
+          "end": 11.807
+        },
+        {
+          "text": "Zweck gespendet hat",
+          "start": 11.807,
+          "end": 12.646
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 12.646,
+      "end": 17.66,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend: Bis",
+          "start": 12.646,
+          "end": 14.248
+        },
+        {
+          "text": "300 Euro pro Spende reicht",
+          "start": 14.248,
+          "end": 15.861
+        },
+        {
+          "text": "dein Kontoauszug als Nachweis",
+          "start": 15.861,
+          "end": 17.66
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 17.66,
+      "end": 20.801,
+      "captions": [
+        {
+          "text": "Die Grenze gilt pro Spende,",
+          "start": 17.66,
+          "end": 19.014
+        },
+        {
+          "text": "nicht für alle Spenden",
+          "start": 19.014,
+          "end": 20.117
+        },
+        {
+          "text": "im Jahr zusammen",
+          "start": 20.117,
+          "end": 20.801
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 20.801,
+      "end": 24.028,
+      "captions": [
+        {
+          "text": "Ab 300 Euro brauchst du",
+          "start": 20.801,
+          "end": 21.922
+        },
+        {
+          "text": "eine Spendenbescheinigung",
+          "start": 21.922,
+          "end": 23.269
+        },
+        {
+          "text": "der Organisation",
+          "start": 23.269,
+          "end": 24.028
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 24.028,
+      "end": 27.02,
+      "captions": [
+        {
+          "text": "Geld, das du direkt",
+          "start": 24.028,
+          "end": 24.988
+        },
+        {
+          "text": "an Einzelpersonen gibst,",
+          "start": 24.988,
+          "end": 26.404
+        },
+        {
+          "text": "zählt nicht",
+          "start": 26.404,
+          "end": 27.02
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 27.02,
+      "end": 29.776,
+      "captions": [
+        {
+          "text": "Mitgliedsbeiträge sind meist",
+          "start": 27.02,
+          "end": 28.511
+        },
+        {
+          "text": "ebenfalls nicht absetzbar",
+          "start": 28.511,
+          "end": 29.776
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 29.776,
+      "end": 32.235,
+      "captions": [
+        {
+          "text": "Trag alles in der Anlage",
+          "start": 29.776,
+          "end": 31.235
+        },
+        {
+          "text": "Sonderausgaben ein",
+          "start": 31.235,
+          "end": 32.235
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "start": 32.235,
+      "end": 35.778,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 32.235,
+          "end": 33.478
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 33.478,
+          "end": 34.782
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 34.782,
+          "end": 35.778
+        }
+      ]
+    }
+  ]
+}
