@@ -1,80 +1,80 @@
 {
-  "dauer": 36.85,
+  "dauer": 36.94,
   "saetze": [
     {
       "id": "s1",
       "start": 0.0,
-      "end": 3.656,
+      "end": 3.61,
       "captions": [
         {
           "text": "Die EZB hat heute",
           "start": 0.0,
-          "end": 0.994
+          "end": 0.959
         },
         {
           "text": "die Zinsen erhöht,",
-          "start": 0.994,
-          "end": 2.046
+          "start": 0.959,
+          "end": 1.974
         },
         {
           "text": "und das trifft auch dein Geld",
-          "start": 2.046,
-          "end": 3.656
+          "start": 1.974,
+          "end": 3.61
         }
       ]
     },
     {
       "id": "s2",
-      "start": 3.656,
-      "end": 8.478,
+      "start": 3.61,
+      "end": 8.356,
       "captions": [
         {
           "text": "Der wichtigste Zins steigt um",
-          "start": 3.656,
-          "end": 6.101
+          "start": 3.61,
+          "end": 6.031
         },
         {
           "text": "0,25 Punkte auf 2,75 Prozent",
-          "start": 6.101,
-          "end": 8.478
+          "start": 6.031,
+          "end": 8.356
         }
       ]
     },
     {
       "id": "s3",
-      "start": 8.478,
-      "end": 10.557,
+      "start": 8.356,
+      "end": 10.615,
       "captions": [
         {
           "text": "Es ist schon die dritte",
-          "start": 8.478,
-          "end": 9.571
+          "start": 8.356,
+          "end": 9.593
         },
         {
           "text": "Erhöhung in diesem Jahr",
-          "start": 9.571,
-          "end": 10.557
+          "start": 9.593,
+          "end": 10.615
         }
       ]
     },
     {
       "id": "s4",
-      "start": 10.557,
+      "start": 10.615,
       "end": 12.942,
       "captions": [
         {
           "text": "Schick das jemandem,",
-          "start": 10.557,
-          "end": 11.435
+          "start": 10.615,
+          "end": 11.541
         },
         {
           "text": "der gerade",
-          "start": 11.435,
-          "end": 11.944
+          "start": 11.541,
+          "end": 12.004
         },
         {
           "text": "einen Kredit abbezahlt",
-          "start": 11.944,
+          "start": 12.004,
           "end": 12.942
         }
       ]
@@ -82,154 +82,154 @@
     {
       "id": "s5",
       "start": 12.942,
-      "end": 17.652,
+      "end": 17.602,
       "captions": [
         {
           "text": "Jetzt wird es spannend:",
           "start": 12.942,
-          "end": 14.069
+          "end": 14.085
         },
         {
           "text": "Der Grund sind",
-          "start": 14.069,
-          "end": 14.833
+          "start": 14.085,
+          "end": 14.829
         },
         {
           "text": "hohe Energiepreise,",
-          "start": 14.833,
-          "end": 15.87
+          "start": 14.829,
+          "end": 15.839
         },
         {
           "text": "die die Inflation",
-          "start": 15.87,
-          "end": 16.798
+          "start": 15.839,
+          "end": 16.743
         },
         {
           "text": "hartnäckig machen",
-          "start": 16.798,
-          "end": 17.652
+          "start": 16.743,
+          "end": 17.602
         }
       ]
     },
     {
       "id": "s6",
-      "start": 17.652,
-      "end": 20.548,
+      "start": 17.602,
+      "end": 20.432,
       "captions": [
         {
           "text": "Die neuen Zinsen gelten",
-          "start": 17.652,
-          "end": 19.237
+          "start": 17.602,
+          "end": 19.158
         },
         {
           "text": "ab dem 23. Dezember",
-          "start": 19.237,
-          "end": 20.548
+          "start": 19.158,
+          "end": 20.432
         }
       ]
     },
     {
       "id": "s7",
-      "start": 20.548,
-      "end": 23.689,
+      "start": 20.432,
+      "end": 23.752,
       "captions": [
         {
           "text": "Für Sparer",
-          "start": 20.548,
-          "end": 21.039
+          "start": 20.432,
+          "end": 20.962
         },
         {
           "text": "kann das bessere Zinsen",
-          "start": 21.039,
-          "end": 22.308
+          "start": 20.962,
+          "end": 22.296
         },
         {
           "text": "auf dem Tagesgeld bedeuten",
-          "start": 22.308,
-          "end": 23.689
+          "start": 22.296,
+          "end": 23.752
         }
       ]
     },
     {
       "id": "s8",
-      "start": 23.689,
-      "end": 26.477,
+      "start": 23.752,
+      "end": 26.324,
       "captions": [
         {
           "text": "Banken müssen die Erhöhung",
-          "start": 23.689,
-          "end": 25.003
+          "start": 23.752,
+          "end": 24.99
         },
         {
           "text": "aber nicht sofort weitergeben",
-          "start": 25.003,
-          "end": 26.477
+          "start": 24.99,
+          "end": 26.324
         }
       ]
     },
     {
       "id": "s9",
-      "start": 26.477,
-      "end": 29.81,
+      "start": 26.324,
+      "end": 29.954,
       "captions": [
         {
           "text": "Kredite mit variablem",
-          "start": 26.477,
-          "end": 27.678
+          "start": 26.324,
+          "end": 27.661
         },
         {
           "text": "Zins werden dagegen",
-          "start": 27.678,
-          "end": 28.81
+          "start": 27.661,
+          "end": 28.913
         },
         {
           "text": "tendenziell teurer",
-          "start": 28.81,
-          "end": 29.81
+          "start": 28.913,
+          "end": 29.954
         }
       ]
     },
     {
       "id": "s10",
-      "start": 29.81,
-      "end": 32.696,
+      "start": 29.954,
+      "end": 32.785,
       "captions": [
         {
           "text": "Prüf deshalb jetzt",
-          "start": 29.81,
-          "end": 30.721
+          "start": 29.954,
+          "end": 30.909
         },
         {
           "text": "deinen Tagesgeld‑Zins",
-          "start": 30.721,
-          "end": 31.869
+          "start": 30.909,
+          "end": 32.025
         },
         {
           "text": "und deine Kredite",
-          "start": 31.869,
-          "end": 32.696
+          "start": 32.025,
+          "end": 32.785
         }
       ]
     },
     {
       "id": "s11",
-      "start": 32.696,
-      "end": 36.243,
+      "start": 32.785,
+      "end": 36.336,
       "captions": [
         {
           "text": "Kurzer Hinweis: Das ist",
-          "start": 32.696,
-          "end": 33.979
+          "start": 32.785,
+          "end": 34.049
         },
         {
           "text": "keine Anlageberatung,",
-          "start": 33.979,
-          "end": 35.26
+          "start": 34.049,
+          "end": 35.365
         },
         {
           "text": "nur eine Erklärung",
-          "start": 35.26,
-          "end": 36.243
+          "start": 35.365,
+          "end": 36.336
         }
       ]
     }
