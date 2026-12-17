@@ -6,7 +6,7 @@ posen_schneiden.py, reihe_schneiden.py). Themen-Texte: hundewissen/themen/.
 - Schnellfresser Teil 1–3, Napf umwerfen Teil 1–2, Emotionen Teil 1–2 (renders/ + renders/thumbnails/).
 
 ## Offen
-- 16.12.: Name Teil 1+2 fertig, Cover v1–v3 Nutzer wählt. Nutzer schafft nur 2 ChatGPT-Bilder/Tag. OFFEN: Würmer (Code im Chat 16.12. / 22-name-prompts.md).
+- 16.12.: Name Teil 1+2 fertig, Cover gewählt (beide v1). Nutzer schafft nur 2 ChatGPT-Bilder/Tag. OFFEN: Würmer (Code im Chat 16.12. / 22-name-prompts.md).
 - 15.12.: Schmerzen + Magendrehung fertig, Cover gewählt (Schmerzen v2, Magendrehung v1). OFFEN: Würmer (Code 3 in 19-21-prompts / Chat 15.12., Bild hat nicht geklappt).
 - 14.12.: Gelenke + Kratzen fertig, Cover gewählt (Gelenke v3, Kratzen v2). OFFEN: Magendrehung (Code 3 hat bei ChatGPT nicht geklappt, Code in themen/17-19-prompts.md).
 - 13.12.: Einzelvideos Sprudel, Rassen, Nüsse (Stimme x1.15, Bild 1 sofort sichtbar), Cover gewählt (alle v1).
