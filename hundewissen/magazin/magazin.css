@@ -84,3 +84,32 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--
 #teil { position: absolute; left: 0; width: 1080px; top: 355px; text-align: center; z-index: 20; font-family: "IN"; font-weight: 800; font-size: 30px; letter-spacing: 3px; color: #db8622; }
 #teilen { position: absolute; left: 0; width: 1080px; top: 780px; display: flex; justify-content: center; z-index: 27; opacity: 0; }
 #teilen span { padding: 22px 46px; border-radius: 50px; background: #101722ee; color: #fff; font-family: "IN"; font-weight: 900; font-size: 44px; box-shadow: 0 18px 40px #0005; }
+/* Nutzer 18.12.: Logo-Intro mittig (Logo über Schrift) */
+#li-logo { position: absolute; left: 415px; top: 620px; width: 250px; height: 250px; border-radius: 50%; overflow: hidden; border: 9px solid #db8622; box-shadow: 0 0 60px #db862299, 0 20px 40px #0003; z-index: 37; opacity: 0; background: #353a3d; }
+#li-logo img { width: 100%; height: 100%; object-fit: cover; }
+#li-ring { position: absolute; left: 380px; top: 585px; width: 320px; height: 320px; border-radius: 50%; border: 6px solid #db8622; z-index: 36; opacity: 0; }
+#li-txt { position: absolute; left: 0; width: 1080px; top: 920px; text-align: center; z-index: 37; opacity: 0; }
+#li-name { font-family: "IN"; font-weight: 900; font-size: 92px; line-height: 1; color: var(--ink); letter-spacing: -1px; }
+#li-name b { color: #db8622; }
+#li-tag { margin-top: 22px; font-family: "IN"; font-weight: 900; font-size: 34px; color: #db8622; letter-spacing: 2px; }
+#li-tag i { font-style: normal; color: #1d1b19aa; padding: 0 10px; }
+/* Nutzer 18.12.: Einblendung Gratis-E-Book (wie Podcast-Werbebalken) */
+#eb { position: absolute; left: 60px; width: 960px; top: 1290px; z-index: 29; opacity: 0; display: flex; align-items: center; gap: 28px; padding: 26px 30px; border-radius: 28px; background: linear-gradient(135deg, #1b2533, #101722); border: 3px solid #db8622; box-shadow: 0 24px 50px #0006; font-family: "IN"; color: #fff; }
+#eb .bk { flex: none; width: 128px; height: 168px; border-radius: 6px 14px 14px 6px; background: linear-gradient(160deg, #f0a23a, #db8622); box-shadow: inset 10px 0 0 #b96d14, 0 12px 24px #0006; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+#eb .bk img { width: 70px; height: 70px; border-radius: 50%; border: 3px solid #fff; }
+#eb .bk span { font-weight: 900; font-size: 15px; color: #fff; text-align: center; line-height: 1.05; padding: 0 8px; }
+#eb .k { font-weight: 900; font-size: 30px; letter-spacing: 2px; color: #f2a14e; }
+#eb .t { font-weight: 900; font-size: 46px; line-height: 1.08; margin-top: 6px; }
+#eb .c { margin-top: 12px; font-weight: 700; font-size: 30px; color: #ffffffcc; }
+#eb .c b { color: #fff; background: #db8622; padding: 2px 14px 4px; border-radius: 20px; margin-left: 6px; }
+/* Nutzer 18.12.: Abo-Leiste (wie YouTube: Name, Logo, Daumen, Gefolgt, Glocke) */
+#ab { position: absolute; left: 60px; width: 960px; top: 1290px; z-index: 29; opacity: 0; display: flex; align-items: center; gap: 22px; padding: 22px 30px; border-radius: 28px; background: linear-gradient(135deg, #1b2533, #101722); border: 3px solid #db8622; box-shadow: 0 24px 50px #0006; font-family: "IN"; color: #fff; }
+#ab .lg { flex: none; width: 130px; height: 130px; border-radius: 50%; overflow: hidden; border: 5px solid #db8622; background: #353a3d; }
+#ab .lg img { width: 100%; height: 100%; object-fit: cover; }
+#ab .nm { flex: 1; } #ab .nm div { font-weight: 900; font-size: 46px; } #ab .nm div b { color: #f2a14e; } #ab .nm small { font-weight: 700; font-size: 28px; color: #ffffffaa; }
+#ab .up { font-size: 56px; }
+#ab .bt { position: relative; width: 230px; height: 78px; border-radius: 40px; font-weight: 900; font-size: 34px; }
+#ab .bt span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; border-radius: 40px; }
+#ab .b1 { background: #db8622; color: #fff; } #ab .b2 { background: #2b3646; color: #fff; border: 3px solid #f2a14e; opacity: 0; }
+#ab .gl { font-size: 54px; }
+#ab-z { position: absolute; width: 64px; height: 64px; z-index: 30; opacity: 0; left: 760px; top: 1400px; }

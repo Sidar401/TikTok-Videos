@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/magazin.css" />
+    <style>.h { text-align: center; } .pose { position: absolute; filter: drop-shadow(0 26px 30px #00000030); }</style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="17.5" data-width="1080" data-height="1920">
+      <div id="s1" class="scene"><div class="h" style="top:470px;font-size:100px">Dein Hund <i>schüttelt sich ständig?</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)"><img class="pose" src="assets/aussie/st-kopf.png" style="left:273px;top:900px;width:534px" alt="" /></div></div>
+      <div id="s2" class="scene"><div class="h" style="top:470px;font-size:100px">Grund 4: <i>Etwas im Ohr</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)"><img class="pose" src="assets/aussie/st-ohrcheck.png" style="left:256px;top:900px;width:567px" alt="" /></div></div>
+      <div id="s3" class="scene"><div class="h" style="top:470px;font-size:100px">Tipp: <i>Ohren checken</i></div>
+        <div class="pw" style="position:absolute;inset:0;transform:translateY(100px)"><img class="pose" src="assets/aussie/st-aufwachen.png" style="left:282px;top:1020px;width:516px" alt="" /></div></div>
+      <div id="logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="name">HundeWissenTv</div>
+      <div id="ls-bg"></div><div id="li-ring"></div><div id="li-logo"><img src="assets/beagle.png" alt="" /></div>
+      <div id="li-txt"><div id="li-name">HundeWissen<b>Tv</b></div><div id="li-tag">GESUNDHEIT<i>|</i>VERHALTEN<i>|</i>ERZIEHUNG</div></div>
+      <div id="eb"><div class="bk"><img src="assets/beagle.png" alt="" /><span>10-TAGE ANTI-BELL-PLAN</span></div>
+        <div><div class="k">📘 KOSTENLOSER GUIDE</div><div class="t">Der 10-Tage Anti-Bell-Plan</div><div class="c">Jetzt gratis holen: <b>Link in der Bio</b></div></div></div>
+      <div id="ab"><div class="lg"><img src="assets/beagle.png" alt="" /></div><div class="nm"><div>HundeWissen<b>Tv</b></div><small>@hundewissentv</small></div>
+        <div class="up">👍</div><div class="bt"><span class="b1">+ Folgen</span><span class="b2">✓ Gefolgt</span></div><div class="gl">🔔</div></div>
+      <div id="ab-z"><svg viewBox="0 0 24 24" style="width:100%;height:100%;filter:drop-shadow(0 4px 6px #0006)"><path d="M4 2 L4 20 L9 15.5 L12.5 23 L15.5 21.6 L12 14.3 L19 14 Z" fill="#fff" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+      <div id="grain"></div><div id="frame"></div>
+    </div>
+    <script>
+      const DUR = 17.5; const tl = gsap.timeline({ paused: true });
+      window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+    </script>
+    <script src="assets/magazin.js"></script>
+    <script>
+      kopf2();
+      scenes([["#s1", 0, 3.2], ["#s2", 6.2, 12.0], ["#s3", 12.0, 17.5]]);
+      logoIntro2(3.2, 3.0);
+      ebook(6.8, 4.8);
+      abo(12.4, 4.8);
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+    </script>
+  </body>
+</html>

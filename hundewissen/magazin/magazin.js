@@ -65,3 +65,36 @@ const teilen = (a) => {
   tl.to("#teilen span", { rotation: 3, duration: 0.12, yoyo: true, repeat: 7, ease: "sine.inOut" }, a + 0.5);
   tl.to("#teilen", { opacity: 0, duration: 0.3 }, a + 3.6);
 };
+// Nutzer 18.12.: Logo-Intro mittig – Logo oben, Schrift darunter
+const logoIntro2 = (a, d = 3) => {
+  tl.set("#ls-bg", { opacity: 1 }, a); tl.set("#ls-bg", { opacity: 0 }, a + d);
+  tl.set(["#logo", "#name"], { opacity: 0 }, a); tl.set(["#logo", "#name"], { opacity: 1 }, a + d);
+  tl.fromTo("#li-logo", { scale: 0, rotation: -25, opacity: 1 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2.4)", immediateRender: false }, a);
+  tl.fromTo("#li-ring", { scale: 0.6, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.7, ease: "power2.out", immediateRender: false }, a + 0.15);
+  tl.fromTo("#li-txt", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, a + 0.55);
+  tl.fromTo("#li-tag", { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, a + 1.0);
+  tl.to(["#li-logo", "#li-txt"], { scale: 1.02, duration: 1.4, ease: "none" }, a + 1.2);
+  tl.to(["#li-logo", "#li-txt"], { opacity: 0, duration: 0.2 }, a + d - 0.2);
+};
+// Gratis-E-Book-Balken: fährt von links rein, bleibt d Sekunden
+const ebook = (a, d = 5) => {
+  tl.fromTo("#eb", { x: -1100, opacity: 1 }, { x: 0, duration: 0.6, ease: "power3.out", immediateRender: false }, a);
+  tl.fromTo("#eb .bk", { rotation: -12, scale: 0.7 }, { rotation: 0, scale: 1, duration: 0.5, ease: "back.out(2)" }, a + 0.4);
+  tl.to("#eb .c b", { scale: 1.08, duration: 0.35, yoyo: true, repeat: 3, ease: "sine.inOut" }, a + 1.2);
+  tl.to("#eb", { x: 1100, duration: 0.5, ease: "power3.in" }, a + d - 0.5);
+  tl.to(".pw", { y: -120, scale: 0.82, transformOrigin: "540px 600px", duration: 0.5, ease: "power2.out" }, a);
+  tl.to(".pw", { y: 100, scale: 1, duration: 0.5, ease: "power2.inOut" }, a + d - 0.4);
+};
+// Abo-Leiste: Zeiger klickt „Folgen“ -> „Gefolgt“, Glocke wackelt
+const abo = (a, d = 4.5) => {
+  tl.fromTo("#ab", { y: 200, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.6)" }, a);
+  tl.fromTo("#ab-z", { x: 220, y: 160, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.8, ease: "power2.inOut" }, a + 0.7);
+  tl.to("#ab-z", { scale: 0.8, duration: 0.08, yoyo: true, repeat: 1 }, a + 1.55);
+  tl.to("#ab .b1", { opacity: 0, duration: 0.15 }, a + 1.6); tl.to("#ab .b2", { opacity: 1, duration: 0.15 }, a + 1.6);
+  tl.fromTo("#ab .up", { scale: 1 }, { scale: 1.3, duration: 0.15, yoyo: true, repeat: 1 }, a + 1.9);
+  tl.to("#ab-z", { x: 120, duration: 0.4, ease: "power2.inOut" }, a + 2.1);
+  tl.to("#ab .gl", { rotation: 18, duration: 0.08, yoyo: true, repeat: 7, transformOrigin: "50% 10%" }, a + 2.5);
+  tl.to(["#ab", "#ab-z"], { opacity: 0, duration: 0.3 }, a + d - 0.3);
+  tl.to(".pw", { y: -120, scale: 0.82, transformOrigin: "540px 600px", duration: 0.5, ease: "power2.out" }, a);
+  tl.to(".pw", { y: 100, scale: 1, duration: 0.5, ease: "power2.inOut" }, a + d - 0.4);
+};
