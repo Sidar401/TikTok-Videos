@@ -1,0 +1,210 @@
+{
+  "dauer": 32.83,
+  "saetze": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 3.442,
+      "captions": [
+        {
+          "text": "Ab Januar",
+          "start": 0.0,
+          "end": 0.427
+        },
+        {
+          "text": "schickt das Finanzamt",
+          "start": 0.427,
+          "end": 1.423
+        },
+        {
+          "text": "deinen Steuerbescheid",
+          "start": 1.423,
+          "end": 2.418
+        },
+        {
+          "text": "meist nur noch digital",
+          "start": 2.418,
+          "end": 3.442
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "start": 3.442,
+      "end": 7.94,
+      "captions": [
+        {
+          "text": "Das gilt ab 2027,",
+          "start": 3.442,
+          "end": 4.606
+        },
+        {
+          "text": "wenn du deine Steuererklärung",
+          "start": 4.606,
+          "end": 6.623
+        },
+        {
+          "text": "über ELSTER abgibst",
+          "start": 6.623,
+          "end": 7.94
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "start": 7.94,
+      "end": 10.01,
+      "captions": [
+        {
+          "text": "Eine Einwilligung ist",
+          "start": 7.94,
+          "end": 9.0
+        },
+        {
+          "text": "dafür nicht mehr nötig",
+          "start": 9.0,
+          "end": 10.01
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "start": 10.01,
+      "end": 12.688,
+      "captions": [
+        {
+          "text": "Schick das jemandem,",
+          "start": 10.01,
+          "end": 10.895
+        },
+        {
+          "text": "der seine Steuererklärung",
+          "start": 10.895,
+          "end": 12.133
+        },
+        {
+          "text": "selbst macht",
+          "start": 12.133,
+          "end": 12.688
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "start": 12.688,
+      "end": 16.272,
+      "captions": [
+        {
+          "text": "Jetzt wird es spannend:",
+          "start": 12.688,
+          "end": 13.851
+        },
+        {
+          "text": "Der Bescheid liegt dann",
+          "start": 13.851,
+          "end": 15.053
+        },
+        {
+          "text": "in deinem ELSTER‑Postfach",
+          "start": 15.053,
+          "end": 16.272
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "start": 16.272,
+      "end": 18.708,
+      "captions": [
+        {
+          "text": "Ab dann läuft in der Regel",
+          "start": 16.272,
+          "end": 17.497
+        },
+        {
+          "text": "auch die Einspruchsfrist",
+          "start": 17.497,
+          "end": 18.708
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "start": 18.708,
+      "end": 22.004,
+      "captions": [
+        {
+          "text": "Du kannst den Postversand",
+          "start": 18.708,
+          "end": 20.069
+        },
+        {
+          "text": "aber beantragen,",
+          "start": 20.069,
+          "end": 20.937
+        },
+        {
+          "text": "am besten über ELSTER",
+          "start": 20.937,
+          "end": 22.004
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "start": 22.004,
+      "end": 24.964,
+      "captions": [
+        {
+          "text": "Ohne ELSTER‑Konto bleibt",
+          "start": 22.004,
+          "end": 23.663
+        },
+        {
+          "text": "es 2027 beim Brief",
+          "start": 23.663,
+          "end": 24.964
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "start": 24.964,
+      "end": 28.542,
+      "captions": [
+        {
+          "text": "Mails vom Finanzamt mit Link",
+          "start": 24.964,
+          "end": 26.836
+        },
+        {
+          "text": "oder Anhang sind verdächtig",
+          "start": 26.836,
+          "end": 28.542
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "start": 28.542,
+      "end": 32.224,
+      "captions": [
+        {
+          "text": "Kurzer Hinweis: Das ist",
+          "start": 28.542,
+          "end": 29.84
+        },
+        {
+          "text": "keine Anlageberatung,",
+          "start": 29.84,
+          "end": 31.126
+        },
+        {
+          "text": "nur eine Erklärung",
+          "start": 31.126,
+          "end": 32.224
+        }
+      ]
+    }
+  ]
+}
