@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 31.2,
+ "hook": "Ein Lichtjahr ist fast<br /><span class=\"y\">zehn Billionen Kilometer!</span>",
+ "hook_end": 2.6,
+ "karte": [10.9, 4.6],
+ "kommentar": [[27.3, 3.9, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 92px; } #word { top: 1180px; font-size: 76px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
