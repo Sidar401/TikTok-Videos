@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 31.9,
+ "hook": "Auf dem Merkur dauert ein<br /><span class=\"y\">Sonnentag 176 Erdentage!</span>",
+ "hook_end": 2.6,
+ "karte": [11.9, 4.6],
+ "kommentar": [[27.9, 4.0, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 90px; } #word { top: 1180px; font-size: 80px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}

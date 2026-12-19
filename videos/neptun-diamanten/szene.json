@@ -1,0 +1,10 @@
+{
+ "tag": "",
+ "dauer": 26.5,
+ "hook": "Auf dem Neptun soll es<br /><span class=\"y\">Diamanten-Regen geben!</span>",
+ "hook_end": 2.6,
+ "karte": [10.1, 4.6],
+ "kommentar": [[22.6, 3.9, "Welches Thema als Nächstes?", "Wow, so cool!"]],
+ "fix": {},
+ "css": ".hookbig { font-size: 90px; } #word { top: 1180px; font-size: 78px; } #word .sub { font: 600 40px Inter, sans-serif; color: rgba(255,255,255,.75); margin-top: 10px; }"
+}
