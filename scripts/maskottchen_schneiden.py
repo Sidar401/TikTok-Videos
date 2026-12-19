@@ -3,7 +3,7 @@
 Hintergrund = alles Helle, das vom Bildrand aus OHNE die dunkle Umrandung erreichbar ist
 (entfernt weißen Sticker-Rand, Boden-Schatten und Funken). Alle 6 PNGs bekommen dieselbe
 Leinwand, Füße unten mittig ausgerichtet.
-Aufruf: maskottchen_schneiden.py <bild> <ausgabeordner> name1,name2,...,name6"""
+Aufruf: maskottchen_schneiden.py <bild> <ausgabeordner> name1,name2,...,name6 [schliessen=0..3]"""
 import sys
 from pathlib import Path
 import numpy as np
@@ -14,13 +14,17 @@ CW, CH = 560, 900          # Leinwand je Motiv
 ANKER_Y = CH - 20          # Fußlinie
 
 
-def schneiden(bild, out, namen):
+def schneiden(bild, out, namen, schliessen=0):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     P = 30
     im = ImageOps.expand(Image.open(bild).convert("RGB"), border=P, fill=(255, 255, 255))
     a = np.array(im).astype(int)
     lum = 0.299 * a[:, :, 0] + 0.587 * a[:, :, 1] + 0.114 * a[:, :, 2]
     hell = lum > 112
+    if schliessen < 0:   # Weiß-Modus: nur fast weiße Pixel zählen als Hintergrund (Orange/Fell bleibt Objekt)
+        hell = a.min(axis=2) > 170
+    elif schliessen:   # Lücken in der schwarzen Umrandung schließen (sonst läuft der Hintergrund ins Gesicht)
+        hell = ~ndi.binary_dilation(~hell, iterations=schliessen)
     lab, n = ndi.label(hell)
     rand = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     bg = np.isin(lab, list(rand))
@@ -56,4 +60,4 @@ def schneiden(bild, out, namen):
 
 
 if __name__ == "__main__":
-    schneiden(sys.argv[1], sys.argv[2], sys.argv[3].split(","))
+    schneiden(sys.argv[1], sys.argv[2], sys.argv[3].split(","), int(sys.argv[4]) if len(sys.argv) > 4 else 0)
