@@ -136,3 +136,10 @@ Vorlage/Baukasten: `wissen/kit/` (neu.sh, kit.js, kit.css, mix.py, fertig.sh, sn
 
 ## Tags (ab 16.12.)
 - Zu jedem fertigen Video zusätzlich zu Titel, Beschreibung und Hashtags eine eigene Zeile „Tags“ mit passenden Suchbegriffen (kurz, ohne #, durch Komma getrennt).
+
+## Daumen + Glocke (ab 19.12., Nutzer-Wunsch)
+- Die Folgen-Karte (`wissen/kit/karte.py`) zeigt unter dem Knopf zusätzlich Daumen und Glocke.
+- Ablauf: Knopf „Gefolgt ✓“, danach tippt der Finger auf die Glocke, die Glocke wird gold.
+- Die Karte bleibt an ihrer Position (oben-mittig, nicht unten), weil der Nutzer das so wollte.
+- Nur für neue Videos. Schon fertige Videos werden nicht neu gerendert.
+- Das Design des Hopf-&-Kettner-Screenshots (Name und Logo eines anderen Kanals) wird nicht übernommen.
